@@ -11220,4 +11220,1504 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "what-is-a-roof-warranty",
+    title: "What Is a Roof Warranty? Types, Coverage and What Voids It",
+    excerpt: "\"Lifetime\" rarely means what it sounds like. The difference between material and workmanship coverage, what's excluded, and the nine things that quietly void a warranty.",
+    metaTitle: "What Is a Roof Warranty? Types and Coverage",
+    metaDescription: "What is a roof warranty? Learn the difference between manufacturer and workmanship coverage, what voids a warranty and what to ask first.",
+    category: "Homeowner Guides",
+    tags: [
+      "roof warranty",
+      "workmanship",
+      "manufacturer warranty",
+      "insurance",
+      "ventilation",
+      "roof replacement",
+    ],
+    publishedAt: "2026-11-19",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/what-is-a-roof-warranty/roofers-installing-tile-roof.webp",
+    featuredImageAlt: "Two roofers positioning a concrete roof tile during an installation",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/roof-installations",
+      "/roofing/roof-replacements",
+      "/roofing/silicone-roof-restoration",
+    ],
+    keywords: [
+      "what is a roof warranty",
+      "roof warranty las cruces",
+      "manufacturer vs workmanship warranty",
+      "what voids a roof warranty",
+      "is a roof warranty transferable",
+    ],
+    faqs: [
+      {
+        question: "What does a lifetime roof warranty mean?",
+        answer: "It usually means coverage for as long as you own the home, but most lifetime warranties are prorated after an initial period, so the payout shrinks over time.",
+      },
+      {
+        question: "Does a roof warranty cover leaks?",
+        answer: "It covers leaks caused by covered material defects or installation errors. Leaks from storm damage, neglect or unapproved work are usually excluded.",
+      },
+      {
+        question: "Does a roof warranty cover hail damage?",
+        answer: "Usually not. Hail and wind damage beyond the product's rating are covered by homeowners insurance, not the roof warranty.",
+      },
+      {
+        question: "Can I transfer my roof warranty when I sell my house?",
+        answer: "Often yes, usually once and within a set time after the sale. Check your warranty's transfer terms and keep the paperwork for the buyer.",
+      },
+      {
+        question: "What is a workmanship warranty on a roof?",
+        answer: "It's the contractor's promise to fix problems caused by how the roof was installed. Since installation errors cause many roof failures, it's an important part of your protection.",
+      },
+      {
+        question: "Can a roof repair void my warranty?",
+        answer: "It can, if the repair is done by an unqualified person or with incompatible materials. Use a qualified roofer and keep records of all repairs.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "A roof warranty is a written promise that the manufacturer, the contractor, or both will repair or replace a roof if covered defects appear within a set period. Manufacturer warranties cover the materials. Workmanship warranties cover the installation. Most roof warranties exclude storm damage, which is an insurance matter, and many can be voided by poor maintenance or unapproved work.",
+      },
+      {
+        type: "paragraph",
+        text: "A new roof is one of the largest purchases most homeowners make, and the warranty is what protects it. But roof warranties are easy to misunderstand. \"Lifetime\" rarely means what it sounds like, the most common roof failures are often installation problems the material warranty doesn't cover, and a single unapproved repair can cancel coverage you thought you had.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide answers \"what is a roof warranty?\" in plain terms, then covers the main types, what they cover and exclude, how long they last by roof type, prorated versus non-prorated coverage, what voids a warranty, transferring one when you sell, how to file a claim, and the questions to ask before you sign.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Roof Warranties",
+      },
+      {
+        type: "list",
+        items: [
+          "**Two main parts:** a manufacturer material warranty and a contractor workmanship warranty.",
+          "**Material warranties:** often 25 to 50 years or \"lifetime\" on shingles, usually prorated after an initial period.",
+          "**Workmanship warranties:** vary widely by contractor, commonly from 1 to 10 years or more.",
+          "**System warranties:** enhanced coverage that combines materials and labor, available when a certified installer uses a full system of matching components.",
+          "**Usually excluded:** storm damage, hail, wind beyond the rated speed, neglect, foot traffic and unapproved alterations.",
+          "**Common ways to void one:** poor ventilation, ponding water, unapproved repairs, roofing over an old roof against the manufacturer's rules, and missing maintenance records.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are the Main Types of Roof Warranties?",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Manufacturer Material Warranty",
+      },
+      {
+        type: "paragraph",
+        text: "This covers defects in the roofing product itself, such as shingles that crack or lose granules prematurely, or a membrane that fails because of a manufacturing flaw. It comes standard with the product. It usually doesn't cover the labor to tear off and replace the defective material after an initial period, and it doesn't cover installation mistakes.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Contractor Workmanship Warranty",
+      },
+      {
+        type: "paragraph",
+        text: "This covers the installation: flashing, fastening, seams, ventilation and everything else the crew did. Since installation errors cause far more roof failures than defective materials, this warranty often matters more. It's only as good as the contractor's willingness and ability to honor it, which is one reason a contractor's track record matters. See [how to choose a roofing contractor](/blog/how-to-choose-a-roofing-contractor).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Enhanced or System Warranty",
+      },
+      {
+        type: "paragraph",
+        text: "Many manufacturers offer upgraded warranties when a certified installer uses the manufacturer's complete system: shingles or membrane plus matching underlayment, starter strips, ridge caps and ventilation. These can extend non-prorated coverage and sometimes cover labor and workmanship too.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Coating and Restoration Warranties",
+      },
+      {
+        type: "paragraph",
+        text: "Roof coating systems carry their own warranties, often 10 to 20 years for silicone restoration, depending on the coating thickness applied. Thickness is usually verified during the job. See [what silicone roof restoration is](/blog/what-is-silicone-roof-restoration).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Does a Roof Warranty Cover, and What Doesn't It?",
+      },
+      { type: "paragraph", text: "**Usually covered:**" },
+      {
+        type: "list",
+        items: [
+          "Manufacturing defects in the roofing material",
+          "Premature failure of the product under normal conditions",
+          "Installation errors, under the workmanship warranty",
+          "Leaks caused by covered defects, depending on the terms",
+        ],
+      },
+      { type: "paragraph", text: "**Usually not covered:**" },
+      {
+        type: "list",
+        items: [
+          "Hail, wind beyond the product's rating, fire and other storm or accident damage",
+          "Damage from foot traffic, rooftop equipment installers or satellite and solar installs",
+          "Lack of maintenance, such as clogged scuppers or canales leading to leaks",
+          "Ponding water, on many flat roof warranties",
+          "Interior damage, unless the warranty specifically includes it",
+          "Normal wear and aging, such as color fading",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Storm damage is the big one. If a monsoon downburst strips shingles or hail cracks tiles, that's a homeowners insurance claim, not a warranty claim.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Long Do Roof Warranties Last?",
+      },
+      { type: "paragraph", text: "Typical ranges by roof type:" },
+      {
+        type: "list",
+        items: [
+          "**Asphalt shingles:** material warranties often run 25 to 50 years or \"lifetime,\" usually with a shorter non-prorated period up front. See [what asphalt shingle roofing is](/blog/what-is-asphalt-shingle-roofing).",
+          "**Concrete and clay tile:** the tiles often carry very long warranties, but the underlayment beneath them has its own, shorter coverage.",
+          "**Metal:** paint finish warranties often run 20 to 40 years, with separate coverage for the panels.",
+          "**TPO and other single-ply membranes:** commonly 10 to 30 years depending on membrane thickness and system.",
+          "**Modified bitumen:** commonly 10 to 20 years. See [what modified bitumen roofing is](/blog/what-is-modified-bitumen-roofing).",
+          "**Silicone coatings:** often 10 to 20 years, based on mil thickness.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A long warranty doesn't mean the roof will last that long in every climate. Las Cruces sees 300+ sunny days a year and intense UV at around 4,000 feet, which ages roofing faster than in milder places.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/what-is-a-roof-warranty/roof-panel-onto-battens.webp",
+        alt: "Gloved hands setting a roofing panel onto the battens of a roof deck",
+        caption: "The covering and the work that puts it down are covered by two different warranties, and it is usually the second one that decides whether a leak gets fixed.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Is the Difference Between Prorated and Non-Prorated Coverage?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Non-prorated** coverage pays the full cost of covered materials, and sometimes labor, for a set period at the start of the warranty.",
+          "**Prorated** coverage pays a shrinking share of the cost as the roof ages. For example, a 50-year shingle warranty might be non-prorated for 10 years, then cover a declining percentage after that.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "When comparing warranties, the length of the non-prorated period tells you more than the headline number.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Voids a Roof Warranty?",
+      },
+      {
+        type: "paragraph",
+        text: "So, what is a roof warranty worth if it gets voided? Nothing. These are the most common causes:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Poor ventilation.** Most shingle manufacturers require ventilation that meets their guidelines. See [what roof ventilation is](/blog/what-is-roof-ventilation).",
+          "**Unapproved repairs.** Work by an unqualified person, or with incompatible materials, can void coverage.",
+          "**Ponding water** on flat roofs. See [what ponding water on a flat roof is](/blog/what-is-ponding-water-on-a-flat-roof).",
+          "**Roofing over an old roof** when the manufacturer requires a tear-off. See [can you put a new roof over an old roof](/blog/can-you-put-a-new-roof-over-an-old-roof).",
+          "**Mixing brands or components** when a system warranty requires matching products.",
+          "**Penetrations added later**, such as solar mounts, satellite dishes or new vents, installed without proper flashing.",
+          "**Pressure washing** or walking on a roof in ways the manufacturer prohibits.",
+          "**Skipping maintenance** or failing to keep records, especially on commercial and coated roofs.",
+          "**Not registering the warranty** when the manufacturer requires it.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Is a Roof Warranty Transferable?",
+      },
+      {
+        type: "paragraph",
+        text: "Often, yes, but with conditions. Many manufacturer warranties can be transferred once to a new owner, usually within a set period after the sale and sometimes for a fee. Some reduce the coverage after transfer. Workmanship warranties vary by contractor.",
+      },
+      {
+        type: "paragraph",
+        text: "A transferable warranty is a real selling point. Keep the warranty documents, the registration confirmation and the installation invoice with your home records so you can hand them to a buyer.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Is a Warranty Different From a Roof Certification or Insurance?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Roof warranty:** a promise to fix covered defects for a set period.",
+          "**Roof certification:** a roofer's statement of the roof's condition and remaining life at a point in time, often used in home sales. See [what a roof certification is](/blog/what-is-a-roof-certification).",
+          "**Homeowners insurance:** covers sudden, accidental damage like hail, wind and fire, subject to your policy and deductible.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Each covers a different risk. A roof can have all three.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You File a Roof Warranty Claim?",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "**Document the problem** with photos and dates.",
+          "**Find your paperwork:** warranty certificate, registration, invoice and any maintenance records.",
+          "**Contact the installing contractor first** for workmanship issues. They can also help determine whether it's a material defect.",
+          "**Contact the manufacturer** for material claims, following their process.",
+          "**Don't let anyone else repair the roof** before the claim is reviewed, unless an emergency repair is needed to prevent further damage. Keep records of any emergency work.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Should You Ask Before Signing?",
+      },
+      {
+        type: "list",
+        items: [
+          "What does the material warranty cover, and for how long is it non-prorated?",
+          "What does your workmanship warranty cover, and for how long?",
+          "Is a system or enhanced warranty available, and what does it require?",
+          "Is labor included?",
+          "Is the warranty transferable, and how?",
+          "Who registers the warranty?",
+          "What maintenance is required to keep it valid?",
+          "What happens if I add solar or a new vent later?",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Get the answers in writing as part of the contract.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do Roof Warranties Work in Las Cruces?",
+      },
+      { type: "paragraph", text: "A few local factors are worth knowing:" },
+      {
+        type: "list",
+        items: [
+          "**UV and heat.** Fading and normal aging from sun exposure usually aren't covered. Choosing materials suited to the climate matters more here.",
+          "**Monsoon storms.** Wind and hail damage from July through September storms are insurance issues, not warranty issues.",
+          "**Flat roofs.** Many Pueblo-style and commercial roofs need drainage kept clear to stay within warranty terms. A [roof maintenance plan](/blog/what-is-a-roof-maintenance-plan) helps document that.",
+          "**Stucco transitions.** Leaks at parapets and roof-to-wall flashing are often workmanship issues, which is why a contractor who handles both roofing and stucco can stand behind the whole assembly.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What does a lifetime roof warranty mean?",
+      },
+      {
+        type: "paragraph",
+        text: "It usually means coverage for as long as you own the home, but most lifetime warranties are prorated after an initial period, so the payout shrinks over time.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Does a roof warranty cover leaks?",
+      },
+      {
+        type: "paragraph",
+        text: "It covers leaks caused by covered material defects or installation errors. Leaks from storm damage, neglect or unapproved work are usually excluded.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Does a roof warranty cover hail damage?",
+      },
+      {
+        type: "paragraph",
+        text: "Usually not. Hail and wind damage beyond the product's rating are covered by homeowners insurance, not the roof warranty.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can I transfer my roof warranty when I sell my house?",
+      },
+      {
+        type: "paragraph",
+        text: "Often yes, usually once and within a set time after the sale. Check your warranty's transfer terms and keep the paperwork for the buyer.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What is a workmanship warranty on a roof?",
+      },
+      {
+        type: "paragraph",
+        text: "It's the contractor's promise to fix problems caused by how the roof was installed. Since installation errors cause many roof failures, it's an important part of your protection.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can a roof repair void my warranty?",
+      },
+      {
+        type: "paragraph",
+        text: "It can, if the repair is done by an unqualified person or with incompatible materials. Use a qualified roofer and keep records of all repairs.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Roof Warranties",
+      },
+      {
+        type: "paragraph",
+        text: "So, what is a roof warranty? It's a written promise covering material defects, installation errors or both, for a set period. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Most roofs have two warranties: the manufacturer's for materials and the contractor's for workmanship. Both matter.",
+          "Storm damage is insurance, not warranty, and most material warranties are prorated after the first years.",
+          "Ventilation, drainage, approved repairs and good records keep a warranty valid.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a family-owned, licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. We stand behind our work and explain the warranty on every [roof installation](/roofing/roof-installations), [roof replacement](/roofing/roof-replacements) and [silicone roof restoration](/roofing/silicone-roof-restoration) before the job starts. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact).",
+      },
+    ],
+  },
+  {
+    slug: "how-to-choose-a-roofing-contractor",
+    title: "How to Choose a Roofing Contractor: A Las Cruces Homeowner's Guide",
+    excerpt: "Verify the license, confirm the insurance, compare itemized quotes line by line, and know the red flags. A step-by-step guide to hiring a roofer in southern New Mexico.",
+    metaTitle: "How to Choose a Roofing Contractor in Las Cruces",
+    metaDescription: "Learn how to choose a roofing contractor: check the NM license, insurance and bonding, compare quotes, spot red flags and know what to ask.",
+    category: "Homeowner Guides",
+    tags: [
+      "hiring a roofer",
+      "contractor license",
+      "insurance",
+      "quotes",
+      "red flags",
+      "roof warranty",
+      "storm chasers",
+    ],
+    publishedAt: "2026-11-19",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/how-to-choose-a-roofing-contractor/company-truck-branded.webp",
+    featuredImageAlt: "Branded Gilbert & Sons roofing and stucco work truck parked at a job site",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/roof-replacements",
+      "/roofing/roof-repairs",
+      "/roofing/roof-inspections",
+    ],
+    keywords: [
+      "how to choose a roofing contractor",
+      "roofing contractor las cruces",
+      "verify new mexico contractor license",
+      "roofing quote comparison",
+      "roofing contractor red flags",
+    ],
+    faqs: [
+      {
+        question: "How do I know if a roofer is licensed in New Mexico?",
+        answer: "Look up the contractor through the New Mexico Construction Industries Division licensing portal and confirm the license is active and the name matches the company on your quote.",
+      },
+      {
+        question: "How many roofing quotes should I get?",
+        answer: "Two or three detailed written quotes are usually enough to compare scope, materials, warranty and price.",
+      },
+      {
+        question: "How much deposit should a roofer ask for?",
+        answer: "A reasonable deposit to schedule the job and order materials is normal. Be cautious of anyone demanding full payment or a large cash deposit upfront.",
+      },
+      {
+        question: "Is the cheapest roofing quote a good idea?",
+        answer: "Not always. Low quotes often leave out tear-off, decking, flashing, ventilation or permits. Compare what each quote includes, not just the total.",
+      },
+      {
+        question: "Should I hire a roofer who knocks on my door after a storm?",
+        answer: "Be careful. Storm chasers may not be licensed locally and may be gone when warranty issues appear. Choose an established local contractor instead.",
+      },
+      {
+        question: "What questions should I ask before hiring a roofer?",
+        answer: "Ask about license, insurance, years in business, who does the work, how flashing and decking are handled, warranty terms and local references.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "To choose a roofing contractor, verify their New Mexico contractor license, confirm liability and workers' compensation insurance, check local reviews and references, and get at least two or three detailed written quotes you can compare line by line. Avoid contractors who push for large cash deposits, skip written contracts, or show up uninvited after storms.",
+      },
+      {
+        type: "paragraph",
+        text: "Hiring a roofer is different from most home projects. The work happens on top of your house, it's hard for a homeowner to inspect, and mistakes often don't show up until the next monsoon. The quality of the installation matters at least as much as the material, so the contractor you choose largely decides how long your roof lasts.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide walks through how to choose a roofing contractor step by step: checking licenses and insurance, why local experience matters in southern New Mexico, how to compare quotes, the questions to ask, the red flags to watch for, and what belongs in a roofing contract.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Choosing a Roofer",
+      },
+      {
+        type: "list",
+        items: [
+          "**License:** New Mexico requires contractors to be licensed through the Construction Industries Division (CID) of the Regulation and Licensing Department.",
+          "**Insurance:** general liability and workers' compensation, with certificates you can verify.",
+          "**Bonding:** protects you if the contractor doesn't complete the work or meet obligations.",
+          "**Quotes:** get two or three written, itemized estimates.",
+          "**Deposit:** a reasonable deposit is normal; large upfront cash demands are a red flag.",
+          "**Warranty:** ask about both material and workmanship coverage, in writing.",
+          "**Biggest red flag:** storm chasers who knock on doors after hail or windstorms.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Verify a Roofing Contractor's License in New Mexico?",
+      },
+      {
+        type: "paragraph",
+        text: "New Mexico licenses contractors through the Construction Industries Division. You can look up a contractor's license online through the state's licensing portal.",
+      },
+      { type: "paragraph", text: "When you check, confirm:" },
+      {
+        type: "list",
+        items: [
+          "**The license is active** and not expired or suspended.",
+          "**The name matches** the company on the quote and contract.",
+          "**The license classification covers roofing** and any other trades involved, such as stucco.",
+          "**The license number on the quote** matches the state record.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A licensed contractor has met state requirements and can pull permits. Unlicensed work can cause problems with permits, insurance claims and selling your home later.",
+      },
+      {
+        type: "paragraph",
+        text: "**El Paso and Sunland Park note:** Texas doesn't issue a statewide roofing license, so for work in Texas, focus on insurance, local registration requirements, reviews and track record. For work in New Mexico, the contractor must hold a New Mexico license.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Insurance and Bonding Should a Roofer Carry?",
+      },
+      {
+        type: "list",
+        items: [
+          "**General liability insurance** covers damage to your property during the job.",
+          "**Workers' compensation** covers injuries to the crew. Without it, an injured worker could potentially look to the homeowner.",
+          "**Bonding** provides financial protection if the contractor fails to complete the job or meet license obligations.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Ask for certificates of insurance and call the insurer to confirm they're current. A legitimate contractor won't hesitate to provide them.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Does Local Experience Matter for Roofing in Southern New Mexico?",
+      },
+      {
+        type: "paragraph",
+        text: "Roofing here isn't the same as roofing in the Midwest or Southeast. When you're figuring out how to choose a roofing contractor in Las Cruces, look for experience with:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Flat roofs, parapets and canales** on Pueblo-style and Territorial homes. See [what parapet repair is](/blog/what-is-parapet-repair).",
+          "**Stucco transitions**, where many leaks actually start at the roof-to-wall flashing.",
+          "**Intense UV and heat**, which affect material choice and how coatings and membranes are installed.",
+          "**Monsoon storms**, with 50 to 70 mph downbursts and heavy short rains that test drainage and edges.",
+          "**Tile roofs**, common in Las Cruces, which need careful handling and underlayment checks.",
+          "**Local permits and inspections** in Las Cruces and Doña Ana County.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A contractor who knows local roofs will notice problems an out-of-town crew might miss.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/how-to-choose-a-roofing-contractor/roofer-boots-on-ladder.webp",
+        alt: "Roofer's boots on a ladder rung against a stucco wall at the tile roof edge",
+        caption: "Ask who will actually be on your roof: the contractor's own crew or a subcontractor, and who supervises the job day to day.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Compare Roofing Quotes?",
+      },
+      {
+        type: "paragraph",
+        text: "The lowest price isn't always the best value. A good quote is detailed enough to compare. Check that each one covers:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Scope:** full replacement, overlay, repair or restoration",
+          "**Tear-off:** whether the old roof is removed, and how many layers",
+          "**Decking:** how damaged decking will be handled and priced. See [what roof decking is](/blog/what-is-roof-decking).",
+          "**Materials:** brand, product line, color and type",
+          "**Underlayment:** type and coverage",
+          "**Flashing:** whether flashing is replaced or reused",
+          "**Ventilation:** whether it's checked and corrected",
+          "**Drainage:** scuppers, canales and gutters on flat roofs",
+          "**Permits:** who pulls them",
+          "**Cleanup and disposal:** including nail sweeps",
+          "**Timeline:** start date and expected duration",
+          "**Warranty:** material and workmanship terms",
+          "**Payment schedule**",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If one quote is much lower, look for what it leaves out. For what a full replacement should include, see [how roof replacement works](/blog/how-does-roof-replacement-work).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Questions Should You Ask a Roofing Contractor?",
+      },
+      {
+        type: "list",
+        items: [
+          "How long have you been in business here?",
+          "Can I see your license and insurance certificates?",
+          "Who will be on the roof, your crew or subcontractors?",
+          "Who supervises the job, and how do I reach them?",
+          "Will you inspect the attic and decking?",
+          "How will you handle the flashing at stucco walls and parapets?",
+          "What warranty do you offer on workmanship?",
+          "How do you protect my property, landscaping and driveway?",
+          "What happens if you find damaged decking?",
+          "Can you provide local references from recent jobs?",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are the Red Flags When Hiring a Roofer?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Storm chasers.** Out-of-town crews that knock on doors after hail or windstorms, often gone before problems appear.",
+          "**Large cash deposits** or demands for full payment upfront.",
+          "**No written contract**, or vague estimates with no itemization.",
+          "**Pressure to sign today** with \"limited time\" pricing.",
+          "**Offers to cover or waive your insurance deductible**, which can be insurance fraud.",
+          "**No physical address** or local phone number.",
+          "**No license or insurance**, or reluctance to show proof.",
+          "**A quote given without inspecting the roof.**",
+          "**Asking you to pull the permit** yourself.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Should a Roofing Contractor Also Handle Stucco?",
+      },
+      {
+        type: "paragraph",
+        text: "On many homes in Las Cruces, it helps. The roof and the stucco walls meet at parapets, roof-to-wall flashing and canales, and that's where a large share of leaks start. When the roofer and the stucco contractor are different companies, each may blame the other's work.",
+      },
+      {
+        type: "paragraph",
+        text: "A contractor who does both can fix the flashing and rebuild the stucco around it in one job, so the whole connection is done right. See [how to find a roof leak](/blog/how-to-find-a-roof-leak).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Should a Roofing Contract Include?",
+      },
+      {
+        type: "list",
+        items: [
+          "Contractor's legal name, address, phone and license number",
+          "Detailed scope of work and materials",
+          "Price, payment schedule and deposit amount",
+          "How change orders and unexpected repairs, like rotted decking, are priced",
+          "Start date and estimated completion",
+          "Permit responsibility",
+          "Cleanup and disposal",
+          "Material and workmanship warranty terms. See [what a roof warranty is](/blog/what-is-a-roof-warranty).",
+          "Proof of insurance",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Read it fully before signing, and keep a copy with your home records.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do Reviews, BBB Ratings and References Help?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Online reviews** show patterns. Look for how the contractor responds to problems, not just star ratings.",
+          "**BBB accreditation and rating** show how a business handles complaints.",
+          "**Local references** let you see completed roofs and talk to past customers.",
+          "**Years in business locally** show the contractor will likely be around to honor a warranty.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "When Should You Start Looking for a Roofer?",
+      },
+      {
+        type: "paragraph",
+        text: "For planned replacements, start a few months ahead. Spring and fall are popular times to re-roof in Las Cruces, and good contractors book up. See [the best time to replace a roof](/blog/best-time-to-replace-a-roof).",
+      },
+      {
+        type: "paragraph",
+        text: "For active leaks or storm damage, call a licensed local contractor right away for temporary protection, and take time to choose carefully for the permanent repair. See [what emergency roof repair is](/blog/what-is-emergency-roof-repair).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How do I know if a roofer is licensed in New Mexico?",
+      },
+      {
+        type: "paragraph",
+        text: "Look up the contractor through the New Mexico Construction Industries Division licensing portal and confirm the license is active and the name matches the company on your quote.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How many roofing quotes should I get?",
+      },
+      {
+        type: "paragraph",
+        text: "Two or three detailed written quotes are usually enough to compare scope, materials, warranty and price.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How much deposit should a roofer ask for?",
+      },
+      {
+        type: "paragraph",
+        text: "A reasonable deposit to schedule the job and order materials is normal. Be cautious of anyone demanding full payment or a large cash deposit upfront.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is the cheapest roofing quote a good idea?",
+      },
+      {
+        type: "paragraph",
+        text: "Not always. Low quotes often leave out tear-off, decking, flashing, ventilation or permits. Compare what each quote includes, not just the total.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Should I hire a roofer who knocks on my door after a storm?",
+      },
+      {
+        type: "paragraph",
+        text: "Be careful. Storm chasers may not be licensed locally and may be gone when warranty issues appear. Choose an established local contractor instead.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What questions should I ask before hiring a roofer?",
+      },
+      {
+        type: "paragraph",
+        text: "Ask about license, insurance, years in business, who does the work, how flashing and decking are handled, warranty terms and local references.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Choosing a Roofer",
+      },
+      {
+        type: "paragraph",
+        text: "Knowing how to choose a roofing contractor comes down to verifying credentials, comparing detailed quotes and choosing local experience. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Verify the New Mexico license, insurance and bonding before anything else.",
+          "Compare itemized quotes on scope, materials, flashing, ventilation and warranty, not just price.",
+          "Choose a local contractor who knows flat roofs, parapets and stucco transitions, and avoid storm chasers and pressure tactics.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a family-owned, licensed (NM License #377887), insured and bonded contractor, BBB accredited, and based at 5452 Santa Cruz Ave. in Las Cruces. Since 2010 we've served Las Cruces, Mesilla, University Park, Hatch, Anthony, Chaparral, Deming, Sunland Park, El Paso and southern New Mexico with [roof replacements](/roofing/roof-replacements), [roof repairs](/roofing/roof-repairs), [roof inspections](/roofing/roof-inspections) and [stucco](/stucco). We're happy to answer every question on this list. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact).",
+      },
+    ],
+  },
+  {
+    slug: "what-is-modified-bitumen-roofing",
+    title: "What Is Modified Bitumen Roofing? A Guide to Flat Roof \"Mod Bit\"",
+    excerpt: "The tough, multi-layer asphalt roll roofing you'll find on older flat roofs across Las Cruces. SBS vs APP, the four ways it goes down, and how long it really lasts here.",
+    metaTitle: "What Is Modified Bitumen Roofing? Flat Roof Guide",
+    metaDescription: "What is modified bitumen roofing? Learn how SBS and APP systems work, how long they last, their pros and cons, and how they compare to TPO.",
+    category: "Roofing Materials",
+    tags: [
+      "modified bitumen",
+      "flat roof",
+      "SBS",
+      "APP",
+      "TPO",
+      "roof coating",
+      "commercial roofing",
+    ],
+    publishedAt: "2026-11-19",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/what-is-modified-bitumen-roofing/base-sheet-roll-flat-roof.webp",
+    featuredImageAlt: "Roofer handling a roll of modified bitumen base sheet on a ladder rack at a job site",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/specialty-roofing",
+      "/roofing/roof-repairs",
+      "/roofing/silicone-roof-restoration",
+    ],
+    keywords: [
+      "what is modified bitumen roofing",
+      "mod bit roofing las cruces",
+      "sbs vs app modified bitumen",
+      "modified bitumen lifespan",
+      "modified bitumen vs tpo",
+    ],
+    faqs: [
+      {
+        question: "How long does a modified bitumen roof last?",
+        answer: "Typically 15 to 20 years, and sometimes longer with good drainage, regular maintenance and a reflective coating.",
+      },
+      {
+        question: "Is modified bitumen better than TPO?",
+        answer: "Neither is better for every roof. Modified bitumen is tougher against punctures and foot traffic, while TPO is lighter and more reflective without a coating.",
+      },
+      {
+        question: "Can you walk on a modified bitumen roof?",
+        answer: "Yes. It handles foot traffic better than many single-ply membranes, though walkways near equipment help prevent wear.",
+      },
+      {
+        question: "Can a modified bitumen roof be coated?",
+        answer: "Yes. A sound mod bit roof can be coated with silicone or another compatible coating to restore UV protection and extend its life.",
+      },
+      {
+        question: "What is the difference between SBS and APP modified bitumen?",
+        answer: "SBS uses a rubber modifier and stays flexible in cold weather, while APP uses a plastic modifier that is more rigid and UV-resistant and is usually torch-applied.",
+      },
+      {
+        question: "Why is my modified bitumen roof blistering?",
+        answer: "Blisters usually form when trapped moisture or air expands in the heat. Small blisters can be repaired, but widespread blistering may signal wet insulation underneath.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Modified bitumen roofing is an asphalt-based roll roofing system for flat and low-slope roofs. The asphalt is blended with rubber or plastic polymers and reinforced with a fiberglass or polyester mat, then installed in two or more layers. It typically lasts 15 to 20 years and is known for toughness, puncture resistance and easy repairs.",
+      },
+      {
+        type: "paragraph",
+        text: "Walk across many older commercial roofs and flat-roofed homes in Las Cruces and you'll find modified bitumen, often called \"mod bit.\" It took over from traditional built-up tar and gravel roofs in the 1970s and 1980s and is still widely installed today, though TPO and coatings now compete with it.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide answers \"what is modified bitumen roofing?\" and then covers how it's made, the difference between SBS and APP, installation methods, how long it lasts in southern New Mexico, pros and cons, how it compares with other flat roofs, common problems, and repair and restoration options.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Modified Bitumen Roofing",
+      },
+      {
+        type: "list",
+        items: [
+          "**What it is:** polymer-modified asphalt in reinforced rolls, installed in multiple layers.",
+          "**Two main types:** SBS (rubber-modified) and APP (plastic-modified).",
+          "**Installation methods:** torch-applied, cold adhesive, self-adhered or hot-mopped.",
+          "**Typical lifespan:** about 15 to 20 years, longer with good maintenance and reflective coatings.",
+          "**Surface:** mineral granules or a smooth surface that is usually coated.",
+          "**Strengths:** durable, puncture-resistant, handles foot traffic, easy to patch.",
+          "**Weaknesses:** dark surfaces absorb heat, seams and laps can open, and it ages faster under intense UV without protection.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Is Modified Bitumen Made?",
+      },
+      { type: "paragraph", text: "Each roll has three main parts:" },
+      {
+        type: "list",
+        items: [
+          "**Asphalt (bitumen):** the waterproofing base.",
+          "**Polymer modifiers:** added to make the asphalt more flexible, durable and weather-resistant than plain asphalt. This is the \"modified\" part.",
+          "**Reinforcement:** a fiberglass or polyester mat inside the sheet that gives it strength. Polyester stretches more, and fiberglass is more dimensionally stable.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The top surface is either **granulated**, with mineral granules for UV protection, or **smooth**, which is meant to be coated. A typical system has a base sheet and a granulated cap sheet.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/what-is-modified-bitumen-roofing/base-sheet-rolls-ladder-rack.webp",
+        alt: "Rolls of modified bitumen base sheet loaded on a truck ladder rack",
+        caption: "A typical mod bit system starts with a base sheet like these rolls, then adds a granulated cap sheet over the top.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Is the Difference Between SBS and APP?",
+      },
+      {
+        type: "list",
+        items: [
+          "**SBS (styrene-butadiene-styrene):** a rubber modifier that makes the sheet flexible, even in cold weather. It can be torched, cold-applied, self-adhered or hot-mopped. It's elastic, so it handles building movement and temperature swings well.",
+          "**APP (atactic polypropylene):** a plastic modifier that makes the sheet more rigid and more UV-resistant. It's usually torch-applied. It holds up well in hot climates but is less flexible in cold.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Both are used in southern New Mexico. With summer roof surfaces getting extremely hot and winter nights below freezing, the choice depends on the roof, the installation method and whether a reflective coating will go on top.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Is Modified Bitumen Installed?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Torch-applied:** the installer heats the underside of the roll with a propane torch, melting the asphalt so it bonds to the layer below. Fast and strong, but it requires skill and fire safety around parapets, wood and penetrations.",
+          "**Cold adhesive:** rolls are set in a liquid adhesive. No open flame, which makes it safer on occupied buildings.",
+          "**Self-adhered:** rolls have a sticky backing with a peel-off film. Clean and flame-free, often used on homes.",
+          "**Hot-mopped:** hot asphalt is mopped down and the rolls are set into it, similar to older built-up roofs.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Laps between sheets are sealed with heat, adhesive or self-adhesive edges. The membrane turns up the parapets as base flashing, and every scupper, canale and drain is flashed in. See [what canales on a roof are](/blog/what-are-canales-on-a-roof).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Long Does Modified Bitumen Last in Las Cruces?",
+      },
+      {
+        type: "paragraph",
+        text: "So, what is modified bitumen roofing's real lifespan here? Typically 15 to 20 years, and sometimes more with good care. Local conditions that shorten it:",
+      },
+      {
+        type: "list",
+        items: [
+          "**UV exposure.** Las Cruces gets 300+ sunny days a year at around 4,000 feet. UV breaks down asphalt and loosens granules over time.",
+          "**Heat cycling.** Roof surfaces can swing dramatically between afternoon and night, stressing laps and seams.",
+          "**Ponding.** Standing water at low spots speeds up wear. See [what ponding water on a flat roof is](/blog/what-is-ponding-water-on-a-flat-roof).",
+          "**Dust and debris.** Clogged drains lead to ponding and leaks.",
+        ],
+      },
+      { type: "paragraph", text: "What extends it:" },
+      {
+        type: "list",
+        items: [
+          "A light-colored granule cap sheet or a reflective coating",
+          "Clear drainage and regular inspections",
+          "Prompt repair of open laps and blisters",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For how mod bit compares with other flat roofs on lifespan, see [how long a flat roof lasts](/blog/how-long-does-a-flat-roof-last).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are the Pros and Cons of Modified Bitumen?",
+      },
+      { type: "paragraph", text: "**Pros:**" },
+      {
+        type: "list",
+        items: [
+          "Tough and puncture-resistant, good for roofs with foot traffic or rooftop equipment",
+          "Multi-layer system adds redundancy",
+          "Easy to patch with compatible materials",
+          "Flexible (SBS) for building movement",
+          "Long track record and widely understood by roofers",
+          "Works well with coatings for added UV protection",
+        ],
+      },
+      { type: "paragraph", text: "**Cons:**" },
+      {
+        type: "list",
+        items: [
+          "Dark surfaces absorb heat unless coated or using a light cap sheet",
+          "Seams and laps are potential leak points",
+          "Torch application carries fire risk if done poorly",
+          "Heavier than single-ply membranes",
+          "Granule loss over time exposes the asphalt to UV",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Does Modified Bitumen Compare With Other Flat Roofs?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Mod bit vs TPO:** TPO is a white, reflective single-ply membrane with heat-welded seams, lighter and more energy-efficient out of the box. Mod bit is tougher against punctures and foot traffic. See [what TPO roofing is](/blog/what-is-tpo-roofing).",
+          "**Mod bit vs built-up roofing (tar and gravel):** mod bit is lighter, faster to install and more flexible, with fewer layers.",
+          "**Mod bit vs silicone coatings:** a silicone coating isn't a replacement roof but can be applied over a sound mod bit roof to extend its life. See [what silicone roof restoration is](/blog/what-is-silicone-roof-restoration).",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For a broader overview, see [different types of roofing materials](/blog/different-types-of-roofing-materials).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are Common Modified Bitumen Problems?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Blistering:** trapped moisture or air under the membrane expands in the heat, creating bubbles.",
+          "**Open laps and seams:** heat cycling or poor installation lets seams separate.",
+          "**Alligatoring:** a cracked surface pattern from UV and age, especially on smooth or uncoated sheets.",
+          "**Granule loss:** exposes the asphalt to sun.",
+          "**Shrinkage and pulling at parapets:** the membrane pulls away from the wall, opening the base flashing.",
+          "**Leaks at penetrations:** pipes, HVAC curbs and drains.",
+          "**Punctures:** from dropped tools or equipment work.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Is Modified Bitumen Repaired or Restored?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Patching:** damaged areas are cleaned and patched with compatible mod bit or mastic.",
+          "**Seam repair:** open laps are re-heated or re-sealed.",
+          "**Blister repair:** blisters are cut, dried and patched.",
+          "**Re-flashing:** parapet base flashing and penetrations are replaced.",
+          "**Coating:** a sound mod bit roof can be coated with silicone or another compatible coating to restore UV protection and add reflectivity. This can add years of life without tear-off.",
+          "**Replacement:** when the roof is saturated, widely blistered or at the end of its life, it's time for a new roof.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Is Modified Bitumen a Good Choice for Las Cruces Roofs?",
+      },
+      { type: "paragraph", text: "It can be, especially for:" },
+      {
+        type: "list",
+        items: [
+          "**Commercial roofs** with regular foot traffic and rooftop HVAC",
+          "**Pueblo-style and Territorial homes** with parapets, when installed with good flashing and a reflective surface",
+          "**Roofs that will be coated** later as part of a long-term maintenance plan",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For homes and buildings where energy efficiency is the top priority, TPO or a coated system may be a better fit. A roofer can recommend the right option after inspecting your roof.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How long does a modified bitumen roof last?",
+      },
+      {
+        type: "paragraph",
+        text: "Typically 15 to 20 years, and sometimes longer with good drainage, regular maintenance and a reflective coating.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is modified bitumen better than TPO?",
+      },
+      {
+        type: "paragraph",
+        text: "Neither is better for every roof. Modified bitumen is tougher against punctures and foot traffic, while TPO is lighter and more reflective without a coating.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can you walk on a modified bitumen roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. It handles foot traffic better than many single-ply membranes, though walkways near equipment help prevent wear.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can a modified bitumen roof be coated?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. A sound mod bit roof can be coated with silicone or another compatible coating to restore UV protection and extend its life.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What is the difference between SBS and APP modified bitumen?",
+      },
+      {
+        type: "paragraph",
+        text: "SBS uses a rubber modifier and stays flexible in cold weather, while APP uses a plastic modifier that is more rigid and UV-resistant and is usually torch-applied.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Why is my modified bitumen roof blistering?",
+      },
+      {
+        type: "paragraph",
+        text: "Blisters usually form when trapped moisture or air expands in the heat. Small blisters can be repaired, but widespread blistering may signal wet insulation underneath.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Modified Bitumen",
+      },
+      {
+        type: "paragraph",
+        text: "So, what is modified bitumen roofing? It's a tough, multi-layer asphalt roll roofing system for flat and low-slope roofs. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "It comes in SBS and APP types and is installed by torch, adhesive, self-adhesion or hot mopping.",
+          "It typically lasts 15 to 20 years, and UV, heat and ponding are its biggest threats in Las Cruces.",
+          "It's easy to repair and can be coated to extend its life.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. We repair, coat and replace modified bitumen roofs on homes and commercial buildings, including parapet flashing and drainage. See our [specialty roofing](/roofing/specialty-roofing) and [roof repair](/roofing/roof-repairs) services, call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact).",
+      },
+    ],
+  },
+  {
+    slug: "how-much-wind-can-a-roof-withstand",
+    title: "How Much Wind Can a Roof Withstand? Wind Ratings by Roof Type",
+    excerpt: "Ratings run from about 60 mph on 3-tab shingles to 130 mph and up on architectural, tile and metal. Why roofs still fail below their rating, and how to shore up the edges.",
+    metaTitle: "How Much Wind Can a Roof Withstand? Ratings Guide",
+    metaDescription: "How much wind can a roof withstand? See wind ratings for shingles, tile, metal and flat roofs, and how to protect yours this spring.",
+    category: "Storm Damage",
+    tags: [
+      "wind damage",
+      "wind rating",
+      "shingles",
+      "tile roof",
+      "metal roofing",
+      "uplift",
+      "storm damage",
+      "insurance",
+    ],
+    publishedAt: "2026-11-19",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/how-much-wind-can-a-roof-withstand/tile-roof-ridge-hip-lines.webp",
+    featuredImageAlt: "Concrete tile roof with a section of tiles removed at the ridge, exposing the wood battens beneath",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/roof-repairs",
+      "/roofing/emergency-roofing",
+      "/roofing/tile-roofing",
+    ],
+    keywords: [
+      "how much wind can a roof withstand",
+      "roof wind rating",
+      "shingle wind rating mph",
+      "wind damage roof las cruces",
+      "wind uplift roof edges",
+    ],
+    faqs: [
+      {
+        question: "What wind speed will damage a roof?",
+        answer: "Damage can start at around 45 to 60 mph on older or poorly installed roofs, especially at edges and corners, even though many roofs are rated for higher speeds.",
+      },
+      {
+        question: "How much wind can shingles withstand?",
+        answer: "Standard 3-tab shingles are often rated around 60 to 70 mph, while architectural shingles are commonly rated around 110 to 130 mph when installed to the manufacturer's specifications.",
+      },
+      {
+        question: "Are metal roofs good in high winds?",
+        answer: "Yes. Properly installed standing seam metal roofs are among the most wind-resistant options because their concealed clips and seams give wind little to grab.",
+      },
+      {
+        question: "Do tile roofs hold up in strong winds?",
+        answer: "Properly fastened tile roofs hold up well. Loose, cracked or older tiles that weren't fastened individually are more likely to slip or blow off.",
+      },
+      {
+        question: "Why do shingles blow off a roof?",
+        answer: "Usually because of age, weak sealant bonds, poor nailing, missing starter strips or wind getting under a loose edge.",
+      },
+      {
+        question: "When is the windiest time of year in Las Cruces?",
+        answer: "Spring, roughly February through May, brings the strongest and most frequent winds, and summer monsoon downbursts can produce sudden gusts of 50 to 70 mph.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Most roofs are rated to withstand winds of about 60 to 130 mph, depending on the material and how it's installed. Standard 3-tab shingles are often rated around 60 to 70 mph, architectural shingles around 110 to 130 mph, and properly installed tile and metal roofs can handle similar or higher speeds. In practice, roofs often fail below their rating because of age, poor nailing or weak edges.",
+      },
+      {
+        type: "paragraph",
+        text: "Wind is one of the most common causes of roof damage in southern New Mexico. Spring brings weeks of strong, gusty winds and dust storms, and monsoon downbursts in summer can hit 50 to 70 mph in minutes. Most roofs survive these winds, but older roofs, poorly fastened edges and loose flashing often don't.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide answers \"how much wind can a roof withstand?\" by roof type, then explains how wind ratings work, why roofs fail before their rated speed, how wind uplift works, the kinds of wind we get here, what wind damage looks like, what to do after a storm, and how to make a roof more wind-resistant.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Roof Wind Resistance",
+      },
+      {
+        type: "list",
+        items: [
+          "**3-tab shingles:** commonly rated around 60 to 70 mph.",
+          "**Architectural shingles:** commonly rated around 110 to 130 mph, some higher with special installation.",
+          "**Concrete and clay tile:** can resist high winds when fastened properly with clips, screws or foam adhesive.",
+          "**Standing seam metal:** among the most wind-resistant roofs when properly installed.",
+          "**Flat roofs (TPO, modified bitumen, coatings):** rated by uplift resistance, and edges and corners are the weak points.",
+          "**Local wind:** spring gusts often exceed 40 to 60 mph, and monsoon downbursts can reach 50 to 70 mph.",
+          "**Most common failure points:** edges, corners, ridges, flashing and older sealant strips.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Are Roofs Rated for Wind?",
+      },
+      {
+        type: "paragraph",
+        text: "Roofing products are tested in labs that simulate wind.",
+      },
+      {
+        type: "list",
+        items: [
+          "**Shingles** are tested to standards that assign wind classes. Common classes correspond to roughly 60, 90, 110, 120 or 150 mph, depending on the test.",
+          "**Metal panels and flat roof membranes** are tested for uplift resistance, which measures how much upward pressure a roof system can resist before it fails. Ratings depend on the full assembly, including the deck, fasteners and adhesives.",
+          "**Tile** wind resistance depends heavily on how each tile is fastened.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A wind rating applies to the product installed exactly as the manufacturer specifies. If installation shortcuts are taken, the real-world resistance can be much lower.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Much Wind Can Each Roof Type Withstand?",
+      },
+      {
+        type: "paragraph",
+        text: "So, how much wind can a roof withstand by type? Here are typical ranges:",
+      },
+      {
+        type: "list",
+        items: [
+          "**3-tab asphalt shingles:** often about 60 to 70 mph. They're thinner and flatter, so wind gets under the tabs more easily. Many older Las Cruces homes still have them. See [what asphalt shingle roofing is](/blog/what-is-asphalt-shingle-roofing).",
+          "**Architectural shingles:** often about 110 to 130 mph, thanks to their heavier, laminated design. Some products reach higher ratings with enhanced nailing patterns and matching starter strips.",
+          "**Concrete and clay tile:** heavy tiles resist wind well when each one is fastened with nails, screws, clips or foam adhesive. Loosely fastened or older tiles can slip or lift in strong gusts. See [how long tile roofs last](/blog/how-long-do-tile-roofs-last).",
+          "**Standing seam metal:** often rated among the highest for wind resistance, because concealed clips and interlocking seams leave few places for wind to grab. See [what metal roofing is](/blog/what-is-metal-roofing).",
+          "**TPO and other single-ply membranes:** fully adhered and mechanically fastened systems are designed to resist uplift. Perimeter and corner fastening is critical.",
+          "**Modified bitumen:** multi-layer, fully adhered systems hold up well, but loose edges and open laps can peel back in high wind. See [what modified bitumen roofing is](/blog/what-is-modified-bitumen-roofing).",
+          "**Coated roofs:** a seamless coating has no laps to catch wind, but it depends on the roof underneath being well attached.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Do Roofs Fail Before Their Rated Wind Speed?",
+      },
+      {
+        type: "paragraph",
+        text: "Many roofs that fail in a storm never saw winds near their rating. Common reasons:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Age.** Shingle sealant strips weaken over time, and UV makes shingles brittle. A roof's wind resistance drops as it ages.",
+          "**Sealant that never bonded.** Shingle sealant strips need warmth to bond. Shingles installed in cold weather may not seal until summer.",
+          "**Poor nailing.** Too few nails, nails placed in the wrong spot, or nails driven at an angle reduce holding power.",
+          "**Missing starter strips** at the eaves and rakes, where wind attacks first.",
+          "**Weak edge metal** and drip edge that loosen and let wind under the roofing.",
+          "**Loose flashing** at walls, chimneys and parapets.",
+          "**Previous damage** that was never repaired.",
+          "**Weak decking** that lets fasteners pull out. See [what roof decking is](/blog/what-is-roof-decking).",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Is Wind Uplift, and Why Do Edges Fail First?",
+      },
+      {
+        type: "paragraph",
+        text: "Wind doesn't just push on a roof. As it flows over the roof, it creates low pressure on top, which pulls upward. That's called wind uplift, and it works the same way air lifts an airplane wing.",
+      },
+      { type: "paragraph", text: "Uplift is strongest at:" },
+      {
+        type: "list",
+        items: [
+          "**Corners**, where wind hits from two directions",
+          "**Edges and eaves**, where wind first meets the roof",
+          "**Ridges and hips**, where airflow speeds up",
+          "**Rakes**, the sloped edges at gable ends",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "That's why wind damage usually starts at the edges and works inward. Once wind gets under one shingle or a membrane edge, it can peel back much more. Building codes require extra fastening at these zones.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/how-much-wind-can-a-roof-withstand/aerial-shingle-roof-hips.webp",
+        alt: "Overhead view of an asphalt shingle roof showing its hip and ridge lines",
+        caption: "The hips, ridges, eaves and corners visible from above are exactly the zones where uplift is strongest and where extra fastening is required.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Kinds of Wind Hit Southern New Mexico?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Spring winds (roughly February through May):** the windiest time of year in Las Cruces, with frequent strong gusts and blowing dust. Days with gusts over 40 to 50 mph are common.",
+          "**Dust storms:** blowing sand and grit can scour roofing, strip granules and clog scuppers and canales.",
+          "**Monsoon downbursts (July through September):** sudden, intense winds of 50 to 70 mph from collapsing thunderstorms, often with heavy rain and sometimes hail.",
+          "**Open terrain:** homes in Chaparral, Deming and open parts of Doña Ana County have less shelter from trees and buildings, so they take stronger gusts.",
+          "**Mountain wind:** Ruidoso and Silver City can see strong winter and spring winds at higher elevation.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Does Wind Damage Look Like on a Roof?",
+      },
+      {
+        type: "list",
+        items: [
+          "Missing, lifted or creased shingles",
+          "Shingles flipped back or folded",
+          "Slipped, cracked or missing tiles",
+          "Peeled-back membrane edges on flat roofs",
+          "Loose or bent drip edge, ridge caps and flashing",
+          "Granules collecting in gutters or at downspouts",
+          "Debris on the roof, such as branches or tumbleweeds",
+          "New leaks or ceiling stains after a windy storm",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For more on wind and other common issues, see [the most common roof problems](/blog/most-common-roof-problems).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Should You Do After a Windstorm?",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "**Stay off the roof.** Look from the ground or use binoculars.",
+          "**Check for missing shingles, tiles or peeled edges.**",
+          "**Look in the attic** for daylight or water.",
+          "**Take photos** for insurance with dates.",
+          "**Cover active leaks** with temporary protection if safe, or call for help. See [what emergency roof repair is](/blog/what-is-emergency-roof-repair).",
+          "**Schedule an inspection.** Small lifted shingles that look fine can fail in the next storm.",
+          "**Contact your insurer** if the damage is significant.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Can You Make a Roof More Wind-Resistant?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Use enhanced nailing patterns,** such as six nails per shingle instead of four.",
+          "**Install starter strips** at eaves and rakes with sealant.",
+          "**Upgrade edge metal** and drip edge with proper fastening.",
+          "**Fasten every tile** with clips, screws or foam adhesive.",
+          "**Re-seal lifted shingles** before spring wind season.",
+          "**Secure flashing** at walls, chimneys and parapets. See [what roof flashing is](/blog/what-is-roof-flashing).",
+          "**Check flat roof perimeters** and parapet terminations.",
+          "**Choose high-wind-rated materials** when re-roofing.",
+          "**Schedule an inspection in winter**, before spring winds arrive.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Does Insurance Cover Wind Damage to a Roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Wind damage is generally covered by homeowners insurance, subject to your policy, deductible and any exclusions. Damage from wear and tear or lack of maintenance usually isn't covered. Some policies cover older roofs at their depreciated value only. Check your policy and document damage promptly.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What wind speed will damage a roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Damage can start at around 45 to 60 mph on older or poorly installed roofs, especially at edges and corners, even though many roofs are rated for higher speeds.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How much wind can shingles withstand?",
+      },
+      {
+        type: "paragraph",
+        text: "Standard 3-tab shingles are often rated around 60 to 70 mph, while architectural shingles are commonly rated around 110 to 130 mph when installed to the manufacturer's specifications.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Are metal roofs good in high winds?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. Properly installed standing seam metal roofs are among the most wind-resistant options because their concealed clips and seams give wind little to grab.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Do tile roofs hold up in strong winds?",
+      },
+      {
+        type: "paragraph",
+        text: "Properly fastened tile roofs hold up well. Loose, cracked or older tiles that weren't fastened individually are more likely to slip or blow off.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Why do shingles blow off a roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Usually because of age, weak sealant bonds, poor nailing, missing starter strips or wind getting under a loose edge.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "When is the windiest time of year in Las Cruces?",
+      },
+      {
+        type: "paragraph",
+        text: "Spring, roughly February through May, brings the strongest and most frequent winds, and summer monsoon downbursts can produce sudden gusts of 50 to 70 mph.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Roof Wind Resistance",
+      },
+      {
+        type: "paragraph",
+        text: "So, how much wind can a roof withstand? Most roofs are rated for about 60 to 130 mph, depending on the material and installation. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Architectural shingles, fastened tile and standing seam metal resist wind much better than 3-tab shingles.",
+          "Roofs often fail below their rating because of age, nailing, edges and loose flashing.",
+          "In southern New Mexico, an inspection before spring wind season catches weak spots before they fail.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Chaparral, Deming, Mesilla, University Park, Hatch, Anthony, Sunland Park and El Paso. We secure edges, re-fasten [tile roofs](/roofing/tile-roofing), repair wind-damaged shingles and membranes, and offer [emergency roofing](/roofing/emergency-roofing) after storms. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact) for [roof repairs](/roofing/roof-repairs) or a pre-spring inspection.",
+      },
+    ],
+  },
 ];
