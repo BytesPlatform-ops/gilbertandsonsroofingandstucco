@@ -12720,4 +12720,1594 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "clay-vs-concrete-roof-tiles",
+    title: "Clay vs Concrete Roof Tiles: Which Is Better for Your Home?",
+    excerpt: "Clay lasts longer, weighs less and never fades. Concrete costs less and comes in more styles. How the two compare, and why the underlayment matters more than either.",
+    metaTitle: "Clay vs Concrete Roof Tiles: Which Is Better?",
+    metaDescription: "Clay vs concrete roof tiles compared: weight, lifespan, cost, color, heat performance and which tile roof suits Las Cruces homes best.",
+    category: "Roofing Materials",
+    tags: [
+      "tile roof",
+      "clay tile",
+      "concrete tile",
+      "underlayment",
+      "roof replacement",
+      "Spanish style",
+    ],
+    publishedAt: "2026-12-03",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/clay-vs-concrete-roof-tiles/concrete-tile-roof-closeup.webp",
+    featuredImageAlt: "Close view of brown concrete S-profile roof tiles, with a worker standing at the roof edge",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/tile-roofing",
+      "/roofing/roof-repairs",
+      "/roofing/roof-replacements",
+    ],
+    keywords: [
+      "clay vs concrete roof tiles",
+      "clay tile roof las cruces",
+      "concrete roof tile lifespan",
+      "tile roof weight comparison",
+      "which roof tile is better",
+    ],
+    faqs: [
+      {
+        question: "Which lasts longer, clay or concrete roof tiles?",
+        answer: "Clay tiles typically last longer, often 50 to 100 years or more, while concrete tiles often last 30 to 50 years or more. In both cases, the underlayment usually needs replacing much sooner.",
+      },
+      {
+        question: "Are concrete roof tiles heavier than clay?",
+        answer: "Yes, concrete tiles are typically heavier than clay tiles of a similar profile. Both are much heavier than shingles or metal.",
+      },
+      {
+        question: "Is clay tile worth the extra cost?",
+        answer: "It can be, if you want permanent color, the longest lifespan or an authentic Spanish Colonial look. Concrete tile offers similar style and a long life at a lower cost.",
+      },
+      {
+        question: "Do concrete roof tiles fade?",
+        answer: "They can. Surface-coated concrete tiles may fade over time in strong sun, while through-colored tiles fade less. Clay tile color is fired in and doesn't fade.",
+      },
+      {
+        question: "Can you walk on a tile roof?",
+        answer: "It's best not to. Both clay and concrete tiles can crack under foot traffic. Roofers walk tile roofs carefully and only where needed.",
+      },
+      {
+        question: "Can I replace concrete tiles with clay tiles?",
+        answer: "Yes. Since clay is usually lighter, the structure can typically carry it. A roofer should still check the decking and underlayment during the change.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Clay roof tiles are kiln-fired natural clay that can last 50 to 100 years or more, hold their color permanently and absorb less water, but they cost more. Concrete roof tiles are made from sand, cement and pigment, cost less and come in more styles, but they are typically heavier and their color can fade over time. In both cases, the underlayment beneath the tile usually wears out long before the tile.",
+      },
+      {
+        type: "paragraph",
+        text: "Tile roofs are part of the look of Las Cruces. Spanish, Mission and Mediterranean homes across the Mesilla Valley wear red and earth-toned tile, and many newer subdivisions use concrete tile in a wide range of colors. If you're building, replacing or repairing a tile roof, the first question is usually the same one: clay or concrete?",
+      },
+      {
+        type: "paragraph",
+        text: "This guide compares clay vs concrete roof tiles on how they're made, weight, lifespan, cost, color, water absorption, strength and style, then covers how each performs in southern New Mexico, why underlayment matters more than the tile, how tile roofs are repaired, and how to choose.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Clay vs Concrete Roof Tiles",
+      },
+      {
+        type: "list",
+        items: [
+          "**Clay tile:** natural clay, kiln-fired, color baked in. Often lasts 50 to 100+ years.",
+          "**Concrete tile:** sand, cement and pigment, molded and cured. Often lasts 30 to 50+ years.",
+          "**Weight:** concrete tile is typically heavier than clay tile of a similar profile.",
+          "**Cost:** concrete tile usually costs noticeably less than clay.",
+          "**Color:** clay keeps its color permanently. Concrete tile color can fade as the surface wears.",
+          "**Water absorption:** concrete absorbs more water than clay.",
+          "**Underlayment:** the waterproof layer under either tile typically needs replacing after about 20 to 30 years.",
+          "**Common profiles:** Spanish S-tile, barrel tile, flat tile.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are Clay Roof Tiles?",
+      },
+      {
+        type: "paragraph",
+        text: "Clay roof tiles are made from natural clay that's shaped and fired in a kiln at high temperatures. Firing makes the clay hard and dense. Color comes from the clay itself or from a glaze fired onto the surface, so it doesn't wash or wear off.",
+      },
+      {
+        type: "paragraph",
+        text: "Clay tile has been used for centuries in Spain, Italy and Mexico, and it's the traditional choice for Spanish Colonial and Mission-style homes. Its classic terracotta color is what most people picture when they think of a tile roof.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/clay-vs-concrete-roof-tiles/clay-tile-roof-aerial.webp",
+        alt: "Aerial view of a terracotta clay tile roof beside a white low-slope roof section",
+        caption: "Terracotta clay tile is the look most people picture on a Spanish or Mission-style home, and the color goes all the way through the fired tile.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are Concrete Roof Tiles?",
+      },
+      {
+        type: "paragraph",
+        text: "Concrete roof tiles are made from a mix of sand, cement, water and iron oxide pigments, molded under pressure and cured. Color is either mixed through the tile or applied as a surface coating, or both.",
+      },
+      {
+        type: "paragraph",
+        text: "Concrete tile was developed as a lower-cost alternative to clay. Today it's one of the most common tile roofs on newer homes in the Southwest, and it comes in many profiles, including designs that mimic clay, slate and wood shake.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do Clay and Concrete Roof Tiles Compare?",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Weight",
+      },
+      {
+        type: "list",
+        items: [
+          "**Clay:** lighter than concrete in most comparable profiles.",
+          "**Concrete:** typically heavier, often noticeably so.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Both are much heavier than shingles or metal. Weight matters most when switching from a lighter roof to tile, because the framing has to be able to carry it.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Lifespan",
+      },
+      {
+        type: "list",
+        items: [
+          "**Clay:** often 50 to 100 years or more. The tile itself rarely wears out.",
+          "**Concrete:** often 30 to 50 years or more. Surface erosion is slow but gradual.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "In both cases, broken tiles and worn underlayment are what usually end a tile roof's life, not the tile wearing out. See [how long tile roofs last](/blog/how-long-do-tile-roofs-last).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Cost",
+      },
+      {
+        type: "list",
+        items: [
+          "**Clay:** a premium material that usually costs significantly more, both for the tile and sometimes for installation.",
+          "**Concrete:** a lower-cost tile option that still offers a long life.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For how tile compares with other roofs on price, see [how much a new roof costs](/blog/how-much-does-a-new-roof-cost).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Color",
+      },
+      {
+        type: "list",
+        items: [
+          "**Clay:** color is fired in and stays essentially the same for the life of the tile.",
+          "**Concrete:** color can fade or wear over the years, especially with surface-coated tiles in strong sun. Through-colored tiles fade less.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Water Absorption",
+      },
+      {
+        type: "list",
+        items: [
+          "**Clay:** dense and low in water absorption.",
+          "**Concrete:** more porous, so it absorbs more water. That adds weight when wet and can encourage moss or staining in damp climates, which is less of an issue in the desert.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Strength and Breakage",
+      },
+      {
+        type: "list",
+        items: [
+          "**Clay:** hard but can be brittle. It can crack from foot traffic or a hard impact.",
+          "**Concrete:** strong, but can also crack under foot traffic or heavy hail.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Neither tile is meant to be walked on casually. Most broken tiles come from people walking on the roof, including HVAC and satellite installers.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Styles",
+      },
+      {
+        type: "list",
+        items: [
+          "**Clay:** classic terracotta, barrel and Spanish S-tile, plus glazed colors.",
+          "**Concrete:** a wide range of profiles and colors, including flat tiles that mimic slate or shake.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Which Tile Handles Las Cruces Heat, UV and Freeze-Thaw Better?",
+      },
+      {
+        type: "paragraph",
+        text: "Both tiles perform well in the desert Southwest, which is why tile roofs are so common here.",
+      },
+      {
+        type: "list",
+        items: [
+          "**Heat:** both tiles have mass and are installed with air space underneath, which helps slow heat moving into the attic. Light colors reflect more sun. See [the best roofing material for hot climates](/blog/best-roofing-material-for-hot-climates).",
+          "**UV:** clay is essentially unaffected by UV. Concrete holds up well, though surface color can fade over decades.",
+          "**Freeze-thaw:** January nights in Las Cruces drop below freezing, and Silver City and Ruidoso get much colder. Tiles that absorb water can be more vulnerable to freeze-thaw damage over many cycles, which favors dense clay, though quality concrete tile rated for freezing climates holds up well too.",
+          "**Wind:** both resist wind when every tile is properly fastened. See [how much wind a roof can withstand](/blog/how-much-wind-can-a-roof-withstand).",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Tile Profiles Are Common in Las Cruces?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Spanish S-tile:** the classic wavy \"S\" profile, common on Spanish and Mediterranean homes.",
+          "**Barrel tile:** half-cylinder tiles laid in alternating up and down rows, the traditional Mission look.",
+          "**Flat tile:** a low-profile tile, common in concrete, that can resemble slate or shake.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Profile affects how water drains and how tiles are fastened, so repairs need tiles that match the original profile.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Can Your Roof Support Tile Weight?",
+      },
+      {
+        type: "paragraph",
+        text: "When you're replacing tile with tile, the structure was usually designed for it. When switching from shingles or metal to tile, it may not have been.",
+      },
+      { type: "paragraph", text: "A roofer or engineer should check:" },
+      {
+        type: "list",
+        items: [
+          "Rafter or truss size and spacing",
+          "Roof decking condition. See [what roof decking is](/blog/what-is-roof-decking).",
+          "Whether the structure needs reinforcing",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Switching from heavy concrete tile to lighter clay is rarely a structural issue. Switching from shingles to concrete tile often needs an evaluation.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Does the Underlayment Matter More Than the Tile?",
+      },
+      {
+        type: "paragraph",
+        text: "On a tile roof, the tiles shed most of the water, but the underlayment underneath is the real waterproof layer. Water that gets past the tiles in wind-driven monsoon rain runs down the underlayment and off the roof.",
+      },
+      {
+        type: "paragraph",
+        text: "Underlayment typically lasts about 20 to 30 years, so it often wears out decades before the tiles. A tile roof that looks perfect from the street can leak because the underlayment beneath it has dried out and cracked. See [what roof underlayment is](/blog/what-is-roof-underlayment).",
+      },
+      {
+        type: "paragraph",
+        text: "This is true for clay and concrete tile alike.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Are Clay and Concrete Tile Roofs Repaired?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Cracked or broken tiles** are replaced individually with matching tiles.",
+          "**Slipped tiles** are re-set and re-fastened.",
+          "**Flashing** at walls, valleys and penetrations is resealed or replaced.",
+          "**Underlayment replacement, often called lift and relay,** removes the tiles, replaces the underlayment and battens, and reinstalls the original tiles, replacing any broken ones.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "An experienced [tile roofing contractor](/roofing/tile-roofing) can tell you which repair your roof needs after lifting a few tiles to check the underlayment.",
+      },
+      {
+        type: "paragraph",
+        text: "Matching tile matters. Older clay tile and discontinued concrete profiles can be hard to find, so many roofers keep spare tiles from past jobs. When you have a tile roof installed, keeping a few extra tiles on hand makes future repairs easier.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Clay vs Concrete Roof Tiles: Which Is Right for You?",
+      },
+      { type: "paragraph", text: "Choose **clay tile** if:" },
+      {
+        type: "list",
+        items: [
+          "You want the longest possible lifespan",
+          "You want permanent color",
+          "You have a historic or traditional Spanish Colonial or Mission home",
+          "Your budget allows for a premium material",
+        ],
+      },
+      { type: "paragraph", text: "Choose **concrete tile** if:" },
+      {
+        type: "list",
+        items: [
+          "You want tile's look and lifespan at a lower cost",
+          "You want more color and profile options",
+          "Your roof structure can carry the weight",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Either way, the quality of the installation, fastening and underlayment matters as much as the tile itself. For a broader look at all your options, see [different types of roofing materials](/blog/different-types-of-roofing-materials).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Which lasts longer, clay or concrete roof tiles?",
+      },
+      {
+        type: "paragraph",
+        text: "Clay tiles typically last longer, often 50 to 100 years or more, while concrete tiles often last 30 to 50 years or more. In both cases, the underlayment usually needs replacing much sooner.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Are concrete roof tiles heavier than clay?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes, concrete tiles are typically heavier than clay tiles of a similar profile. Both are much heavier than shingles or metal.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is clay tile worth the extra cost?",
+      },
+      {
+        type: "paragraph",
+        text: "It can be, if you want permanent color, the longest lifespan or an authentic Spanish Colonial look. Concrete tile offers similar style and a long life at a lower cost.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Do concrete roof tiles fade?",
+      },
+      {
+        type: "paragraph",
+        text: "They can. Surface-coated concrete tiles may fade over time in strong sun, while through-colored tiles fade less. Clay tile color is fired in and doesn't fade.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can you walk on a tile roof?",
+      },
+      {
+        type: "paragraph",
+        text: "It's best not to. Both clay and concrete tiles can crack under foot traffic. Roofers walk tile roofs carefully and only where needed.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can I replace concrete tiles with clay tiles?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. Since clay is usually lighter, the structure can typically carry it. A roofer should still check the decking and underlayment during the change.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Clay vs Concrete Roof Tiles",
+      },
+      {
+        type: "paragraph",
+        text: "When it comes to clay vs concrete roof tiles, both make excellent, long-lasting roofs in Las Cruces. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Clay costs more but lasts longer, weighs less and keeps its color permanently.",
+          "Concrete costs less, offers more styles and still lasts decades, but is heavier and can fade.",
+          "The underlayment, fastening and installation decide how well either tile roof performs.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. Our [tile roofing](/roofing/tile-roofing) team installs and repairs clay and concrete tile roofs, replaces cracked and slipped tiles, and handles lift-and-relay underlayment replacement. Whether you need [tile roof repair](/roofing/roof-repairs) or a full [tile roof replacement](/roofing/roof-replacements), call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact).",
+      },
+    ],
+  },
+  {
+    slug: "how-much-does-a-new-roof-cost",
+    title: "How Much Does a New Roof Cost? A Las Cruces Roof Installation Cost Guide",
+    excerpt: "Roofs are priced per square, and the material is only part of it. What drives the number, why two quotes for the same roof differ by thousands, and the costs that hide until tear-off.",
+    metaTitle: "How Much Does a New Roof Cost in Las Cruces?",
+    metaDescription: "How much does a new roof cost? See price ranges by material, what drives roof installation cost, and how to compare quotes in Las Cruces.",
+    category: "Homeowner Guides",
+    tags: [
+      "roof cost",
+      "roof replacement",
+      "estimates",
+      "tear-off",
+      "roof decking",
+      "insurance",
+      "roofing square",
+    ],
+    publishedAt: "2026-12-03",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/how-much-does-a-new-roof-cost/tile-roof-tear-off-battens.webp",
+    featuredImageAlt: "Two roofers stripping a tile roof down to the battens, with new tile stacked near the ridge",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/roof-installations",
+      "/roofing/roof-replacements",
+      "/roofing/silicone-roof-restoration",
+    ],
+    keywords: [
+      "how much does a new roof cost",
+      "new roof cost las cruces",
+      "roof installation cost",
+      "roofing square cost",
+      "compare roofing quotes",
+    ],
+    faqs: [
+      {
+        question: "How much does a new roof cost for an average house?",
+        answer: "It varies widely with roof size, material, pitch and repairs needed. A shingle roof on a modest home costs far less than a large tile or metal roof, so an on-site estimate is the only reliable number.",
+      },
+      {
+        question: "What is a roofing square?",
+        answer: "A roofing square is 100 square feet of roof surface. Roofers measure and price roofs in squares.",
+      },
+      {
+        question: "Is a metal roof more expensive than shingles?",
+        answer: "Yes. Metal typically costs two to three times as much as asphalt shingles upfront, but it often lasts much longer.",
+      },
+      {
+        question: "Why did my roof estimate go up after tear-off?",
+        answer: "Usually because damaged decking or extra layers were found once the old roof came off. Ask how decking repairs are priced before signing.",
+      },
+      {
+        question: "Is it cheaper to coat a flat roof than replace it?",
+        answer: "Often yes. A silicone restoration on a sound flat roof typically costs much less than a full replacement and can add years of life.",
+      },
+      {
+        question: "Does homeowners insurance pay for a new roof?",
+        answer: "It may if the roof was damaged by a covered event like hail or wind. It usually doesn't pay to replace a roof that is simply old.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "A new roof usually costs anywhere from several thousand dollars for a small, simple shingle roof to well over $30,000 for a large tile or metal roof. The price depends mostly on the roof's size, the material, the pitch and complexity, how many old layers must be torn off, and whether decking or flashing needs replacing. Roofers price by the \"square,\" which is 100 square feet of roof.",
+      },
+      {
+        type: "paragraph",
+        text: "\"How much does a new roof cost?\" is one of the first questions homeowners ask, and one of the hardest to answer without seeing the roof. Two homes on the same street can get very different quotes because of roof size, pitch, layers of old roofing, hidden decking damage or the material chosen.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide explains how roofing is priced, general cost ranges by material, what makes a roof cost more, why quotes vary, the hidden costs to plan for, cheaper alternatives to full replacement, insurance, timing, and how to compare roofing estimates line by line.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: New Roof Cost",
+      },
+      {
+        type: "list",
+        items: [
+          "**How roofs are priced:** per square, which is 100 square feet of roof surface.",
+          "**Biggest cost drivers:** roof size, material, pitch, complexity, tear-off and decking repairs.",
+          "**Lowest cost:** asphalt shingles and flat roof coatings or membranes.",
+          "**Higher cost:** metal, concrete tile and clay tile.",
+          "**Common add-ons:** decking replacement, new flashing, ventilation, drip edge and permits.",
+          "**Alternatives to replacement:** repair, or silicone restoration on many flat roofs.",
+          "**Best way to know your cost:** an on-site inspection and itemized estimate.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Is Roofing Priced?",
+      },
+      {
+        type: "paragraph",
+        text: "Roofers measure the roof's surface area, not the home's floor area. Because of pitch and overhangs, a roof is usually larger than the footprint of the house.",
+      },
+      {
+        type: "list",
+        items: [
+          "**One square = 100 square feet of roof.**",
+          "A typical single-story home might have a roof somewhere around 15 to 30 squares.",
+          "Steeper roofs have more surface area and are harder to work on.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The quote then combines materials, labor, tear-off and disposal, flashing, ventilation, permits and any decking repairs. A detailed [roof installation](/roofing/roof-installations) estimate should list each of these separately.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Much Does Each Type of Roof Cost?",
+      },
+      {
+        type: "paragraph",
+        text: "So, how much does a new roof cost by material? The ranges below are general installed-cost ranges seen across the U.S. Local prices vary with labor, material availability and the specific roof, so they're a starting point, not a quote.",
+      },
+      {
+        type: "list",
+        items: [
+          "**Asphalt shingles:** the most affordable pitched roof. Architectural shingles cost a little more than basic 3-tab shingles but last longer and resist wind better. See [what asphalt shingle roofing is](/blog/what-is-asphalt-shingle-roofing).",
+          "**Metal:** typically two to three times the cost of shingles. Standing seam is at the top of the range. See [what metal roofing is](/blog/what-is-metal-roofing).",
+          "**Concrete tile:** generally more than shingles, less than clay tile.",
+          "**Clay tile:** among the most expensive common roofs, with a very long life. See [clay vs concrete roof tiles](/blog/clay-vs-concrete-roof-tiles).",
+          "**TPO and other single-ply membranes (flat roofs):** generally moderate, depending on insulation and thickness. See [what TPO roofing is](/blog/what-is-tpo-roofing).",
+          "**Modified bitumen (flat roofs):** similar to or slightly less than TPO in many cases. See [what modified bitumen roofing is](/blog/what-is-modified-bitumen-roofing).",
+          "**Silicone roof restoration (flat roofs):** often far less than a full replacement, because the existing roof stays in place.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The cheapest roof up front isn't always the cheapest over time. A roof that lasts twice as long can cost less per year of service.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Makes a New Roof Cost More?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Size.** More squares means more material and labor.",
+          "**Pitch.** Steep roofs need more safety equipment and slower work.",
+          "**Complexity.** Valleys, hips, dormers, skylights and chimneys add labor and flashing.",
+          "**Tear-off.** Removing one or more old layers adds labor and disposal fees.",
+          "**Decking repair.** Rotted or damaged decking found during tear-off has to be replaced. See [what roof decking is](/blog/what-is-roof-decking).",
+          "**Flashing.** Replacing flashing at walls, chimneys and parapets adds cost but prevents leaks. See [what roof flashing is](/blog/what-is-roof-flashing).",
+          "**Ventilation upgrades.** Adding ridge or soffit vents.",
+          "**Parapets and stucco transitions.** Common on Las Cruces homes, these often need stucco work where the roof meets the wall.",
+          "**Drainage.** Adding or replacing scuppers, canales or crickets on flat roofs.",
+          "**Access.** Tight lots, landscaping and two-story homes take more time.",
+          "**Permits and inspections.**",
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/how-much-does-a-new-roof-cost/shingle-re-roof-in-progress.webp",
+        alt: "Overhead view of a shingle re-roof in progress, with a section of bare decking and bundles of shingles staged on the roof",
+        caption: "Tear-off is where surprises show up. Damaged decking under the old roofing is the most common reason a quote changes once work starts.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Do Roofing Quotes Vary So Much?",
+      },
+      {
+        type: "paragraph",
+        text: "Quotes for the same roof can differ by thousands of dollars because they often don't include the same work. One quote may include full tear-off, new underlayment, all new flashing and ventilation corrections. Another may reuse old flashing, skip ventilation and leave decking repairs as a surprise extra.",
+      },
+      { type: "paragraph", text: "Other reasons quotes vary:" },
+      {
+        type: "list",
+        items: [
+          "Different material brands and product lines",
+          "Different warranty coverage. See [what a roof warranty is](/blog/what-is-a-roof-warranty).",
+          "Licensed, insured contractors versus uninsured crews",
+          "Overhead for local, established companies that will be around for warranty service",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Hidden Costs Should You Plan For?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Decking replacement,** usually quoted per sheet, since damage can't always be seen until tear-off",
+          "**Extra layers** of old roofing found during tear-off",
+          "**Stucco repair** at parapets and roof-to-wall flashing",
+          "**Ventilation corrections** required for shingle warranties. See [what roof ventilation is](/blog/what-is-roof-ventilation).",
+          "**Gutter or canale replacement**",
+          "**Structural reinforcement** when switching to heavier tile",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Ask how each of these is priced before you sign so there are no surprises.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Is It Cheaper to Repair, Coat or Overlay a Roof?",
+      },
+      { type: "paragraph", text: "Sometimes, yes." },
+      {
+        type: "list",
+        items: [
+          "**Repair** makes sense when damage is limited and the roof has plenty of life left.",
+          "**Silicone restoration** can extend a sound flat roof's life for far less than replacement. See [what silicone roof restoration is](/blog/what-is-silicone-roof-restoration).",
+          "**Overlay,** or roofing over an old roof, saves tear-off cost but can shorten the new roof's life and limit warranties. See [can you put a new roof over an old roof](/blog/can-you-put-a-new-roof-over-an-old-roof).",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A roofer can tell you which option makes sense after an inspection.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Does Insurance Pay for a New Roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Homeowners insurance generally covers sudden damage from hail, wind, fire or falling trees, subject to your deductible and policy terms. It usually doesn't cover a roof that's simply old or worn out. Some policies pay only the depreciated value of an older roof. Document storm damage quickly and have a roofer inspect it before filing.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "When Is the Best Time to Get a Roof Quote?",
+      },
+      {
+        type: "paragraph",
+        text: "In Las Cruces, spring and fall are popular times to replace a roof, so getting quotes a few months ahead helps with scheduling. Winter is often a good time to get estimates and plan. See [the best time to replace a roof](/blog/best-time-to-replace-a-roof).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Compare Roofing Estimates?",
+      },
+      { type: "paragraph", text: "Compare quotes line by line on:" },
+      {
+        type: "list",
+        items: [
+          "Total squares and roof measurements",
+          "Material brand, product and color",
+          "Tear-off and number of layers",
+          "Underlayment type",
+          "Flashing: new or reused",
+          "Ventilation",
+          "Decking repair pricing",
+          "Drip edge, starter strips and ridge caps",
+          "Drainage work on flat roofs",
+          "Permits, cleanup and disposal",
+          "Material and workmanship warranty",
+          "Payment schedule and timeline",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For the full process from quote to cleanup, see [how roof replacement works](/blog/how-does-roof-replacement-work), and for vetting the contractor, see [how to choose a roofing contractor](/blog/how-to-choose-a-roofing-contractor).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How much does a new roof cost for an average house?",
+      },
+      {
+        type: "paragraph",
+        text: "It varies widely with roof size, material, pitch and repairs needed. A shingle roof on a modest home costs far less than a large tile or metal roof, so an on-site estimate is the only reliable number.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What is a roofing square?",
+      },
+      {
+        type: "paragraph",
+        text: "A roofing square is 100 square feet of roof surface. Roofers measure and price roofs in squares.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is a metal roof more expensive than shingles?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. Metal typically costs two to three times as much as asphalt shingles upfront, but it often lasts much longer.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Why did my roof estimate go up after tear-off?",
+      },
+      {
+        type: "paragraph",
+        text: "Usually because damaged decking or extra layers were found once the old roof came off. Ask how decking repairs are priced before signing.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is it cheaper to coat a flat roof than replace it?",
+      },
+      {
+        type: "paragraph",
+        text: "Often yes. A silicone restoration on a sound flat roof typically costs much less than a full replacement and can add years of life.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Does homeowners insurance pay for a new roof?",
+      },
+      {
+        type: "paragraph",
+        text: "It may if the roof was damaged by a covered event like hail or wind. It usually doesn't pay to replace a roof that is simply old.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on New Roof Cost",
+      },
+      {
+        type: "paragraph",
+        text: "So, how much does a new roof cost? It depends on size, material, pitch, tear-off, decking and flashing, and a detailed on-site estimate is the only accurate answer. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Roofs are priced per square, and material choice drives most of the difference in cost.",
+          "Quotes vary because they include different work, so compare them line by line.",
+          "Plan for possible decking and flashing repairs, and consider repair or restoration when the roof is still sound.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. We provide itemized estimates for [roof installations](/roofing/roof-installations), [roof replacements](/roofing/roof-replacements) and [silicone roof restoration](/roofing/silicone-roof-restoration), so you know exactly what your new roof installation includes before work starts. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact).",
+      },
+    ],
+  },
+  {
+    slug: "what-to-do-when-your-roof-leaks-during-a-storm",
+    title: "What to Do When Your Roof Leaks During a Storm: A Step-by-Step Guide",
+    excerpt: "The right first steps are inside the house, not on the roof. How to stay safe, contain the water, relieve a bulging ceiling and document the damage before you call.",
+    metaTitle: "What to Do When Your Roof Leaks During a Storm",
+    metaDescription: "What to do when your roof leaks during a storm: contain water, document damage, tarp safely and call an emergency roofer.",
+    category: "Storm Damage",
+    tags: [
+      "emergency roofing",
+      "roof leak",
+      "storm damage",
+      "tarping",
+      "insurance",
+      "monsoon",
+      "safety",
+    ],
+    publishedAt: "2026-12-03",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/what-to-do-when-your-roof-leaks-during-a-storm/tarp-on-tile-roof-repair.webp",
+    featuredImageAlt: "Worker spreading a blue tarp weighted with sandbags across a concrete tile roof",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/emergency-roofing",
+      "/roofing/roof-repairs",
+      "/roofing/roof-inspections",
+    ],
+    keywords: [
+      "what to do when your roof leaks during a storm",
+      "emergency roof leak las cruces",
+      "roof leaking in rain what to do",
+      "emergency roof tarping",
+      "storm roof damage insurance",
+    ],
+    faqs: [
+      {
+        question: "What should I do first if my roof is leaking during a storm?",
+        answer: "Make sure everyone is safe, keep water away from electrical fixtures, and put buckets and towels down to contain the water. Then document the damage and call an emergency roofer.",
+      },
+      {
+        question: "Should I poke a hole in a bulging ceiling?",
+        answer: "If water is pooling above the ceiling and it's not near electrical fixtures, a small hole at the center lets water drain into a bucket in a controlled way. If the ceiling is sagging badly, stay clear and call for help.",
+      },
+      {
+        question: "Can I put a tarp on my roof myself during a storm?",
+        answer: "No. Climbing a wet roof in wind or lightning is dangerous. Wait for the storm to pass and have a roofer install the tarp properly.",
+      },
+      {
+        question: "Will a roofer come out during a storm?",
+        answer: "Emergency roofers respond as quickly as possible, but they go on the roof only when it's safe. They can often tarp or make temporary repairs as soon as the weather allows.",
+      },
+      {
+        question: "Does insurance cover a roof leak from a storm?",
+        answer: "Often, if the leak was caused by sudden storm damage like wind or hail. Leaks from age or lack of maintenance usually aren't covered.",
+      },
+      {
+        question: "How long can a tarp stay on a roof?",
+        answer: "A properly installed tarp can protect a roof for days or weeks, but it's a temporary fix. Schedule a permanent repair as soon as possible.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "When your roof leaks during a storm, first make sure everyone is safe and keep water away from electrical fixtures. Then contain the water with buckets and towels, move belongings, relieve any bulging ceiling, take photos of the damage, and call an emergency roofer. Never climb onto the roof during a storm. Contact your insurance company once the damage is documented.",
+      },
+      {
+        type: "paragraph",
+        text: "A roof leak in the middle of a storm feels urgent, and it is. Water spreads fast through ceilings, insulation and walls, and the damage gets more expensive the longer it runs. But the right first steps are inside the house, not on the roof.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide covers what to do when your roof leaks during a storm, step by step, then explains why you shouldn't go on the roof, how emergency tarping works, what causes leaks during monsoon storms, what happens after the storm passes, how insurance usually handles it, and how to prevent the next one.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Roof Leaks During a Storm",
+      },
+      {
+        type: "list",
+        items: [
+          "**First priority:** safety, especially around electricity and sagging ceilings.",
+          "**Contain the water:** buckets, towels, tarps and plastic sheeting.",
+          "**Bulging ceiling:** a small, controlled hole lets trapped water drain into a bucket.",
+          "**Document everything:** photos and video before and during cleanup.",
+          "**Don't climb the roof** during rain, wind or lightning.",
+          "**Call an emergency roofer** for tarping or temporary repair.",
+          "**Call your insurer** after you've documented the damage.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Step-by-Step: What to Do Right Now",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "1. Stay Safe",
+      },
+      {
+        type: "list",
+        items: [
+          "**Keep water away from electricity.** If water is near light fixtures, outlets or a ceiling fan, turn off power to that area at the breaker if you can do it safely.",
+          "**Watch the ceiling.** A sagging or bulging ceiling can collapse. Keep people and pets out from under it.",
+          "**Avoid slippery floors.**",
+        ],
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "2. Contain the Water",
+      },
+      {
+        type: "list",
+        items: [
+          "Place buckets, pots or trash cans under drips.",
+          "Put a board or piece of wood in the bottom of the bucket to reduce splashing.",
+          "Lay down towels and plastic sheeting to protect floors.",
+          "Use a wet vac on standing water.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "3. Move and Protect Belongings",
+      },
+      {
+        type: "paragraph",
+        text: "Move furniture, electronics, rugs and valuables out of the area. Cover anything too heavy to move with plastic sheeting.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "4. Relieve a Bulging Ceiling",
+      },
+      {
+        type: "paragraph",
+        text: "If water is pooling above the ceiling and making it bulge, it will eventually come through on its own, often all at once. To control it:",
+      },
+      {
+        type: "list",
+        items: [
+          "Place a large bucket under the lowest point of the bulge.",
+          "Standing to the side, poke a small hole at the center with a screwdriver.",
+          "Let the water drain into the bucket.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Only do this if the area isn't near electrical fixtures and the ceiling isn't sagging badly. If it is, keep clear and call for help.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "5. Find Where the Water Is Coming In, From Inside",
+      },
+      {
+        type: "paragraph",
+        text: "If you have safe attic access, look with a flashlight for wet decking, dripping rafters or daylight. Water usually enters uphill from where it shows on the ceiling. Don't step between joists, and don't stay in the attic if there's lightning. See [how to find a roof leak](/blog/how-to-find-a-roof-leak).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "6. Document the Damage",
+      },
+      { type: "paragraph", text: "Take photos and video of:" },
+      {
+        type: "list",
+        items: [
+          "Water coming through the ceiling or walls",
+          "Damaged ceilings, walls, floors and belongings",
+          "The outside of the roof from the ground, if safe",
+          "Any debris or obvious storm damage",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Note the date and time. This helps with insurance and with the roofer's diagnosis.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "7. Call an Emergency Roofer",
+      },
+      {
+        type: "paragraph",
+        text: "An [emergency roofer](/roofing/emergency-roofing) can tarp the roof or make a temporary repair as soon as conditions are safe, stopping more water from coming in. See [what emergency roof repair is](/blog/what-is-emergency-roof-repair).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "8. Contact Your Insurance Company",
+      },
+      {
+        type: "paragraph",
+        text: "Report the damage, share your photos, and ask about your coverage and next steps. Keep receipts for any emergency repairs or supplies.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Should You Go on the Roof During a Storm?",
+      },
+      {
+        type: "paragraph",
+        text: "No. Wet roofs are slippery, wind can knock you off balance, and lightning is a real danger. Tile and metal roofs are especially slick when wet, and flat roofs with parapets can hide soft spots and skylights.",
+      },
+      {
+        type: "paragraph",
+        text: "Even after the rain stops, let a professional handle the roof. Many roofing injuries happen to homeowners trying to place a tarp themselves.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Does Emergency Roof Tarping Work?",
+      },
+      { type: "paragraph", text: "When it's safe, a roofer:" },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Locates the damaged area",
+          "Clears debris",
+          "Lays a heavy-duty tarp over the area, extending past the damage and over the ridge when possible",
+          "Secures it with boards or proper fasteners so wind can't get under it",
+          "On flat roofs, may use temporary membrane patches or sealants instead",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A properly installed tarp can protect the home for days or weeks until a permanent repair is made. A loose tarp can blow off in the next gust and let in more water.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/what-to-do-when-your-roof-leaks-during-a-storm/vent-pipe-shingle-roof.webp",
+        alt: "Plumbing vent pipe rising from an asphalt shingle roof, with homes and mountains beyond",
+        caption: "Penetrations like plumbing vents are among the first places to check after a storm, because dried-out boots let wind-driven rain straight in.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Causes Roof Leaks During Monsoon Storms?",
+      },
+      {
+        type: "paragraph",
+        text: "Las Cruces gets most of its rain from July through September, often in short, intense monsoon storms. Common causes of storm leaks:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Monsoon downbursts** of 50 to 70 mph that lift shingles, slip tiles or peel back flat roof edges. See [how much wind a roof can withstand](/blog/how-much-wind-can-a-roof-withstand).",
+          "**Wind-driven rain** pushed sideways under shingles, tiles and flashing.",
+          "**Clogged canales and scuppers** that back water up on flat roofs. See [what canales on a roof are](/blog/what-are-canales-on-a-roof).",
+          "**Ponding water** that finds weak seams. See [what ponding water on a flat roof is](/blog/what-is-ponding-water-on-a-flat-roof).",
+          "**Failed parapet caps and roof-to-wall flashing** on stucco homes. See [what parapet repair is](/blog/what-is-parapet-repair).",
+          "**Hail** that cracks tiles or bruises shingles.",
+          "**Failed pipe boots and old sealant** that dried out in the summer sun.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Happens After the Storm?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Inspection.** A roofer inspects the roof, flashing, parapets and attic to find every source, not just the obvious one.",
+          "**Permanent repair.** Damaged materials, flashing and decking are replaced.",
+          "**Drying out.** Wet insulation, drywall and framing need to dry fully or be replaced to prevent mold.",
+          "**Interior repairs.** Ceiling and wall repairs come after the roof is fixed.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Will Homeowners Insurance Cover a Roof Leak?",
+      },
+      {
+        type: "paragraph",
+        text: "It depends on the cause and your policy. Sudden damage from wind, hail or a falling tree is often covered, subject to your deductible. Leaks from wear, age or lack of maintenance usually aren't. Interior water damage may be covered if it resulted from a covered roof damage event.",
+      },
+      {
+        type: "paragraph",
+        text: "Document everything, make reasonable emergency repairs to prevent more damage, and keep all receipts.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Can You Prevent Storm Leaks Next Season?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Schedule an inspection before monsoon season.**",
+          "**Clear gutters, scuppers and canales** in late spring.",
+          "**Repair lifted shingles, cracked tiles and loose flashing.**",
+          "**Reseal pipe boots and parapet caps.**",
+          "**Check for ponding areas** on flat roofs.",
+          "**Consider a maintenance plan** for regular checkups.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Knowing what to do when your roof leaks during a storm helps, but preventing the leak is better.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What should I do first if my roof is leaking during a storm?",
+      },
+      {
+        type: "paragraph",
+        text: "Make sure everyone is safe, keep water away from electrical fixtures, and put buckets and towels down to contain the water. Then document the damage and call an emergency roofer.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Should I poke a hole in a bulging ceiling?",
+      },
+      {
+        type: "paragraph",
+        text: "If water is pooling above the ceiling and it's not near electrical fixtures, a small hole at the center lets water drain into a bucket in a controlled way. If the ceiling is sagging badly, stay clear and call for help.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can I put a tarp on my roof myself during a storm?",
+      },
+      {
+        type: "paragraph",
+        text: "No. Climbing a wet roof in wind or lightning is dangerous. Wait for the storm to pass and have a roofer install the tarp properly.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Will a roofer come out during a storm?",
+      },
+      {
+        type: "paragraph",
+        text: "Emergency roofers respond as quickly as possible, but they go on the roof only when it's safe. They can often tarp or make temporary repairs as soon as the weather allows.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Does insurance cover a roof leak from a storm?",
+      },
+      {
+        type: "paragraph",
+        text: "Often, if the leak was caused by sudden storm damage like wind or hail. Leaks from age or lack of maintenance usually aren't covered.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How long can a tarp stay on a roof?",
+      },
+      {
+        type: "paragraph",
+        text: "A properly installed tarp can protect a roof for days or weeks, but it's a temporary fix. Schedule a permanent repair as soon as possible.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Storm Roof Leaks",
+      },
+      {
+        type: "paragraph",
+        text: "So, what to do when your roof leaks during a storm? Stay safe, contain the water, document the damage and call an emergency roofer. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Your first job is inside the house: safety, containment and protecting belongings.",
+          "Never climb the roof in a storm. Let a roofer tarp it when conditions are safe.",
+          "After the storm, get a full inspection and a permanent repair, and prepare the roof before the next monsoon season.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Chaparral, Deming and El Paso. Our [emergency roofing](/roofing/emergency-roofing) service provides tarping and temporary repairs after storms, followed by permanent [roof repairs](/roofing/roof-repairs) to the roof, flashing and parapets. If your roof is leaking now, call 575-649-2316, email gilbertandsons2010@gmail.com, or [request help through our contact page](/#contact) for an emergency roof leak repair.",
+      },
+    ],
+  },
+  {
+    slug: "commercial-vs-residential-stucco",
+    title: "Commercial vs Residential Stucco: What's the Difference?",
+    excerpt: "Same cement, sand and lime. Different substrates, codes, fire ratings and joints. How a storefront's stucco wall differs from a house's, and why it matters on repairs.",
+    metaTitle: "Commercial vs Residential Stucco: Key Differences",
+    metaDescription: "Commercial vs residential stucco: how systems, building codes, fire ratings, EIFS and repairs differ for Las Cruces businesses and homes.",
+    category: "Stucco",
+    tags: [
+      "stucco",
+      "commercial stucco",
+      "EIFS",
+      "CMU block",
+      "control joints",
+      "parapet",
+      "building codes",
+    ],
+    publishedAt: "2026-12-03",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/commercial-vs-residential-stucco/stucco-homes-parapet-walls.webp",
+    featuredImageAlt: "Two-story stucco homes with flat parapet rooflines during exterior work",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: ["/stucco", "/roofing/roof-repairs", "/roofing/roof-inspections"],
+    keywords: [
+      "commercial vs residential stucco",
+      "commercial stucco las cruces",
+      "stucco over cmu block",
+      "commercial stucco contractor",
+      "eifs commercial buildings",
+    ],
+    faqs: [
+      {
+        question: "Is commercial stucco different from residential stucco?",
+        answer: "The basic material is the same, but commercial stucco often goes over CMU block or steel framing, must meet stricter codes and fire requirements, and needs more control joints and impact resistance.",
+      },
+      {
+        question: "Is EIFS used more on commercial buildings?",
+        answer: "Yes. EIFS is common on commercial buildings because it adds continuous insulation, is lightweight and can form decorative shapes.",
+      },
+      {
+        question: "Can stucco go directly on concrete block?",
+        answer: "Yes. Stucco can be applied directly to clean, properly prepared CMU block, which provides a strong bond, often without metal lath.",
+      },
+      {
+        question: "Is stucco fire-resistant?",
+        answer: "Cement stucco is noncombustible and is often part of fire-rated wall assemblies on commercial buildings.",
+      },
+      {
+        question: "Can a business stay open during stucco repairs?",
+        answer: "Usually yes. Commercial stucco repairs are often phased and scheduled around business hours, with safety barriers to protect customers.",
+      },
+      {
+        question: "How often should commercial stucco be inspected?",
+        answer: "Once or twice a year is a good schedule, plus after major storms, with extra attention to parapets, joints and areas around windows.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Commercial and residential stucco use the same basic cement-based material, but they differ in scale, substrate, building codes, fire ratings and system choices. Homes are usually wood-framed with stucco over lath, while commercial buildings often use stucco over CMU block, steel framing or EIFS. Commercial projects also need more control joints, impact resistance and scheduling around business operations.",
+      },
+      {
+        type: "paragraph",
+        text: "Stucco is everywhere in Las Cruces, on homes in every neighborhood and on storefronts, offices, clinics, restaurants and apartment complexes along Lohman, Telshor and Main Street. It looks similar from the street. Behind the finish, though, a commercial stucco wall often works very differently from a residential one.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide explains commercial vs residential stucco: what's the same, how they differ on substrates, systems, codes, fire ratings and joints, when EIFS is used on commercial buildings, common commercial stucco problems, how repairs work while a business stays open, maintenance and lifespan, and what to look for in a commercial stucco contractor.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Commercial vs Residential Stucco",
+      },
+      {
+        type: "list",
+        items: [
+          "**Same material:** cement, sand, lime and water, applied in layers.",
+          "**Residential substrate:** usually wood framing with sheathing, water-resistive barrier and metal lath.",
+          "**Commercial substrate:** often CMU block, steel studs with sheathing, or concrete.",
+          "**Systems:** three-coat stucco, one-coat stucco and EIFS are used in both, but EIFS is especially common on commercial buildings.",
+          "**Codes:** commercial buildings face stricter fire, structural and inspection requirements.",
+          "**Joints:** large commercial walls need more control and expansion joints.",
+          "**Repairs:** commercial work is often scheduled around business hours and public safety.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Is the Same About Commercial and Residential Stucco?",
+      },
+      {
+        type: "paragraph",
+        text: "Both use the same basic material and process. Traditional stucco is cement, sand, lime and water, applied in layers:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Scratch coat:** bonds to the lath or masonry",
+          "**Brown coat:** builds thickness and creates a flat surface",
+          "**Finish coat:** adds texture and color",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The same finishes, from smooth and Santa Fe to sand float and dash, are available for both. See [how stucco is applied](/blog/how-is-stucco-applied) and [different types of stucco finishes](/blog/different-types-of-stucco-finishes).",
+      },
+      {
+        type: "paragraph",
+        text: "Both also share the same basic rule: keep water out from behind the stucco with proper flashing, weep screeds and sealed transitions.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do Commercial and Residential Stucco Differ?",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Substrate: What the Stucco Goes Over",
+      },
+      {
+        type: "list",
+        items: [
+          "**Residential:** most homes are wood-framed. Stucco goes over sheathing, a water-resistive barrier and metal lath. Some older homes and adobe-style homes have stucco over masonry or adobe.",
+          "**Commercial:** many commercial buildings are built with CMU block, which allows stucco to be applied directly to the masonry with good bond and often without lath. Others use steel studs with exterior sheathing, which need a water-resistive barrier and lath like a home.",
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/commercial-vs-residential-stucco/shingle-roof-stucco-parapet.webp",
+        alt: "Asphalt shingle roof meeting a tall stucco parapet wall, with a low-slope roof behind it",
+        caption: "Where the roof meets a stucco parapet is the same detail on a house and on a storefront, and on both it is where a large share of water problems start.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Systems",
+      },
+      {
+        type: "list",
+        items: [
+          "**Three-coat stucco:** used in both, valued for durability.",
+          "**One-coat stucco:** a thinner system with a single base coat plus finish, common in newer residential construction.",
+          "**EIFS:** an insulated system common on commercial buildings for its energy efficiency, light weight and ability to form shapes and details. See [what EIFS is](/blog/what-is-eifs).",
+        ],
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Building Codes and Fire Ratings",
+      },
+      {
+        type: "paragraph",
+        text: "Commercial buildings must meet stricter building codes for fire resistance, structure and wind loads. Cement stucco is noncombustible and is often part of fire-rated wall assemblies. EIFS on many commercial building types must meet specific code fire-testing requirements, which affects which systems and details can be used.",
+      },
+      {
+        type: "paragraph",
+        text: "Residential stucco follows residential building codes, which are generally less complex.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Control and Expansion Joints",
+      },
+      {
+        type: "paragraph",
+        text: "Large, flat commercial walls need more control joints to manage cracking from shrinkage, temperature swings and building movement. Joints are placed to break walls into smaller panels and at changes in material, floor lines and openings. Las Cruces sees 30 to 40 degree daily temperature swings, which makes joints even more important. See [what causes stucco cracks](/blog/what-causes-stucco-cracks).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Impact Resistance",
+      },
+      {
+        type: "paragraph",
+        text: "Commercial walls at street level take more abuse from carts, vehicles, bikes and foot traffic. Commercial stucco often uses heavier reinforcing mesh, impact-resistant systems or harder finishes on lower walls.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Scale, Scheduling and Access",
+      },
+      {
+        type: "paragraph",
+        text: "Commercial projects involve larger walls, scaffolding or lifts, public safety barriers and scheduling around customers and tenants. Residential projects are smaller and more flexible.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Inspections and Documentation",
+      },
+      {
+        type: "paragraph",
+        text: "Commercial projects usually involve architects, specifications, submittals and more inspections. Owners and property managers often need documentation for insurance, leases and maintenance records.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "When Is EIFS Used on Commercial Buildings?",
+      },
+      { type: "paragraph", text: "EIFS is common on:" },
+      {
+        type: "list",
+        items: [
+          "Office buildings and retail centers",
+          "Hotels and multi-family buildings",
+          "Buildings that need decorative bands, cornices or shapes",
+          "Projects where continuous exterior insulation helps meet energy codes",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Modern EIFS often includes a drainage plane behind the insulation to manage any water that gets in. For a full comparison, see [stucco vs EIFS](/blog/stucco-vs-eifs).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Finishes Suit Storefronts, Offices and Multi-Family Buildings?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Sand float finishes:** clean, uniform and easy to maintain, common on offices and retail.",
+          "**Smooth acrylic finishes:** modern and colorfast, often used with EIFS.",
+          "**Santa Fe finishes:** a Southwest look for restaurants, shops and multi-family buildings that want local character.",
+          "**Integral color or elastomeric finishes:** reduce fading and repainting in the Las Cruces sun.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Commercial owners often choose finishes based on cleaning, color retention and brand appearance.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are Common Commercial Stucco Problems?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Cracking at control joints,** openings and floor lines",
+          "**Parapet cracks and leaks** on flat-roofed buildings. See [what parapet repair is](/blog/what-is-parapet-repair).",
+          "**Impact damage** at street level",
+          "**Water intrusion** at windows, storefront glazing and roof-to-wall transitions",
+          "**Fading and staining** on sun-exposed elevations",
+          "**Sealant failure** at joints and penetrations",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Many commercial stucco leaks actually start at the roof, especially at parapets and canales, which is why roofing and stucco often need to be handled together.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Does Commercial Stucco Repair Work While a Business Stays Open?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Phased work** so one section of the building is worked on at a time",
+          "**Scheduling** around business hours, weekends or slower seasons",
+          "**Safety barriers** and protected walkways for customers",
+          "**Dust and debris control** near entrances",
+          "**Color and texture matching** so repairs blend with the existing building",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Good communication with the owner or property manager keeps the business running while the work gets done. Our [commercial stucco repair](/stucco) work is planned this way from the first estimate.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Long Does Stucco Last, and How Is It Maintained?",
+      },
+      {
+        type: "paragraph",
+        text: "With proper installation and maintenance, both residential and commercial stucco can last 50 years or more. See [how long stucco lasts](/blog/how-long-does-stucco-last).",
+      },
+      { type: "paragraph", text: "Maintenance for both includes:" },
+      {
+        type: "list",
+        items: [
+          "Inspecting for cracks and sealing them early",
+          "Checking sealant at windows, doors and joints",
+          "Keeping sprinklers off walls",
+          "Cleaning and refreshing color as needed",
+          "Inspecting parapets and roof-to-wall transitions",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Commercial buildings benefit from scheduled inspections, often once or twice a year.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Should a Business Owner Look For in a Commercial Stucco Contractor?",
+      },
+      {
+        type: "list",
+        items: [
+          "A valid New Mexico contractor license, insurance and bonding",
+          "Experience with commercial substrates, CMU block and EIFS",
+          "Ability to work safely around open businesses",
+          "Color and texture matching skill",
+          "Experience with parapets and roof-to-wall transitions",
+          "References from commercial projects",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Since commercial stucco problems so often start at the roof, a contractor who handles both roofing and stucco can solve the whole problem in one project.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is commercial stucco different from residential stucco?",
+      },
+      {
+        type: "paragraph",
+        text: "The basic material is the same, but commercial stucco often goes over CMU block or steel framing, must meet stricter codes and fire requirements, and needs more control joints and impact resistance.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is EIFS used more on commercial buildings?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. EIFS is common on commercial buildings because it adds continuous insulation, is lightweight and can form decorative shapes.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can stucco go directly on concrete block?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. Stucco can be applied directly to clean, properly prepared CMU block, which provides a strong bond, often without metal lath.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is stucco fire-resistant?",
+      },
+      {
+        type: "paragraph",
+        text: "Cement stucco is noncombustible and is often part of fire-rated wall assemblies on commercial buildings.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can a business stay open during stucco repairs?",
+      },
+      {
+        type: "paragraph",
+        text: "Usually yes. Commercial stucco repairs are often phased and scheduled around business hours, with safety barriers to protect customers.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How often should commercial stucco be inspected?",
+      },
+      {
+        type: "paragraph",
+        text: "Once or twice a year is a good schedule, plus after major storms, with extra attention to parapets, joints and areas around windows.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Commercial vs Residential Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "When comparing commercial vs residential stucco, the material is the same, but the substrate, codes, systems and project demands are different. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Homes usually use stucco over wood framing and lath, while commercial buildings often use CMU block, steel framing or EIFS.",
+          "Commercial stucco faces stricter fire and building codes and needs more joints and impact resistance.",
+          "Many commercial stucco problems start at parapets and roof transitions, so roofing and stucco should be inspected together.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. Our [commercial and residential stucco services](/stucco) include new stucco, EIFS, stucco repair, parapet repair and finish matching for homes, storefronts, offices and multi-family buildings. Because we also handle [roof repairs](/roofing/roof-repairs), we fix the parapets and roof-to-wall transitions where many stucco problems begin. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact).",
+      },
+    ],
+  },
 ];
