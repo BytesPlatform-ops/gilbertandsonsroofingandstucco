@@ -14310,4 +14310,1514 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "roof-repair-vs-replacement",
+    title: "Roof Repair vs Replacement: How to Decide What Your Roof Needs",
+    excerpt: "When the question stops being how to fix it and starts being whether it's worth fixing. Age, spread of damage, decking condition and the 30% rule, weighed in order.",
+    metaTitle: "Roof Repair vs Replacement: How to Decide",
+    metaDescription: "Roof repair vs replacement: compare age, damage, cost and warning signs to decide whether to fix your roof or replace it in Las Cruces.",
+    category: "Homeowner Guides",
+    tags: [
+      "roof repair",
+      "roof replacement",
+      "roof age",
+      "decking",
+      "inspection",
+      "flat roof",
+      "parapet",
+    ],
+    publishedAt: "2026-12-10",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/roof-repair-vs-replacement/whole-shingle-roof-aerial.webp",
+    featuredImageAlt: "Overhead view of a whole asphalt shingle roof on a single-story home",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/roof-repairs",
+      "/roofing/roof-replacements",
+      "/roofing/roof-inspections",
+    ],
+    keywords: [
+      "roof repair vs replacement",
+      "repair or replace roof las cruces",
+      "30 percent rule roof replacement",
+      "signs roof needs replacing",
+      "partial roof replacement",
+    ],
+    faqs: [
+      {
+        question: "Is it better to repair or replace a roof?",
+        answer: "Repair is better when damage is limited and the roof is young. Replacement is better when the roof is old, damage is widespread or leaks keep coming back.",
+      },
+      {
+        question: "How do I know if my roof needs to be replaced?",
+        answer: "Common signs include age near the end of its lifespan, widespread curling or missing shingles, many cracked tiles, repeated leaks, sagging decking and heavy granule loss.",
+      },
+      {
+        question: "What is the 30% rule for roof replacement?",
+        answer: "It's a rule of thumb that when damage covers about 30% or more of the roof, replacing the whole roof often costs less over time than repairing it.",
+      },
+      {
+        question: "Can you replace just part of a roof?",
+        answer: "Sometimes. Partial replacement can work for one damaged section, but colors may not match and warranties may not cover the whole roof.",
+      },
+      {
+        question: "Is it worth repairing an old roof?",
+        answer: "Usually only for small, urgent problems. An old roof that needs repairs often needs more soon after, so replacement may be the better investment.",
+      },
+      {
+        question: "Can a flat roof be restored instead of replaced?",
+        answer: "Often yes. A silicone restoration can extend the life of a sound, mostly dry flat roof without tear-off.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Repair your roof when the damage is limited to one area, the roof is well within its expected lifespan, and the rest of the roof is sound. Replace it when the roof is near or past the end of its life, damage is widespread (often 30% or more of the surface), leaks keep coming back, or the decking underneath is failing. A roof inspection is the most reliable way to decide.",
+      },
+      {
+        type: "paragraph",
+        text: "Every roof eventually reaches the point where the question changes from \"how do we fix this?\" to \"is it worth fixing?\" The answer isn't always obvious. A single leak on an old roof might be a cheap repair or the first sign of a roof that's done. A storm-damaged roof that's only a few years old might look terrible but need only a section replaced.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide walks through roof repair vs replacement: when a repair is enough, when replacement makes more sense, how roof age changes the decision by material, the 30% rule, partial replacement, cost over time, flat roof options, stucco and parapet considerations, and how an inspection helps you decide.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Roof Repair vs Replacement",
+      },
+      {
+        type: "list",
+        items: [
+          "**Repair usually makes sense when:** damage is limited, the roof is young or middle-aged, and the decking is sound.",
+          "**Replacement usually makes sense when:** the roof is near the end of its life, damage is widespread, or leaks keep returning.",
+          "**Common rule of thumb:** when repairs would cover about 30% or more of the roof, replacement often costs less over time.",
+          "**Flat roofs have a middle option:** silicone restoration on a sound roof.",
+          "**Hidden factor:** decking condition, which often only shows during tear-off.",
+          "**Best first step:** a professional roof inspection.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "When Is a Roof Repair Enough?",
+      },
+      {
+        type: "paragraph",
+        text: "A [roof repair](/roofing/roof-repairs) is usually the right call when:",
+      },
+      {
+        type: "list",
+        items: [
+          "**The damage is in one area,** such as a few missing shingles, a handful of cracked tiles, a failed pipe boot or a loose section of flashing.",
+          "**The roof is well within its expected life.**",
+          "**The leak has a clear, single source** that can be found and fixed. See [how to find a roof leak](/blog/how-to-find-a-roof-leak).",
+          "**The decking is solid,** with no widespread rot or soft spots.",
+          "**The rest of the roof shows normal wear** for its age.",
+        ],
+      },
+      { type: "paragraph", text: "Common repairs that extend a roof's life:" },
+      {
+        type: "list",
+        items: [
+          "Replacing missing or damaged shingles or tiles",
+          "Resealing or replacing flashing",
+          "Replacing pipe boots",
+          "Fixing open seams on flat roofs",
+          "Repairing parapet caps",
+          "Clearing and resealing scuppers and canales",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "When Is Roof Replacement the Better Choice?",
+      },
+      {
+        type: "paragraph",
+        text: "Consider a [roof replacement](/roofing/roof-replacements) when:",
+      },
+      {
+        type: "list",
+        items: [
+          "**The roof is near or past its expected lifespan.**",
+          "**Damage is widespread,** such as curling shingles across the whole roof, many cracked tiles or a membrane failing in several places.",
+          "**Leaks keep coming back** in different places after repairs.",
+          "**The decking is soft, sagging or rotted** in more than small spots. See [what roof decking is](/blog/what-is-roof-decking).",
+          "**Granules are washing off** shingles across the roof.",
+          "**Tile underlayment has failed** over large areas.",
+          "**You're planning to sell** and an old roof would affect the sale or appraisal.",
+          "**Repair costs are adding up** year after year.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Does Roof Age Affect the Decision?",
+      },
+      {
+        type: "paragraph",
+        text: "Age is one of the biggest factors in roof repair vs replacement. Here are typical lifespans in the Las Cruces climate:",
+      },
+      {
+        type: "list",
+        items: [
+          "**3-tab asphalt shingles:** roughly 15 to 20 years",
+          "**Architectural shingles:** roughly 20 to 25 years",
+          "**Concrete and clay tile:** tiles last many decades, but the underlayment typically needs replacing after about 20 to 30 years",
+          "**Standing seam metal:** often 40 to 70 years",
+          "**TPO:** roughly 20 to 25 years",
+          "**Modified bitumen:** roughly 15 to 20 years",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A roof in the first half of its life is usually worth repairing. A roof in its last few years often isn't, because the next repair is rarely the last one. For more, see [how often a roof should be replaced](/blog/how-often-should-a-roof-be-replaced).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Is the 30% Rule?",
+      },
+      {
+        type: "paragraph",
+        text: "A common rule of thumb: when the damaged area would cover about 30% or more of the roof, replacing the whole roof usually makes better financial sense than repairing it. At that point, you're paying for a large share of a new roof while keeping the rest of an aging one.",
+      },
+      {
+        type: "paragraph",
+        text: "It's a guideline, not a law. A young roof with 30% storm damage might be repaired well, especially if insurance is involved. An old roof with 15% damage might still be better replaced.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Is a Partial Roof Replacement an Option?",
+      },
+      {
+        type: "paragraph",
+        text: "Sometimes. Partial replacement can work when:",
+      },
+      {
+        type: "list",
+        items: [
+          "One section or roof plane is damaged and the rest is in good shape",
+          "The roof has separate sections, such as an addition or a flat roof area",
+          "The materials can still be matched",
+        ],
+      },
+      { type: "paragraph", text: "Downsides to consider:" },
+      {
+        type: "list",
+        items: [
+          "New and old shingles or tiles may not match in color",
+          "Warranties may not cover the whole roof",
+          "The older sections will still need replacing later",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "On tile roofs, a lift-and-relay over the worn section replaces the underlayment and reuses the original tiles, which can be a good middle option.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Does the Cost of Repairs Compare With Replacement Over Time?",
+      },
+      {
+        type: "paragraph",
+        text: "One repair almost always costs less than a new roof. The question is what happens over the next several years.",
+      },
+      {
+        type: "list",
+        items: [
+          "**A young roof:** one repair may be all it needs for years.",
+          "**An aging roof:** one leak is often followed by another, and repair costs add up.",
+          "**Interior damage:** repeated leaks damage insulation, drywall and decking, which adds to the true cost.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If you're spending money on repairs every year, it's worth comparing that total against the cost of a new roof. See [how much a new roof costs](/blog/how-much-does-a-new-roof-cost).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What About Flat Roofs?",
+      },
+      {
+        type: "paragraph",
+        text: "Flat roofs have three options instead of two:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "**Repair:** for isolated seam failures, punctures, flashing or parapet problems.",
+          "**Restoration:** a silicone coating over a sound, mostly dry roof can extend its life without tear-off. See [what silicone roof restoration is](/blog/what-is-silicone-roof-restoration).",
+          "**Replacement:** when the membrane has failed widely, insulation is saturated or ponding is severe.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A moisture check helps decide. If a large share of the insulation is wet, restoration isn't an option.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do Stucco Transitions and Parapets Affect the Decision?",
+      },
+      {
+        type: "paragraph",
+        text: "On many Las Cruces homes, leaks that look like roof failures actually start at parapets, roof-to-wall flashing or canales. Replacing a roof without fixing those connections can leave the leak in place.",
+      },
+      {
+        type: "paragraph",
+        text: "Before deciding on roof repair vs replacement, make sure the inspection covers:",
+      },
+      {
+        type: "list",
+        items: [
+          "Parapet caps and counterflashing",
+          "Stucco cracks where the roof meets the wall",
+          "Scuppers and canales",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Sometimes a parapet repair solves what looked like a failed roof. See [what parapet repair is](/blog/what-is-parapet-repair).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Does a Roof Inspection Help You Decide?",
+      },
+      {
+        type: "paragraph",
+        text: "A professional inspection gives you facts instead of guesses:",
+      },
+      {
+        type: "list",
+        items: [
+          "Roof age and remaining life",
+          "How widespread the damage is",
+          "Decking and attic condition",
+          "Flashing, parapets and penetrations",
+          "Whether repair, restoration or replacement makes sense",
+          "Photos and a written report",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "See [what a roof inspection includes](/blog/what-does-a-roof-inspection-include).",
+      },
+      {
+        type: "image",
+        src: "/images/blog/roof-repair-vs-replacement/inspector-on-tile-roof.webp",
+        alt: "Roof inspector in a hard hat and safety vest working on a tile roof, seen from above",
+        caption: "A walk of the whole roof, not just the leaking corner, is what separates a repair you'll only make once from one you'll be making again next year.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is it better to repair or replace a roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Repair is better when damage is limited and the roof is young. Replacement is better when the roof is old, damage is widespread or leaks keep coming back.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How do I know if my roof needs to be replaced?",
+      },
+      {
+        type: "paragraph",
+        text: "Common signs include age near the end of its lifespan, widespread curling or missing shingles, many cracked tiles, repeated leaks, sagging decking and heavy granule loss.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What is the 30% rule for roof replacement?",
+      },
+      {
+        type: "paragraph",
+        text: "It's a rule of thumb that when damage covers about 30% or more of the roof, replacing the whole roof often costs less over time than repairing it.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can you replace just part of a roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Sometimes. Partial replacement can work for one damaged section, but colors may not match and warranties may not cover the whole roof.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is it worth repairing an old roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Usually only for small, urgent problems. An old roof that needs repairs often needs more soon after, so replacement may be the better investment.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can a flat roof be restored instead of replaced?",
+      },
+      {
+        type: "paragraph",
+        text: "Often yes. A silicone restoration can extend the life of a sound, mostly dry flat roof without tear-off.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Roof Repair vs Replacement",
+      },
+      {
+        type: "paragraph",
+        text: "When weighing roof repair vs replacement, look at age, how widespread the damage is, decking condition and cost over time. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Repair limited damage on a young or middle-aged roof.",
+          "Replace when the roof is near the end of its life, damage is widespread or leaks keep returning.",
+          "Check parapets and stucco transitions first, and let an inspection guide the decision.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. We'll give you an honest answer on whether your roof needs [roof repairs](/roofing/roof-repairs) or a full [roof replacement](/roofing/roof-replacements), starting with a thorough [roof inspection](/roofing/roof-inspections). Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact).",
+      },
+    ],
+  },
+  {
+    slug: "how-much-does-stucco-repair-cost",
+    title: "How Much Does Stucco Repair Cost? What Drives the Price",
+    excerpt: "Two cracks that look identical from the street can lead to very different bills. What sets the price, why hidden water changes everything, and how to compare quotes.",
+    metaTitle: "How Much Does Stucco Repair Cost? Price Guide",
+    metaDescription: "How much does stucco repair cost? See what drives the price of crack repair, patching and re-stucco, plus texture matching costs.",
+    category: "Stucco",
+    tags: [
+      "stucco repair",
+      "stucco cost",
+      "stucco cracks",
+      "texture matching",
+      "remediation",
+      "parapet",
+      "EIFS",
+    ],
+    publishedAt: "2026-12-10",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/how-much-does-stucco-repair-cost/stucco-wall-patch-drying.webp",
+    featuredImageAlt: "Stucco wall with a large fresh patch drying, beside a bucket and drop cloth at the base of the wall",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: ["/stucco", "/roofing/roof-repairs", "/roofing/roof-inspections"],
+    keywords: [
+      "how much does stucco repair cost",
+      "stucco repair cost las cruces",
+      "stucco crack repair price",
+      "stucco patch cost",
+      "stucco remediation cost",
+    ],
+    faqs: [
+      {
+        question: "How much does it cost to repair a small stucco crack?",
+        answer: "Small hairline cracks are usually the least expensive stucco repair, though many contractors have a minimum charge because the finish still has to be mixed and matched.",
+      },
+      {
+        question: "Why is stucco repair so expensive?",
+        answer: "Most of the cost is skilled labor, especially layering the coats correctly and matching the texture and color. Hidden water damage adds lath, sheathing and flashing work.",
+      },
+      {
+        question: "Is it cheaper to repair or replace stucco?",
+        answer: "Repair is usually much cheaper when damage is limited. Replacement or remediation makes sense when moisture damage is widespread behind the stucco.",
+      },
+      {
+        question: "Can you patch stucco so it doesn't show?",
+        answer: "Yes, with careful texture and color matching. Smooth and Santa Fe finishes are hardest to match, so refinishing to a corner or control joint gives the best result.",
+      },
+      {
+        question: "Does homeowners insurance cover stucco repair?",
+        answer: "It may cover sudden damage, such as from a vehicle or storm. Damage from long-term leaks or wear is usually not covered.",
+      },
+      {
+        question: "How long does stucco repair take?",
+        answer: "Small repairs can be done in a day or two. Larger repairs take longer because each coat needs time to cure.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Stucco repair can cost anywhere from a modest amount for sealing a few hairline cracks to many thousands of dollars for large patches, hidden water damage or re-stuccoing a full wall. The price depends mostly on the size of the damaged area, whether water has gotten behind the stucco, whether lath or sheathing must be replaced, wall height and access, and how hard it is to match the existing texture and color.",
+      },
+      {
+        type: "paragraph",
+        text: "\"How much does stucco repair cost?\" is a fair question with an unsatisfying short answer: it depends on what's behind the crack. Two cracks that look identical from the street can lead to very different jobs. One is a cosmetic shrinkage crack. The other lets water into the wall and has been rotting the sheathing for years.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide explains how stucco repair is priced, what each type of repair involves, what makes the cost go up, how re-stucco and remediation compare, why waiting costs more, how parapets and roof leaks affect the price, and how to compare stucco repair quotes.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Stucco Repair Cost",
+      },
+      {
+        type: "list",
+        items: [
+          "**Lowest cost:** sealing or patching hairline cracks and small areas.",
+          "**Moderate cost:** larger patches, impact damage and cracks that need routing and refinishing.",
+          "**Highest cost:** hidden water damage, lath and sheathing replacement, and full wall re-stucco or remediation.",
+          "**Biggest price drivers:** area, hidden damage, access, and texture and color matching.",
+          "**Often overlooked:** refinishing a whole wall section so the repair doesn't show.",
+          "**Best first step:** an on-site inspection, with moisture testing if water damage is suspected.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Is Stucco Repair Priced?",
+      },
+      {
+        type: "paragraph",
+        text: "Contractors usually price stucco repair based on:",
+      },
+      {
+        type: "list",
+        items: [
+          "**The size of the area,** often by square foot for larger patches or as a set price for small repairs",
+          "**The type of repair,** from crack sealing to full three-coat rebuilds",
+          "**Labor,** which makes up a large share of stucco work",
+          "**Materials,** including lath, base coats, finish coat and color",
+          "**Access,** such as ladders, scaffolding or lifts",
+          "**Finish matching,** which can mean refinishing beyond the damaged area",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Small repairs often carry a minimum charge because the crew still has to mix materials and match the finish, even for a tiny patch. A detailed [stucco repair estimate](/stucco) should break these items out so you can see where the money goes.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Does Each Type of Stucco Repair Involve?",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Hairline Cracks",
+      },
+      {
+        type: "paragraph",
+        text: "Thin shrinkage cracks are common and often cosmetic. They're usually cleaned and sealed with a compatible material, then blended into the finish. These are the least expensive repairs. See [what causes stucco cracks](/blog/what-causes-stucco-cracks).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Larger Cracks",
+      },
+      {
+        type: "paragraph",
+        text: "Wider cracks are often routed open, filled with stucco patching material and refinished. If the crack follows a structural line or keeps reopening, the cause has to be addressed too.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Patches and Holes",
+      },
+      {
+        type: "paragraph",
+        text: "Holes from removed fixtures, impact damage or small failed areas are cut back to sound stucco, rebuilt in layers with new lath if needed, and finished to match.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Impact Damage",
+      },
+      {
+        type: "paragraph",
+        text: "Damage from vehicles, equipment or hail may break through the finish and base coats, so it needs a full layered repair.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Water-Damaged Areas",
+      },
+      {
+        type: "paragraph",
+        text: "When water has gotten behind the stucco, the damaged stucco is removed, rotted sheathing and lath are replaced, the water-resistive barrier and flashing are corrected, and the wall is rebuilt. This is where costs rise quickly.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Makes Stucco Repair Cost More?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Hidden water damage.** Soft spots, staining or bubbling often mean the problem is bigger than it looks.",
+          "**Lath and sheathing replacement.** Rusted lath and rotted sheathing add materials and labor.",
+          "**Height and access.** Second-story walls, parapets and tight spaces need scaffolding or lifts.",
+          "**Texture matching.** Some finishes, especially smooth and Santa Fe, are hard to patch invisibly. See [different types of stucco finishes](/blog/different-types-of-stucco-finishes).",
+          "**Color matching.** Faded walls may need a full wall color coat so the patch doesn't stand out.",
+          "**Flashing corrections** at windows, roof-to-wall transitions and parapets.",
+          "**EIFS.** Repairing EIFS requires rebuilding foam, mesh, base coat and finish in sequence.",
+          "**Commercial buildings.** Larger walls, safety barriers and scheduling around business hours. See [commercial vs residential stucco](/blog/commercial-vs-residential-stucco).",
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/how-much-does-stucco-repair-cost/stucco-patch-texture-match.webp",
+        alt: "Close view of a stucco wall where a new patch meets the existing textured finish",
+        caption: "Matching the surrounding texture is skilled hand work, and on smooth or Santa Fe finishes it often means refinishing out to a corner so the edge never shows.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do Re-Stucco and Remediation Compare With Repair?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Repair** fixes specific damaged areas and blends them into the existing wall.",
+          "**Re-stucco or recoat** applies a new finish coat or new stucco over sound existing stucco to refresh the whole wall or house.",
+          "**Remediation** removes stucco from larger areas to fix widespread moisture damage behind it, then rebuilds the wall system.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Remediation is the most expensive because it involves removal, framing and sheathing repair, new weather barrier and lath, and new stucco. See [what stucco remediation is](/blog/what-is-stucco-remediation).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Does Waiting Make Stucco Repair More Expensive?",
+      },
+      {
+        type: "paragraph",
+        text: "A crack that lets water in doesn't stay small. Over time:",
+      },
+      {
+        type: "list",
+        items: [
+          "Water soaks into the base coats and sheathing behind them",
+          "Lath rusts and loses its grip",
+          "Freeze-thaw cycles on cold January nights widen the cracks",
+          "Rot spreads into framing",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "What could have been a simple crack repair becomes a section rebuild. Catching cracks early is the most effective way to control stucco repair cost. With proper care, stucco can last 50 years or more. See [how long stucco lasts](/blog/how-long-does-stucco-last).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do Parapets and Roof Leaks Affect the Cost?",
+      },
+      {
+        type: "paragraph",
+        text: "On flat-roofed homes and commercial buildings in Las Cruces, a lot of stucco damage starts at the top of the wall. Cracked parapet caps, failed counterflashing and leaking canales let water run down inside the wall. The stucco repair won't last unless the source is fixed too.",
+      },
+      { type: "paragraph", text: "That can mean:" },
+      {
+        type: "list",
+        items: [
+          "Repairing or rebuilding the parapet cap",
+          "Replacing roof-to-wall flashing",
+          "Fixing scuppers and canales",
+          "Then repairing the stucco below",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "See [what parapet repair is](/blog/what-is-parapet-repair). A contractor who handles both roofing and stucco can fix the source and the wall in one project.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Compare Stucco Repair Quotes?",
+      },
+      {
+        type: "paragraph",
+        text: "So, how much does stucco repair cost in a way you can compare? Look at what each quote includes:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Scope:** exact areas and square footage",
+          "**Cause:** whether the source of water is being fixed",
+          "**Repair method:** sealing, patching, or full layered rebuild",
+          "**Lath and sheathing:** included, or priced if found",
+          "**Finish matching:** patch only, or refinish to a natural break",
+          "**Color:** integral color, color coat or paint",
+          "**Access:** scaffolding or lifts",
+          "**Warranty** on the work",
+          "**Cleanup**",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A low quote that patches cracks without fixing the water source often means paying twice.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How much does it cost to repair a small stucco crack?",
+      },
+      {
+        type: "paragraph",
+        text: "Small hairline cracks are usually the least expensive stucco repair, though many contractors have a minimum charge because the finish still has to be mixed and matched.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Why is stucco repair so expensive?",
+      },
+      {
+        type: "paragraph",
+        text: "Most of the cost is skilled labor, especially layering the coats correctly and matching the texture and color. Hidden water damage adds lath, sheathing and flashing work.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is it cheaper to repair or replace stucco?",
+      },
+      {
+        type: "paragraph",
+        text: "Repair is usually much cheaper when damage is limited. Replacement or remediation makes sense when moisture damage is widespread behind the stucco.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can you patch stucco so it doesn't show?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes, with careful texture and color matching. Smooth and Santa Fe finishes are hardest to match, so refinishing to a corner or control joint gives the best result.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Does homeowners insurance cover stucco repair?",
+      },
+      {
+        type: "paragraph",
+        text: "It may cover sudden damage, such as from a vehicle or storm. Damage from long-term leaks or wear is usually not covered.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How long does stucco repair take?",
+      },
+      {
+        type: "paragraph",
+        text: "Small repairs can be done in a day or two. Larger repairs take longer because each coat needs time to cure.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Stucco Repair Cost",
+      },
+      {
+        type: "paragraph",
+        text: "So, how much does stucco repair cost? It depends on size, hidden damage, access and finish matching, and an on-site inspection is the only accurate way to price it. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Hairline cracks cost little to fix. Hidden water damage and lath replacement cost much more.",
+          "Waiting turns small cracks into big repairs, especially with water and freeze-thaw.",
+          "Fix the source, including parapets and flashing, or the repair won't last.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. Our [stucco repair](/stucco) services cover crack repair, patching, water damage, texture and color matching, EIFS and parapets, and we provide itemized estimates. Because we also handle [roof repairs](/roofing/roof-repairs), we fix the roof leaks that cause many stucco problems. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact).",
+      },
+    ],
+  },
+  {
+    slug: "flat-roof-maintenance",
+    title: "Flat Roof Maintenance: A Seasonal Checklist for Las Cruces",
+    excerpt: "Flat roofs don't forgive neglect the way a pitched roof sometimes does. A season-by-season checklist for drains, seams, parapets and coatings.",
+    metaTitle: "Flat Roof Maintenance: A Las Cruces Guide",
+    metaDescription: "Flat roof maintenance made simple: a seasonal checklist for drains, seams, parapets and coatings to help flat roofs last longer.",
+    category: "Roof Maintenance",
+    tags: [
+      "flat roof",
+      "maintenance",
+      "drainage",
+      "canales",
+      "parapet",
+      "roof coating",
+      "commercial roofing",
+    ],
+    publishedAt: "2026-12-10",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/flat-roof-maintenance/roofer-coating-flat-roof.webp",
+    featuredImageAlt: "Roofer applying a reflective coating across a white flat roof, with rooftop units and a parapet behind",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/roof-maintenance",
+      "/roofing/silicone-roof-restoration",
+      "/roofing/roof-inspections",
+    ],
+    keywords: [
+      "flat roof maintenance",
+      "flat roof maintenance checklist",
+      "flat roof care las cruces",
+      "when to recoat a flat roof",
+      "commercial flat roof maintenance",
+    ],
+    faqs: [
+      {
+        question: "How often should a flat roof be inspected?",
+        answer: "At least twice a year, ideally before and after monsoon season, plus after major wind, dust or hail storms.",
+      },
+      {
+        question: "What is the most important flat roof maintenance task?",
+        answer: "Keeping drains, scuppers and canales clear. Blocked drainage causes ponding, which leads to leaks and faster wear.",
+      },
+      {
+        question: "How long does a flat roof last with good maintenance?",
+        answer: "Most flat roofs last about 15 to 25 years depending on the system, and good maintenance helps them reach the upper end of that range.",
+      },
+      {
+        question: "Can I walk on my flat roof?",
+        answer: "Occasional careful walking is usually fine, but avoid soft spots, skylights and parapet edges. Heavy foot traffic and sharp tools can damage the membrane.",
+      },
+      {
+        question: "When should a flat roof be recoated?",
+        answer: "When the coating has worn thin, cracked, peeled or lost reflectivity. Recoating at the right time extends the roof's life for much less than replacement.",
+      },
+      {
+        question: "Does flat roof maintenance affect my warranty?",
+        answer: "Yes. Many flat roof and coating warranties require regular, documented maintenance to stay valid.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Flat roof maintenance means keeping drains, scuppers and canales clear, checking seams, flashing, parapets and penetrations for damage, removing debris, and recoating when the surface wears thin. Most flat roofs should be inspected at least twice a year, ideally before and after monsoon season, plus after major wind or hail storms.",
+      },
+      {
+        type: "paragraph",
+        text: "Flat roofs are everywhere in Las Cruces, on Pueblo Revival and Territorial homes and nearly every commercial building in town. They work well in the desert, but they don't forgive neglect the way a pitched roof sometimes does. Water sits instead of running off, debris collects against parapets, and a small open seam can leak for months before anyone notices.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide covers why flat roofs need more maintenance, a season-by-season checklist, what to check on every visit, what homeowners can do and what needs a roofer, when to recoat, warning signs that maintenance has turned into repair, and how commercial flat roof maintenance differs.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Flat Roof Maintenance",
+      },
+      {
+        type: "list",
+        items: [
+          "**Inspect:** at least twice a year, before and after monsoon season.",
+          "**Also inspect:** after major wind, dust or hail storms.",
+          "**Top priority:** keep drains, scuppers and canales clear.",
+          "**Check:** seams, flashing, parapets, penetrations and coatings.",
+          "**Watch for:** ponding, blisters, cracks, open seams and loose edges.",
+          "**Recoat:** when the coating has worn thin or cracked, often every 10 to 20 years depending on the system.",
+          "**Avoid:** heavy foot traffic and sharp tools on the membrane.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Do Flat Roofs Need More Maintenance Than Pitched Roofs?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Water drains slowly.** Even with proper slope, water sits longer on a flat roof and tests every seam.",
+          "**Debris collects.** Dust, leaves and tumbleweeds blow onto the roof and pile up at parapets and drains.",
+          "**Parapets add joints.** Every parapet has a cap, flashing and roof-to-wall transition that can fail.",
+          "**Equipment adds penetrations.** HVAC units, swamp coolers and vents each need flashing.",
+          "**Foot traffic.** Technicians walking to rooftop equipment can puncture or wear the membrane.",
+          "**Sun exposure.** Las Cruces gets 300+ sunny days a year, which wears down membranes and coatings.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Regular flat roof maintenance catches these problems while they're small.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/flat-roof-maintenance/rooftop-equipment-flat-roof.webp",
+        alt: "Overhead view of rooftop solar panels and equipment on a white flat roof membrane",
+        caption: "Every unit, rack and curb on a flat roof is a penetration to flash, an obstacle for water, and a reason someone will walk the membrane.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Seasonal Flat Roof Maintenance Checklist",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Spring (March to May): After the Winds",
+      },
+      {
+        type: "list",
+        items: [
+          "Clear dust, sand and debris from the roof surface",
+          "Clear scuppers, canales and drains",
+          "Check membrane edges and seams for wind damage",
+          "Look for loose flashing or parapet caps",
+          "Check around rooftop equipment",
+        ],
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Before Monsoon Season (June)",
+      },
+      {
+        type: "list",
+        items: [
+          "Clear every drain, scupper and canale",
+          "Reseal open seams and failed flashing",
+          "Check parapet caps and stucco for cracks",
+          "Look for low spots that could hold water",
+          "Make sure rooftop equipment is secure",
+        ],
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "After Monsoon Season (October)",
+      },
+      {
+        type: "list",
+        items: [
+          "Look for ponding areas and water rings. See [what ponding water on a flat roof is](/blog/what-is-ponding-water-on-a-flat-roof).",
+          "Check for storm, wind or hail damage",
+          "Inspect seams, edges and flashing",
+          "Check ceilings and walls inside for new stains",
+          "Schedule repairs before winter",
+        ],
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Before Winter (November to December)",
+      },
+      {
+        type: "list",
+        items: [
+          "Seal cracks in parapets and stucco before freeze-thaw cycles",
+          "Clear drains so meltwater can escape",
+          "Check around penetrations",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "See [how to prepare your roof for winter](/blog/how-to-prepare-your-roof-for-winter).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Should You Check During Every Flat Roof Inspection?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Drains, scuppers and canales:** clear, sealed and flowing freely. See [what canales on a roof are](/blog/what-are-canales-on-a-roof).",
+          "**Seams and laps:** tightly sealed, with no lifting edges.",
+          "**Membrane surface:** no blisters, cracks, punctures or bare spots.",
+          "**Coating:** intact, with no peeling, chalking or thin areas.",
+          "**Parapets:** caps intact, counterflashing tight, no stucco cracks.",
+          "**Penetrations:** pipe boots, vents, HVAC curbs and skylights sealed.",
+          "**Edges and metal:** drip edge, coping and termination bars secure.",
+          "**Interior:** no new ceiling stains or wall damage below the roof.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Can a Homeowner Do, and What Needs a Roofer?",
+      },
+      { type: "paragraph", text: "**Homeowners can safely:**" },
+      {
+        type: "list",
+        items: [
+          "Watch for ceiling stains and wall damage",
+          "Check from the ground or a safe vantage point for debris and ponding",
+          "Keep trees trimmed away from the roof",
+          "Clear easily reachable debris from scuppers, if safe",
+        ],
+      },
+      { type: "paragraph", text: "**A roofer should handle:**" },
+      {
+        type: "list",
+        items: [
+          "Walking the roof, especially near parapets, skylights or soft spots",
+          "Seam and flashing repair",
+          "Coating repairs and recoating",
+          "Moisture checks on older roofs",
+          "Anything involving ladders on two-story buildings",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A [roof maintenance](/roofing/roof-maintenance) visit covers all of this in one trip and documents the roof's condition for warranty records. See [what a roof maintenance plan is](/blog/what-is-a-roof-maintenance-plan).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "When Should a Flat Roof Be Recoated?",
+      },
+      {
+        type: "paragraph",
+        text: "Coatings protect flat roofs from UV and water, but they wear over time. Signs it's time to recoat:",
+      },
+      {
+        type: "list",
+        items: [
+          "The coating has worn thin and the base membrane shows through",
+          "Cracks, peeling or chalking across the surface",
+          "The roof is no longer reflective",
+          "The coating's expected life is nearly over",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Recoating at the right time is much cheaper than replacing the roof later. Silicone coatings are a common choice for Las Cruces flat roofs because they handle UV and standing water well. See [what silicone roof restoration is](/blog/what-is-silicone-roof-restoration) and our [silicone roof restoration](/roofing/silicone-roof-restoration) service.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are the Signs That Maintenance Has Turned Into Repair?",
+      },
+      {
+        type: "list",
+        items: [
+          "Active leaks or new ceiling stains",
+          "Ponding that lasts more than 48 hours",
+          "Large blisters or soft spots",
+          "Open seams or edges peeling back",
+          "Cracked or broken parapet caps",
+          "Wet insulation or a spongy feel when walked on",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "These need a repair, not just cleaning. If problems are widespread, the roof may be near the end of its life. See [how long a flat roof lasts](/blog/how-long-does-a-flat-roof-last).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Does Flat Roof Maintenance Differ by Roof Type?",
+      },
+      {
+        type: "list",
+        items: [
+          "**TPO:** check seams for separation and watch for punctures. See [what TPO roofing is](/blog/what-is-tpo-roofing).",
+          "**Modified bitumen:** look for blisters, open laps and granule loss. See [what modified bitumen roofing is](/blog/what-is-modified-bitumen-roofing).",
+          "**Built-up roofs:** watch for blisters, cracking and gravel loss.",
+          "**Coated roofs:** check for thin spots, peeling and cracks at details.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Does Commercial Flat Roof Maintenance Differ?",
+      },
+      {
+        type: "paragraph",
+        text: "Commercial flat roofs are larger and busier, so maintenance is more frequent and more documented.",
+      },
+      {
+        type: "list",
+        items: [
+          "**More equipment:** HVAC units, exhaust fans and vents mean more penetrations to check.",
+          "**More traffic:** service technicians walk the roof often.",
+          "**Larger drains:** internal drains and multiple scuppers need regular clearing.",
+          "**Warranty requirements:** many commercial roof and coating warranties require documented inspections.",
+          "**Restaurants and kitchens:** grease from exhaust fans can damage some membranes and needs regular cleanup.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Many commercial owners schedule inspections two to four times a year.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How often should a flat roof be inspected?",
+      },
+      {
+        type: "paragraph",
+        text: "At least twice a year, ideally before and after monsoon season, plus after major wind, dust or hail storms.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What is the most important flat roof maintenance task?",
+      },
+      {
+        type: "paragraph",
+        text: "Keeping drains, scuppers and canales clear. Blocked drainage causes ponding, which leads to leaks and faster wear.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How long does a flat roof last with good maintenance?",
+      },
+      {
+        type: "paragraph",
+        text: "Most flat roofs last about 15 to 25 years depending on the system, and good maintenance helps them reach the upper end of that range.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can I walk on my flat roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Occasional careful walking is usually fine, but avoid soft spots, skylights and parapet edges. Heavy foot traffic and sharp tools can damage the membrane.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "When should a flat roof be recoated?",
+      },
+      {
+        type: "paragraph",
+        text: "When the coating has worn thin, cracked, peeled or lost reflectivity. Recoating at the right time extends the roof's life for much less than replacement.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Does flat roof maintenance affect my warranty?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. Many flat roof and coating warranties require regular, documented maintenance to stay valid.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Flat Roof Maintenance",
+      },
+      {
+        type: "paragraph",
+        text: "Good flat roof maintenance is simple but consistent: keep water moving, catch small problems early and protect the surface from the sun. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Inspect at least twice a year, before and after monsoon season, and after major storms.",
+          "Keep drains, scuppers and canales clear, and check seams, parapets and penetrations every visit.",
+          "Recoat on time, and repair leaks, blisters and open seams before they spread.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. Our [flat roof maintenance](/roofing/roof-maintenance) service covers drain clearing, seam and flashing repair, parapet inspections and recoating for homes and commercial buildings. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact) to schedule your next inspection.",
+      },
+    ],
+  },
+  {
+    slug: "what-does-hail-damage-look-like-on-a-roof",
+    title: "What Does Hail Damage Look Like on a Roof? Signs by Roof Type",
+    excerpt: "Bruised shingles, cracked tiles, dented metal and punctured membranes. What to look for on each roof type, and the ground-level signs that tell you to look up.",
+    metaTitle: "What Does Hail Damage Look Like on a Roof?",
+    metaDescription: "What does hail damage look like on a roof? See signs on shingles, tile, metal and flat roofs, and when to call a roofer for help.",
+    category: "Storm Damage",
+    tags: [
+      "hail damage",
+      "storm damage",
+      "shingles",
+      "tile roof",
+      "metal roofing",
+      "insurance",
+      "roof inspection",
+    ],
+    publishedAt: "2026-12-10",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/what-does-hail-damage-look-like-on-a-roof/shingle-roof-edge-gutter.webp",
+    featuredImageAlt: "Asphalt shingle roof edge above a gutter, with a tool bag resting on the shingles",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/roof-inspections",
+      "/roofing/roof-repairs",
+      "/roofing/emergency-roofing",
+    ],
+    keywords: [
+      "what does hail damage look like on a roof",
+      "hail damage roof las cruces",
+      "shingle hail bruises",
+      "hail damage insurance claim roof",
+      "cosmetic vs functional hail damage",
+    ],
+    faqs: [
+      {
+        question: "How do I know if my roof has hail damage?",
+        answer: "Look for dented gutters, downspouts and AC units, and heavy granules in the gutters. On the roof, signs include shingle bruises, missing granules, cracked tiles, dents on metal and punctures on flat roofs. A roofer can confirm it.",
+      },
+      {
+        question: "Does hail damage always cause leaks?",
+        answer: "No. Some hail damage is cosmetic. But functional damage, like cracked tiles or bruised shingles, can lead to leaks weeks or months later.",
+      },
+      {
+        question: "What size hail damages a roof?",
+        answer: "Larger hail is more likely to cause damage, especially on older or brittle roofs. Even smaller hail can damage aging shingles or coatings.",
+      },
+      {
+        question: "Should I file an insurance claim for hail damage?",
+        answer: "If an inspection finds significant functional damage, contact your insurer. Document the storm and damage with photos first.",
+      },
+      {
+        question: "How long do I have to report hail damage?",
+        answer: "It depends on your policy. Many insurers have time limits, so report damage as soon as possible after the storm.",
+      },
+      {
+        question: "Can hail damage a metal roof?",
+        answer: "Yes. Hail can dent metal panels, trim and vents. Many dents are cosmetic, but damage that cracks the finish or opens seams is functional.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Hail damage on a roof usually looks like dark, soft \"bruises\" or missing granules on shingles, cracked or chipped tiles, round dents on metal panels and vents, and punctures, cracked coatings or split seams on flat roofs. You'll often see related signs around the house too, such as dented gutters, downspouts, AC fins and window screens. Some hail damage is cosmetic, but damage that breaks the roof's surface can lead to leaks.",
+      },
+      {
+        type: "paragraph",
+        text: "Hail doesn't hit southern New Mexico often, but when it does, it can do a lot of damage in a few minutes. Monsoon thunderstorms in summer and the occasional spring storm can drop hail across Las Cruces and the farm country around Hatch. The damage isn't always obvious from the ground, and some of it doesn't cause leaks until months later.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide answers \"what does hail damage look like on a roof?\" for shingles, tile, metal and flat roofs, then covers the signs to look for around your home, how to check safely, cosmetic versus functional damage, when hail season hits here, and how inspections and insurance claims usually work.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Hail Damage on Roofs",
+      },
+      {
+        type: "list",
+        items: [
+          "**Shingles:** dark spots or bruises, missing granules, cracks and exposed mat.",
+          "**Tile:** cracks, chips and broken corners.",
+          "**Metal:** round dents in panels, trim and vents.",
+          "**Flat roofs:** punctures, cracked coating, bruised membrane and split seams.",
+          "**Around the house:** dented gutters, downspouts, AC units, mailboxes and screens.",
+          "**Size matters:** larger hail is more likely to cause roof damage.",
+          "**When it happens here:** mostly during summer monsoon storms, with occasional spring storms.",
+          "**Best next step:** a professional roof inspection soon after the storm.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Does Hail Damage Look Like on Asphalt Shingles?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Bruises:** dark spots where hail knocked granules loose. They may feel soft, like a bruise on an apple, when pressed.",
+          "**Granule loss:** bare or shiny spots where the asphalt or fiberglass mat shows through.",
+          "**Granules in gutters:** a sudden heavy buildup after a storm.",
+          "**Cracks:** circular or radial cracks in the shingle.",
+          "**Torn or broken edges:** especially on older, brittle shingles.",
+          "**Random pattern:** hail hits are scattered, unlike wear, which tends to be even.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Granule loss exposes the asphalt to UV, which speeds up aging in the Las Cruces sun. See [what asphalt shingle roofing is](/blog/what-is-asphalt-shingle-roofing).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Does Hail Damage Look Like on Tile Roofs?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Cracked tiles:** cracks running across the tile",
+          "**Chips and broken corners:** pieces knocked off edges",
+          "**Shattered tiles:** on severe impacts",
+          "**Debris:** tile fragments in gutters or on the ground",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Cracked tiles let water reach the underlayment beneath. Because tiles can crack without moving, damage isn't always visible from the ground. Clay and concrete tile both resist hail fairly well, but large hail can break either. See [clay vs concrete roof tiles](/blog/clay-vs-concrete-roof-tiles).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Does Hail Damage Look Like on Metal Roofs?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Round dents** in panels, ridge caps and trim",
+          "**Dented vents, flashing and gutters**",
+          "**Chipped or cracked paint** at impact points",
+          "**Damaged seams or fasteners** on severe impacts",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Many dents on metal roofs are cosmetic and don't affect performance. Damage becomes functional when dents crack the paint finish, open seams or loosen fasteners. Some insurance policies treat cosmetic and functional metal roof damage differently. See [what metal roofing is](/blog/what-is-metal-roofing).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Does Hail Damage Look Like on Flat Roofs?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Punctures or fractures** in the membrane",
+          "**Cracked or crazed coating** in circular patterns",
+          "**Bruised membrane** with damaged insulation underneath",
+          "**Split seams or damaged flashing**",
+          "**Dented rooftop equipment,** vents and HVAC fins",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "On flat roofs, hail damage often hides under the surface. Insulation can be crushed even when the membrane looks fine, which can lead to ponding and leaks later. See [what ponding water on a flat roof is](/blog/what-is-ponding-water-on-a-flat-roof).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Other Signs of Hail Damage Can You See Around the House?",
+      },
+      {
+        type: "paragraph",
+        text: "These are easy to check from the ground and often point to roof damage:",
+      },
+      {
+        type: "list",
+        items: [
+          "Dents in gutters, downspouts and fascia metal",
+          "Dented AC condenser fins",
+          "Damaged window screens",
+          "Chipped paint on siding or trim",
+          "Dents on mailboxes, fences and outdoor furniture",
+          "Dents on vehicles parked outside",
+          "Broken or stripped plants and shrubs",
+          "Spatter marks on driveways, decks or stucco",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If you see several of these, have the roof checked.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/what-does-hail-damage-look-like-on-a-roof/gutter-shingle-edge-closeup.webp",
+        alt: "Close view of an asphalt shingle roof edge meeting a gutter",
+        caption: "The gutter is the easiest place to start. Fresh dents in the metal, or a sudden heap of granules washed down from the shingles, are the clearest ground-level signs of a hail hit.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Check for Hail Damage Safely?",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "**Stay off the roof,** especially right after a storm when it may be wet.",
+          "**Look from the ground** with binoculars for missing granules, cracked tiles, dents or debris.",
+          "**Check gutters and downspouts** for dents and heavy granule buildup.",
+          "**Look inside** for ceiling stains or attic leaks.",
+          "**Take photos** of everything with dates.",
+          "**Schedule a professional [roof inspection](/roofing/roof-inspections).** A roofer can safely check the whole roof and document damage. See [what a roof inspection includes](/blog/what-does-a-roof-inspection-include).",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Is Hail Damage Cosmetic or Functional?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Cosmetic damage** changes how the roof looks but not how it works, such as small dents on metal or minor marks on tile.",
+          "**Functional damage** affects the roof's ability to keep water out or shortens its life, such as cracked tiles, bruised shingles that lose granules, punctured membranes and opened seams.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Functional damage can lead to leaks weeks or months after the storm, which is why prompt inspection matters even if nothing is leaking yet.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "When Is Hail Season in Southern New Mexico?",
+      },
+      {
+        type: "paragraph",
+        text: "Most hail in the Las Cruces area comes with **summer monsoon thunderstorms,** roughly July through September. **Spring storms** can also bring hail. Hail is less common here than on the plains of eastern New Mexico or Texas, but strong storms can still produce it, especially in agricultural areas like **Hatch** and across Doña Ana County.",
+      },
+      {
+        type: "paragraph",
+        text: "The same storms bring 50 to 70 mph downbursts and heavy rain, so hail damage often comes with wind damage. See [how much wind a roof can withstand](/blog/how-much-wind-can-a-roof-withstand).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do Inspections and Insurance Claims Work After Hail?",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "**Document the storm:** date, time and photos of hail if possible.",
+          "**Get a roof inspection** from a licensed local roofer.",
+          "**Review the findings** with photos showing damage.",
+          "**Contact your insurer** if there's significant damage.",
+          "**Meet the adjuster,** ideally with your roofer present.",
+          "**Decide on repair or replacement** based on the damage. See [roof repair vs replacement](/blog/roof-repair-vs-replacement).",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Be careful with storm chasers who show up after hail. Choose an established local contractor. See [how to choose a roofing contractor](/blog/how-to-choose-a-roofing-contractor).",
+      },
+      {
+        type: "paragraph",
+        text: "If hail has caused an active leak, see [what to do when your roof leaks during a storm](/blog/what-to-do-when-your-roof-leaks-during-a-storm).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How do I know if my roof has hail damage?",
+      },
+      {
+        type: "paragraph",
+        text: "Look for dented gutters, downspouts and AC units, and heavy granules in the gutters. On the roof, signs include shingle bruises, missing granules, cracked tiles, dents on metal and punctures on flat roofs. A roofer can confirm it.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Does hail damage always cause leaks?",
+      },
+      {
+        type: "paragraph",
+        text: "No. Some hail damage is cosmetic. But functional damage, like cracked tiles or bruised shingles, can lead to leaks weeks or months later.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What size hail damages a roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Larger hail is more likely to cause damage, especially on older or brittle roofs. Even smaller hail can damage aging shingles or coatings.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Should I file an insurance claim for hail damage?",
+      },
+      {
+        type: "paragraph",
+        text: "If an inspection finds significant functional damage, contact your insurer. Document the storm and damage with photos first.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How long do I have to report hail damage?",
+      },
+      {
+        type: "paragraph",
+        text: "It depends on your policy. Many insurers have time limits, so report damage as soon as possible after the storm.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can hail damage a metal roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. Hail can dent metal panels, trim and vents. Many dents are cosmetic, but damage that cracks the finish or opens seams is functional.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Hail Damage",
+      },
+      {
+        type: "paragraph",
+        text: "So, what does hail damage look like on a roof? Bruised or bare shingles, cracked tiles, dented metal and punctured or cracked flat roofs, plus dents around the house. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Check gutters, downspouts and AC units first, then have the roof inspected.",
+          "Functional damage can cause leaks months later, even if nothing leaks today.",
+          "Document everything and work with a licensed local roofer, not a storm chaser.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Hatch, Mesilla, University Park, Anthony, Deming and El Paso. Our [roof inspections](/roofing/roof-inspections) document hail damage with photos for insurance, and our [roof repairs](/roofing/roof-repairs) fix bruised shingles, cracked tiles, dented metal and damaged flat roofs. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact) for a hail damage roof inspection.",
+      },
+    ],
+  },
 ];
