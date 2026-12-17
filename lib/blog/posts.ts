@@ -15820,4 +15820,1668 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "silicone-vs-acrylic-roof-coating",
+    title: "Silicone vs Acrylic Roof Coating: Which Is Better for Your Flat Roof?",
+    excerpt: "One shrugs off standing water, the other costs less and stays whiter. How silicone and acrylic coatings compare on ponding, sun, dust, cost and recoating.",
+    metaTitle: "Silicone vs Acrylic Roof Coating: Which Is Better?",
+    metaDescription: "Silicone vs acrylic roof coating compared: ponding, UV, lifespan, cost and recoating, plus which coating suits Las Cruces flat roofs.",
+    category: "Roofing Materials",
+    tags: [
+      "roof coating",
+      "silicone coating",
+      "acrylic coating",
+      "flat roof",
+      "ponding water",
+      "roof restoration",
+    ],
+    publishedAt: "2026-12-17",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/silicone-vs-acrylic-roof-coating/roller-applying-roof-coating.webp",
+    featuredImageAlt: "Close view of a roller spreading wet reflective coating across a flat roof beside a worker's boots",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/silicone-roof-restoration",
+      "/roofing/roof-maintenance",
+      "/roofing/roof-inspections",
+    ],
+    keywords: [
+      "silicone vs acrylic roof coating",
+      "best roof coating for flat roofs",
+      "roof coating las cruces",
+      "acrylic roof coating ponding water",
+      "can you put silicone over acrylic roof coating",
+    ],
+    faqs: [
+      {
+        question: "Is silicone or acrylic roof coating better?",
+        answer: "Silicone is usually better for flat roofs that hold water and for intense sun, while acrylic is a good lower-cost choice for roofs that drain well.",
+      },
+      {
+        question: "Can acrylic roof coating handle ponding water?",
+        answer: "Generally no. Acrylic coatings are water-based and can soften or fail under long-term standing water, so most aren't warrantied for ponding areas.",
+      },
+      {
+        question: "Can you put silicone over acrylic roof coating?",
+        answer: "Usually yes, after the acrylic is cleaned, repaired and primed as the manufacturer requires.",
+      },
+      {
+        question: "Can you put acrylic over silicone?",
+        answer: "Usually not. Most coatings, including acrylic, don't bond well to silicone, so silicone roofs are typically recoated with silicone.",
+      },
+      {
+        question: "Does silicone roof coating get dirty?",
+        answer: "It can hold dust more than acrylic, which may reduce reflectivity over time. Periodic cleaning and rain help keep it brighter.",
+      },
+      {
+        question: "How long does a roof coating last?",
+        answer: "It depends on the coating type, the thickness applied and the roof underneath. Thicker silicone systems often carry longer warranties than acrylic.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Silicone roof coatings resist ponding water and UV better than acrylic and are usually the stronger choice for low-slope roofs that hold water. Acrylic roof coatings cost less, stay bright and reflective, and work well on roofs that drain properly. The right choice depends on how your roof drains, your budget, and how you plan to recoat it in the future.",
+      },
+      {
+        type: "paragraph",
+        text: "Roof coatings are one of the most cost-effective ways to extend the life of a flat roof. A coating can seal small leaks, protect the membrane from the sun and reflect heat, often for far less than a new roof. But the two most common coatings, silicone and acrylic, behave very differently, especially in a place like Las Cruces, where the sun is intense most of the year and monsoon storms can leave water standing on a roof.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide compares silicone vs acrylic roof coating on ponding water, UV and heat, lifespan, cost, dirt pickup, recoating and application weather, then explains which works better here, which roofs can be coated, whether you can switch between them, and how thickness and warranties work.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Silicone vs Acrylic Roof Coating",
+      },
+      {
+        type: "list",
+        items: [
+          "**Silicone:** resists ponding water, excellent UV resistance, higher cost, attracts more dirt over time.",
+          "**Acrylic:** water-based, lower cost, highly reflective, not designed for ponding water.",
+          "**Ponding water:** silicone handles it; acrylic generally doesn't.",
+          "**Recoating:** silicone usually only bonds to silicone; acrylic can be recoated with acrylic or silicone.",
+          "**Application weather:** acrylic needs warm, dry conditions to cure; silicone is more forgiving of humidity.",
+          "**Lifespan:** depends mainly on coating thickness and roof condition; silicone systems often carry longer warranties.",
+          "**Both:** require a clean, sound, mostly dry roof underneath.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Is a Silicone Roof Coating?",
+      },
+      {
+        type: "paragraph",
+        text: "A silicone roof coating is a liquid-applied, high-solids coating that cures into a seamless, flexible, waterproof layer. It's known for:",
+      },
+      {
+        type: "list",
+        items: [
+          "Resisting standing water without breaking down",
+          "Holding up to intense UV without chalking or eroding quickly",
+          "Staying flexible through daily temperature swings",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Silicone is the coating used in most [silicone roof restoration](/roofing/silicone-roof-restoration) systems on flat roofs. See [what silicone roof restoration is](/blog/what-is-silicone-roof-restoration).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Is an Acrylic Roof Coating?",
+      },
+      {
+        type: "paragraph",
+        text: "An acrylic roof coating is a water-based elastomeric coating that cures as the water evaporates. It's known for:",
+      },
+      {
+        type: "list",
+        items: [
+          "Lower material cost",
+          "Bright white color that reflects sunlight and reduces roof temperature",
+          "Good UV resistance on well-drained roofs",
+          "Easy cleanup and recoating",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Acrylic coatings are common on metal roofs, foam roofs and well-sloped low-slope roofs where water doesn't sit.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do Silicone and Acrylic Roof Coatings Compare?",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Ponding Water",
+      },
+      {
+        type: "list",
+        items: [
+          "**Silicone:** designed to withstand ponding water without softening or losing adhesion.",
+          "**Acrylic:** water-based, so long-term standing water can soften it and cause it to fail. Most acrylic coatings are not warrantied for ponding areas.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If your roof holds water after storms, that alone usually points to silicone. See [what ponding water on a flat roof is](/blog/what-is-ponding-water-on-a-flat-roof).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "UV and Heat",
+      },
+      {
+        type: "list",
+        items: [
+          "**Silicone:** highly resistant to UV and heat, and erodes very slowly.",
+          "**Acrylic:** good UV resistance, but it gradually thins and chalks over time.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Both reflect sunlight when new. In the Las Cruces sun, at around 4,000 feet with 300+ sunny days a year, UV resistance matters.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Dirt Pickup and Reflectivity",
+      },
+      {
+        type: "list",
+        items: [
+          "**Silicone:** its slightly tacky surface tends to hold dust, which can reduce reflectivity over time. Rain and cleaning help.",
+          "**Acrylic:** stays cleaner and whiter longer, which keeps reflectivity higher.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Dust storms and spring winds make dirt pickup a real factor here.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Lifespan",
+      },
+      {
+        type: "paragraph",
+        text: "Coating life depends mostly on how thick the coating is applied and the condition of the roof underneath. In general, silicone systems are often warrantied for longer terms than acrylic at similar thicknesses, especially on roofs with any ponding. See [how long roof coating lasts](/blog/how-long-does-roof-coating-last).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Cost",
+      },
+      {
+        type: "list",
+        items: [
+          "**Silicone:** higher material cost per gallon, but often applied in fewer coats.",
+          "**Acrylic:** lower material cost, but may need more coats to reach the same thickness.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Total installed cost depends on the roof's condition, prep work and the thickness required.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Recoating",
+      },
+      {
+        type: "list",
+        items: [
+          "**Silicone:** new silicone bonds well to old silicone, but most other coatings don't stick to silicone. Once a roof is silicone, future recoats are usually silicone.",
+          "**Acrylic:** can be recoated with acrylic, or with silicone after proper cleaning and priming.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Application Weather",
+      },
+      {
+        type: "list",
+        items: [
+          "**Silicone:** can often be applied in a wider range of conditions and becomes rain-resistant quickly after application.",
+          "**Acrylic:** needs warm, dry weather to cure, and rain shortly after application can wash it off.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "In Las Cruces, acrylic work is best timed outside monsoon season and away from cold nights.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Silicone vs Acrylic Roof Coating: Which Is Better in Las Cruces?",
+      },
+      {
+        type: "paragraph",
+        text: "For most flat roofs in Las Cruces, especially Pueblo-style homes and commercial buildings with parapets, silicone is often the better fit because:",
+      },
+      {
+        type: "list",
+        items: [
+          "Monsoon storms can leave water standing behind parapets and at clogged scuppers and canales",
+          "Intense, year-round UV wears down coatings",
+          "Daily temperature swings of 30 to 40 degrees stress the surface",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Acrylic can be a good choice when:",
+      },
+      {
+        type: "list",
+        items: [
+          "The roof is well sloped and drains completely",
+          "Budget is the main concern",
+          "Maximum reflectivity matters most",
+          "It's a metal or foam roof where acrylic is a standard system",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "When comparing silicone vs acrylic roof coating for your building, an inspection of how the roof drains is the deciding factor.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Which Roofs Can Be Coated?",
+      },
+      {
+        type: "paragraph",
+        text: "Both coatings can go over many roof types when the roof is sound:",
+      },
+      {
+        type: "list",
+        items: [
+          "**TPO and other single-ply membranes**, with the right primer. See [what TPO roofing is](/blog/what-is-tpo-roofing).",
+          "**Modified bitumen.** See [what modified bitumen roofing is](/blog/what-is-modified-bitumen-roofing).",
+          "**Built-up roofs**",
+          "**Metal roofs**",
+          "**Spray foam roofs**",
+          "**Existing coatings**, if compatible",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A roof is a poor candidate for coating if it has widespread wet insulation, major structural problems or is at the end of its life. A moisture check helps decide.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/silicone-vs-acrylic-roof-coating/flat-roof-parapet-detail-work.webp",
+        alt: "Buckets and a brush on a dark flat roof beside a stucco parapet, with clay tile on the other side of the wall",
+        caption: "Detail work at the parapet base comes before any coating. Silicone or acrylic, it only performs as well as the roof it goes over.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Can You Switch From One Coating to the Other?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Acrylic to silicone:** usually yes, after cleaning, repairs and the right primer.",
+          "**Silicone to acrylic:** usually not, because acrylic doesn't bond to silicone without removing it or using special products.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "This is why it's worth choosing carefully the first time.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do Coating Thickness and Warranties Work?",
+      },
+      {
+        type: "paragraph",
+        text: "Coating warranties are tied to how thick the coating is applied, measured in mils (thousandths of an inch). Thicker coatings generally earn longer warranty terms. A reputable contractor will:",
+      },
+      {
+        type: "list",
+        items: [
+          "Specify the coating thickness in the proposal",
+          "Measure thickness during application",
+          "Register the warranty when required",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "See [what a roof warranty is](/blog/what-is-a-roof-warranty).",
+      },
+      {
+        type: "paragraph",
+        text: "To keep a coating performing, keep drains clear and inspect it at least twice a year. See [flat roof maintenance](/blog/flat-roof-maintenance).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is silicone or acrylic roof coating better?",
+      },
+      {
+        type: "paragraph",
+        text: "Silicone is usually better for flat roofs that hold water and for intense sun, while acrylic is a good lower-cost choice for roofs that drain well.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can acrylic roof coating handle ponding water?",
+      },
+      {
+        type: "paragraph",
+        text: "Generally no. Acrylic coatings are water-based and can soften or fail under long-term standing water, so most aren't warrantied for ponding areas.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can you put silicone over acrylic roof coating?",
+      },
+      {
+        type: "paragraph",
+        text: "Usually yes, after the acrylic is cleaned, repaired and primed as the manufacturer requires.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can you put acrylic over silicone?",
+      },
+      {
+        type: "paragraph",
+        text: "Usually not. Most coatings, including acrylic, don't bond well to silicone, so silicone roofs are typically recoated with silicone.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Does silicone roof coating get dirty?",
+      },
+      {
+        type: "paragraph",
+        text: "It can hold dust more than acrylic, which may reduce reflectivity over time. Periodic cleaning and rain help keep it brighter.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How long does a roof coating last?",
+      },
+      {
+        type: "paragraph",
+        text: "It depends on the coating type, the thickness applied and the roof underneath. Thicker silicone systems often carry longer warranties than acrylic.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Silicone vs Acrylic Roof Coating",
+      },
+      {
+        type: "paragraph",
+        text: "When choosing between silicone vs acrylic roof coating, start with how your roof drains. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Silicone resists ponding water and UV, which makes it a strong fit for many Las Cruces flat roofs.",
+          "Acrylic costs less and stays more reflective, but it works best on roofs that drain completely.",
+          "Once a roof is coated with silicone, future recoats are usually silicone, so choose carefully.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. Our [silicone roof restoration](/roofing/silicone-roof-restoration) and [roof maintenance](/roofing/roof-maintenance) services help flat roofs last longer, starting with an inspection to see which coating your roof needs. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact) for a [roof coating](/roofing/silicone-roof-restoration) estimate.",
+      },
+    ],
+  },
+  {
+    slug: "why-is-my-skylight-leaking",
+    title: "Why Is My Skylight Leaking? Common Causes and How to Fix Them",
+    excerpt: "It's usually the flashing, not the glass, and sometimes it isn't a leak at all. How to tell condensation from a real skylight leak, and which fixes last.",
+    metaTitle: "Why Is My Skylight Leaking? Causes and Fixes",
+    metaDescription: "Why is my skylight leaking? Learn common causes, from failed flashing to condensation, how to tell them apart and when to call a roofer.",
+    category: "Homeowner Guides",
+    tags: [
+      "skylight",
+      "roof leak",
+      "flashing",
+      "condensation",
+      "flat roof",
+      "roof repair",
+    ],
+    publishedAt: "2026-12-17",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/why-is-my-skylight-leaking/skylight-domes-flat-roof.webp",
+    featuredImageAlt: "Domed skylights on a white flat roof between rows of tilted solar panels",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/roof-repairs",
+      "/roofing/emergency-roofing",
+      "/roofing/roof-inspections",
+    ],
+    keywords: [
+      "why is my skylight leaking",
+      "skylight leak repair las cruces",
+      "skylight leaking or condensation",
+      "flat roof skylight leak",
+      "should you replace skylights with new roof",
+    ],
+    faqs: [
+      {
+        question: "Why is my skylight leaking when it rains?",
+        answer: "Usually because the flashing or sealant around the skylight has failed, letting water get under the roofing. Cracked domes, failed glazing seals and debris can also cause rain leaks.",
+      },
+      {
+        question: "Why is my skylight dripping when it's not raining?",
+        answer: "That's usually condensation. Warm, humid indoor air condenses on the cold glass, especially on winter mornings. Better ventilation and lower humidity usually help.",
+      },
+      {
+        question: "Can I fix a leaking skylight with caulk?",
+        answer: "Caulk may stop a small leak temporarily, but if the flashing has failed, the leak usually returns. A lasting fix addresses the flashing and roof around the skylight.",
+      },
+      {
+        question: "How long do skylights last?",
+        answer: "Many skylights last around 20 years or more, though plastic domes can become brittle sooner in strong sun.",
+      },
+      {
+        question: "Should I replace my skylight when I replace my roof?",
+        answer: "Often yes, especially if the skylight is older. It costs less to replace and flash it with the new roof than to cut into the new roof later.",
+      },
+      {
+        question: "Why do flat roof skylights leak?",
+        answer: "Water sits longer on flat roofs, and ponding or failed curb flashing lets it get into the skylight opening. Low curbs and brittle domes add to the risk.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Most skylight leaks come from failed flashing or sealant where the skylight meets the roof, not from the glass itself. Other common causes are broken glazing seals, cracked domes, debris damming water above the skylight, poor installation, and condensation that looks like a leak. Finding the true cause decides whether the fix is resealing, re-flashing or replacing the skylight.",
+      },
+      {
+        type: "paragraph",
+        text: "Skylights bring natural light into Las Cruces homes, but every skylight is a hole in the roof. When one starts dripping, it's tempting to smear sealant around the edge and hope for the best. That rarely lasts, because the real problem is often hidden in the flashing, the curb or the roof around it.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide answers \"why is my skylight leaking?\" by walking through how to tell a leak from condensation, the most common causes, why skylights on flat roofs leak more often, how skylight leaks are repaired, when to replace instead of repair, whether to replace skylights during a re-roof, and what to do if it's leaking right now.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Skylight Leaks",
+      },
+      {
+        type: "list",
+        items: [
+          "**Most common cause:** failed flashing or sealant around the skylight.",
+          "**Other causes:** broken glazing seals, cracked domes, debris, poor installation and condensation.",
+          "**Condensation clue:** water appears on cold mornings with no rain.",
+          "**Flat roof skylights:** more prone to leaks from ponding and curb flashing failures.",
+          "**Quick fixes rarely last:** sealant alone usually hides the problem temporarily.",
+          "**Best time to replace skylights:** during a roof replacement.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Tell a Skylight Leak From Condensation?",
+      },
+      {
+        type: "paragraph",
+        text: "Before calling it a leak, check when the water shows up.",
+      },
+      {
+        type: "paragraph",
+        text: "**Likely a leak if:**",
+      },
+      {
+        type: "list",
+        items: [
+          "Water appears during or after rain",
+          "It drips from the edges or frame",
+          "Stains grow after storms",
+          "It happens in summer monsoon season",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "**Likely condensation if:**",
+      },
+      {
+        type: "list",
+        items: [
+          "Water appears on cold mornings, especially in winter, with no rain",
+          "Moisture forms evenly across the inside of the glass",
+          "It's worse after showers, cooking or high indoor humidity",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Condensation forms when warm, humid indoor air hits the cold skylight glass. Better ventilation, running bathroom fans and lowering indoor humidity usually help. See [what roof ventilation is](/blog/what-is-roof-ventilation).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Is My Skylight Leaking? The Common Causes",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Failed Flashing",
+      },
+      {
+        type: "paragraph",
+        text: "Flashing directs water around the skylight and into the roofing below it. When flashing is missing, rusted, bent or installed incorrectly, water gets under the roofing and into the opening. This is the most common cause. See [what roof flashing is](/blog/what-is-roof-flashing).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Cracked or Dried-Out Sealant",
+      },
+      {
+        type: "paragraph",
+        text: "Sealant around the curb and frame dries out and cracks in the desert sun and daily temperature swings. Once it fails, water finds the gap.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Broken Glazing Seals",
+      },
+      {
+        type: "paragraph",
+        text: "The seal between the glass or dome and the skylight frame can fail with age. Water then gets in between the glazing and the frame.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Cracked Domes or Glass",
+      },
+      {
+        type: "paragraph",
+        text: "Older plastic domes can become brittle and crack under UV, hail or impact. Cracked glass also leaks.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Debris Damming Water",
+      },
+      {
+        type: "paragraph",
+        text: "Leaves, dust and tumbleweeds can collect on the uphill side of a skylight and hold water against it, forcing water under the flashing.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Poor Installation",
+      },
+      {
+        type: "paragraph",
+        text: "Skylights installed without a proper curb, without matching flashing kits, or with only sealant instead of flashing often leak from day one or soon after.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Roof Problems Around the Skylight",
+      },
+      {
+        type: "paragraph",
+        text: "Sometimes the leak isn't the skylight at all. Water can enter the roof uphill from it and run down to the opening, where it shows up. See [how to find a roof leak](/blog/how-to-find-a-roof-leak).",
+      },
+      {
+        type: "image",
+        src: "/images/blog/why-is-my-skylight-leaking/roof-penetrations-shingle-slope.webp",
+        alt: "Dark vent pipes rising through a gray shingle roof slope, with neighboring homes behind",
+        caption: "Water can get in at any vent or pipe uphill and travel down to the skylight opening, so the whole slope gets checked.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Do Skylights on Flat Roofs Leak More Often?",
+      },
+      {
+        type: "paragraph",
+        text: "Many Las Cruces homes and commercial buildings have flat roofs with skylights, and these leak more often because:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Water sits longer** on flat roofs and around the skylight curb",
+          "**Ponding** can rise above the curb flashing during heavy monsoon rain. See [what ponding water on a flat roof is](/blog/what-is-ponding-water-on-a-flat-roof).",
+          "**Curb height** may be too low on older installations",
+          "**Membrane flashing** at the curb can pull away or crack over time",
+          "**Plastic domes,** common on flat roofs, become brittle in UV",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "On a flat roof, the curb should be tall enough to stay above any water that collects, with membrane flashing carried up and secured under the skylight frame.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Are Skylight Leaks Repaired?",
+      },
+      {
+        type: "paragraph",
+        text: "So, why is my skylight leaking, and what's the fix? It depends on the cause:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Resealing** cracked sealant, when the flashing itself is still good",
+          "**Re-flashing** the skylight with a proper flashing kit or new membrane flashing on flat roofs",
+          "**Repairing the roof** around the skylight, including shingles, tiles or membrane",
+          "**Raising the curb** on flat roofs where water rises above it",
+          "**Replacing the dome or glazing** when it's cracked",
+          "**Clearing debris** and improving drainage above the skylight",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A proper [roof repair](/roofing/roof-repairs) for a skylight leak fixes the flashing and roof around it, not just the visible gap.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "When Should a Skylight Be Replaced Instead of Repaired?",
+      },
+      {
+        type: "paragraph",
+        text: "Consider replacement when:",
+      },
+      {
+        type: "list",
+        items: [
+          "The skylight is 20 or more years old",
+          "The dome or glass is cracked, cloudy or brittle",
+          "The frame is warped or damaged",
+          "Glazing seals have failed",
+          "The skylight has leaked repeatedly despite repairs",
+          "You're replacing the roof anyway",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Weighing repairs against a full roof project? See [roof repair vs replacement](/blog/roof-repair-vs-replacement).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Should You Replace Skylights When You Re-Roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Often, yes. A new roof will likely outlast an older skylight, and replacing it later means cutting into the new roofing and flashing. During a re-roof:",
+      },
+      {
+        type: "list",
+        items: [
+          "The old flashing is removed anyway",
+          "New flashing can be integrated with the new underlayment and roofing",
+          "It costs less than a separate project later",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "At minimum, have the skylight inspected and re-flashed with the new roof.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Should You Do If Your Skylight Is Leaking Now?",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Put a bucket and towels under the drip.",
+          "Move furniture and belongings out of the way.",
+          "Take photos of the leak and any stains.",
+          "Note whether it's raining or a cold morning.",
+          "Don't climb onto the roof in wet weather.",
+          "Call a roofer to inspect the skylight and surrounding roof.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If water is coming in heavily during a storm, see [what to do when your roof leaks during a storm](/blog/what-to-do-when-your-roof-leaks-during-a-storm).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Why is my skylight leaking when it rains?",
+      },
+      {
+        type: "paragraph",
+        text: "Usually because the flashing or sealant around the skylight has failed, letting water get under the roofing. Cracked domes, failed glazing seals and debris can also cause rain leaks.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Why is my skylight dripping when it's not raining?",
+      },
+      {
+        type: "paragraph",
+        text: "That's usually condensation. Warm, humid indoor air condenses on the cold glass, especially on winter mornings. Better ventilation and lower humidity usually help.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can I fix a leaking skylight with caulk?",
+      },
+      {
+        type: "paragraph",
+        text: "Caulk may stop a small leak temporarily, but if the flashing has failed, the leak usually returns. A lasting fix addresses the flashing and roof around the skylight.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How long do skylights last?",
+      },
+      {
+        type: "paragraph",
+        text: "Many skylights last around 20 years or more, though plastic domes can become brittle sooner in strong sun.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Should I replace my skylight when I replace my roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Often yes, especially if the skylight is older. It costs less to replace and flash it with the new roof than to cut into the new roof later.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Why do flat roof skylights leak?",
+      },
+      {
+        type: "paragraph",
+        text: "Water sits longer on flat roofs, and ponding or failed curb flashing lets it get into the skylight opening. Low curbs and brittle domes add to the risk.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Skylight Leaks",
+      },
+      {
+        type: "paragraph",
+        text: "So, why is my skylight leaking? Most often it's the flashing, the sealant or the roof around it, and sometimes it's just condensation. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Check when the water appears to tell a leak from condensation.",
+          "Flashing failures cause most leaks, and sealant alone rarely fixes them for long.",
+          "Replace older skylights when you re-roof to avoid cutting into a new roof later.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. We find and fix skylight leaks on pitched and flat roofs, including re-flashing, curb repairs and skylight replacement. For [skylight leak repair](/roofing/roof-repairs), call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact). If water is pouring in, our [emergency roofing](/roofing/emergency-roofing) team can help.",
+      },
+    ],
+  },
+  {
+    slug: "swamp-cooler-roof-leak",
+    title: "Swamp Cooler Roof Leak: Causes, Damage and Prevention",
+    excerpt: "A swamp cooler is a water-filled machine sitting over a hole in your roof. Where they leak, the damage it does, and what to check at startup and shutdown.",
+    metaTitle: "Swamp Cooler Roof Leak: Causes and Prevention",
+    metaDescription: "A swamp cooler roof leak can rot decking and stain ceilings. Learn why rooftop evaporative coolers leak and how to prevent and repair it.",
+    category: "Roof Maintenance",
+    tags: [
+      "swamp cooler",
+      "evaporative cooler",
+      "roof leak",
+      "flashing",
+      "roof decking",
+      "maintenance",
+    ],
+    publishedAt: "2026-12-17",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/swamp-cooler-roof-leak/rooftop-cooler-shingle-roof.webp",
+    featuredImageAlt: "Aerial view of a boxy white cooling unit on a brown shingle roof, with vents and pipes nearby",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/roof-repairs",
+      "/roofing/roof-maintenance",
+      "/roofing/roof-inspections",
+    ],
+    keywords: [
+      "swamp cooler roof leak",
+      "evaporative cooler roof leak",
+      "swamp cooler leaking on roof",
+      "swamp cooler removal roof patch",
+      "swamp cooler roof repair las cruces",
+    ],
+    faqs: [
+      {
+        question: "Can a swamp cooler cause a roof leak?",
+        answer: "Yes. Failed flashing at the duct curb, bleed-off water draining onto the roof, overflow, leaking supply lines and stand legs damaging the roofing are all common causes.",
+      },
+      {
+        question: "Why is water leaking from my ceiling near the swamp cooler vent?",
+        answer: "Usually the flashing around the cooler's duct curb has failed, or water from the cooler is getting into the duct or the roof opening.",
+      },
+      {
+        question: "Should swamp cooler bleed-off water drain on the roof?",
+        answer: "It's better not to. Constant bleed-off water keeps the roof wet, leaves mineral deposits and wears out roofing. Routing it to a drain or downspout helps protect the roof.",
+      },
+      {
+        question: "How do I stop my swamp cooler from leaking on the roof?",
+        answer: "Fix the float valve and supply line, route bleed-off water off the roof, add pads under the stand legs, and have the curb flashing inspected and repaired.",
+      },
+      {
+        question: "What happens to the roof when a swamp cooler is removed?",
+        answer: "The opening should be framed, decked and patched with matching roofing and flashing. Leaving an old curb or a quick patch often leads to leaks.",
+      },
+      {
+        question: "How often should a swamp cooler area be inspected?",
+        answer: "At least once a year, ideally at spring startup, plus whenever you notice stains near the cooler vent.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "A swamp cooler roof leak usually comes from one of five places: failed flashing around the duct curb, water from the bleed-off line or overflow draining onto the roof, a leaking water supply line, cooler stand legs damaging the roofing, or a rusted cooler pan. Because rooftop evaporative coolers use water every day all summer, even a small leak can soak decking, stain ceilings and wear out the roof around the unit.",
+      },
+      {
+        type: "paragraph",
+        text: "Rooftop swamp coolers are a familiar sight across Las Cruces. In a dry climate, evaporative cooling is an efficient way to stay comfortable, and many homes still rely on it. But a swamp cooler is also a water-filled machine sitting on top of your roof, connected to the house through a large hole. That makes it one of the most common sources of roof leaks in the area.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide covers why swamp coolers cause roof leaks, the most common leak points, the damage they cause, how to check for a leak, how swamp cooler roof leaks are repaired, what to do when switching to refrigerated air, and how seasonal startup and shutdown help prevent problems.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Swamp Cooler Roof Leaks",
+      },
+      {
+        type: "list",
+        items: [
+          "**Most common leak point:** the duct curb, where the cooler's duct passes through the roof.",
+          "**Daily water source:** bleed-off water and overflow draining onto the roof.",
+          "**Other causes:** leaking supply lines, stand legs damaging roofing, rusted pans.",
+          "**Damage:** rotted decking, ceiling stains, mineral buildup and ponding.",
+          "**Warning signs:** stains near the cooler vent, wet spots on the roof, white mineral deposits.",
+          "**Prevention:** route bleed-off water off the roof, inspect flashing yearly and winterize properly.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Do Swamp Coolers Cause Roof Leaks?",
+      },
+      {
+        type: "paragraph",
+        text: "A rooftop evaporative cooler:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Uses water constantly** during the cooling season",
+          "**Drains or bleeds water** to control mineral buildup",
+          "**Sits on a stand** that rests on the roofing",
+          "**Connects through a large roof opening** for the duct",
+          "**Runs on a water supply line** that crosses the roof",
+          "**Vibrates** while running, which loosens fasteners and sealant over time",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Each of these is a possible leak point. Add intense UV and summer monsoon storms, and the area around a swamp cooler often takes more wear than any other part of the roof.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are the Common Swamp Cooler Leak Points?",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "The Duct Curb",
+      },
+      {
+        type: "paragraph",
+        text: "The cooler's duct passes through the roof on a curb, a raised frame that should be flashed into the roofing. When that flashing cracks, pulls away or was never installed properly, water gets in around the duct. Water can also enter through gaps in the duct itself. See [what roof flashing is](/blog/what-is-roof-flashing).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Bleed-Off Line",
+      },
+      {
+        type: "paragraph",
+        text: "Many coolers continuously bleed off a small amount of water to reduce mineral buildup. When that line simply drains onto the roof, it keeps one area wet all summer, leaves mineral deposits and wears out the roofing or coating.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Overflow",
+      },
+      {
+        type: "paragraph",
+        text: "If the float valve sticks or is set too high, the pan overflows. Water spills onto the roof, sometimes for days before anyone notices.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Water Supply Line",
+      },
+      {
+        type: "paragraph",
+        text: "The small water line running to the cooler can crack, loosen at fittings or freeze in winter. A slow drip on the roof surface can find a seam and leak inside.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Stand Legs",
+      },
+      {
+        type: "paragraph",
+        text: "Cooler stands rest directly on the roof. Over time, the weight and vibration can puncture membranes, crack coatings, break tiles or dent shingles under the legs.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Rusted Cooler Pan",
+      },
+      {
+        type: "paragraph",
+        text: "Older coolers develop rust holes in the bottom pan, letting water drip directly onto the roof or into the duct.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Damage Does a Swamp Cooler Roof Leak Cause?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Ceiling stains** near the cooler vent or along hallways",
+          "**Rotted decking** under the cooler. See [what roof decking is](/blog/what-is-roof-decking).",
+          "**Wet insulation** that loses its value and can grow mold",
+          "**Mineral deposits** that crust the roof surface and break down coatings",
+          "**Ponding** where the cooler's weight has created a low spot. See [what ponding water on a flat roof is](/blog/what-is-ponding-water-on-a-flat-roof).",
+          "**Rust stains** on the roof and parapets",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Because the water is constant during summer, damage builds faster than a typical storm leak.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Check for a Swamp Cooler Roof Leak?",
+      },
+      {
+        type: "paragraph",
+        text: "**From inside:**",
+      },
+      {
+        type: "list",
+        items: [
+          "Look for stains around the main cooler vent and nearby ceilings",
+          "Check for musty smells or soft drywall",
+          "Look in the attic, if accessible, for wet decking around the duct",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "**From the ground or a safe vantage point:**",
+      },
+      {
+        type: "list",
+        items: [
+          "Look for wet roofing or water trails around the cooler",
+          "Look for white mineral deposits and rust stains",
+          "Watch for water dripping from the cooler or its lines",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "**Have a roofer check:**",
+      },
+      {
+        type: "list",
+        items: [
+          "Curb flashing and sealant",
+          "Roofing under the stand legs",
+          "Supply line and bleed-off routing",
+          "Decking around the duct",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For tracking down any leak, see [how to find a roof leak](/blog/how-to-find-a-roof-leak).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Is a Swamp Cooler Roof Leak Repaired?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Re-flashing the duct curb** with new flashing tied into the roof",
+          "**Replacing rotted decking** around the opening",
+          "**Repairing the roofing** under and around the cooler, including membrane patches, new shingles or replaced tiles",
+          "**Adding pads under stand legs** to spread the load and protect the roofing",
+          "**Rerouting the bleed-off line** to a drain, downspout or canale so water doesn't sit on the roof",
+          "**Fixing the float valve or supply line** to stop overflow and drips",
+          "**Recoating** the area on flat roofs after repairs",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A [roof repair](/roofing/roof-repairs) around a swamp cooler should fix both the roofing and the water source, or the leak will return.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Should You Do When Switching to Refrigerated Air?",
+      },
+      {
+        type: "paragraph",
+        text: "Many Las Cruces homeowners eventually replace swamp coolers with refrigerated air. When the cooler comes off the roof:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "**Remove the cooler, stand and water lines.**",
+          "**Remove the duct curb** or properly cap it.",
+          "**Frame and deck the opening** to match the roof.",
+          "**Patch the roofing** with matching material and proper flashing.",
+          "**Close the ceiling opening** inside.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Leaving an abandoned curb or a quickly patched hole is a common source of leaks later. It's best done by a roofer, not as part of the HVAC install alone.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/swamp-cooler-roof-leak/hvac-unit-flat-roof-parapet.webp",
+        alt: "Overhead view of an HVAC unit on a white flat roof enclosed by parapet walls",
+        caption: "Changing cooling systems changes the roof too. Old openings need framing, decking and flashing, and new equipment needs its own.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Prevent Swamp Cooler Roof Leaks?",
+      },
+      {
+        type: "paragraph",
+        text: "**Spring startup:**",
+      },
+      {
+        type: "list",
+        items: [
+          "Inspect the curb flashing and roofing around the cooler",
+          "Check the supply line and fittings",
+          "Make sure the float is set correctly",
+          "Route the bleed-off line off the roof surface",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "**During the summer:**",
+      },
+      {
+        type: "list",
+        items: [
+          "Watch for overflow or constant wet spots",
+          "Look for new stains inside",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "**Fall shutdown:**",
+      },
+      {
+        type: "list",
+        items: [
+          "Drain the pan and disconnect the water supply",
+          "Cover the cooler or install a duct cover to keep out cold air and moisture",
+          "Inspect for rust and damage",
+          "Check the roof around the unit before winter",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Including the cooler area in a regular inspection helps. See [flat roof maintenance](/blog/flat-roof-maintenance).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can a swamp cooler cause a roof leak?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. Failed flashing at the duct curb, bleed-off water draining onto the roof, overflow, leaking supply lines and stand legs damaging the roofing are all common causes.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Why is water leaking from my ceiling near the swamp cooler vent?",
+      },
+      {
+        type: "paragraph",
+        text: "Usually the flashing around the cooler's duct curb has failed, or water from the cooler is getting into the duct or the roof opening.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Should swamp cooler bleed-off water drain on the roof?",
+      },
+      {
+        type: "paragraph",
+        text: "It's better not to. Constant bleed-off water keeps the roof wet, leaves mineral deposits and wears out roofing. Routing it to a drain or downspout helps protect the roof.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How do I stop my swamp cooler from leaking on the roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Fix the float valve and supply line, route bleed-off water off the roof, add pads under the stand legs, and have the curb flashing inspected and repaired.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What happens to the roof when a swamp cooler is removed?",
+      },
+      {
+        type: "paragraph",
+        text: "The opening should be framed, decked and patched with matching roofing and flashing. Leaving an old curb or a quick patch often leads to leaks.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How often should a swamp cooler area be inspected?",
+      },
+      {
+        type: "paragraph",
+        text: "At least once a year, ideally at spring startup, plus whenever you notice stains near the cooler vent.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Swamp Cooler Roof Leaks",
+      },
+      {
+        type: "paragraph",
+        text: "A swamp cooler roof leak is one of the most common leaks in Las Cruces, and one of the easiest to prevent. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "The duct curb, bleed-off water, overflow, supply lines and stand legs are the main leak points.",
+          "Constant water from the cooler damages roofing and decking faster than storm leaks.",
+          "Inspect the area each spring, keep bleed-off water off the roof, and patch properly when a cooler is removed.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For other frequent issues, see [the most common roof problems](/blog/most-common-roof-problems).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. We repair swamp cooler roof leaks, re-flash duct curbs, replace damaged decking and patch roofs properly after cooler removal. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact) for [roof repairs](/roofing/roof-repairs) or a spring [roof maintenance](/roofing/roof-maintenance) check.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-maintain-stucco",
+    title: "How to Maintain Stucco: A Yearly Guide for Las Cruces Homes",
+    excerpt: "Low maintenance isn't no maintenance. How to clean stucco safely, seal small cracks, keep sprinklers off the wall and check the parapets every year.",
+    metaTitle: "How to Maintain Stucco: A Las Cruces Guide",
+    metaDescription: "Learn how to maintain stucco in the desert: cleaning, crack sealing, sprinklers, sealants and color, plus a yearly checklist for your home.",
+    category: "Stucco",
+    tags: [
+      "stucco",
+      "maintenance",
+      "stucco cracks",
+      "parapet",
+      "sealant",
+      "color coat",
+    ],
+    publishedAt: "2026-12-17",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/how-to-maintain-stucco/stucco-parapet-tile-entry-roof.webp",
+    featuredImageAlt: "Tan stucco parapet walls meeting a small clay tile entry roof under a blue sky",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: ["/stucco", "/roofing/roof-inspections", "/roofing/roof-maintenance"],
+    keywords: [
+      "how to maintain stucco",
+      "stucco maintenance las cruces",
+      "how to clean stucco",
+      "how to seal stucco cracks",
+      "stucco maintenance checklist",
+    ],
+    faqs: [
+      {
+        question: "How often should stucco be maintained?",
+        answer: "Inspect stucco at least once a year, ideally before monsoon season, and after major storms. Clean, seal cracks and check sealant as needed.",
+      },
+      {
+        question: "Can you pressure wash stucco?",
+        answer: "Only on a low setting from a safe distance. High pressure up close can erode the finish and force water behind the stucco, so gentle washing with a soft brush is safer.",
+      },
+      {
+        question: "How do you fix small cracks in stucco?",
+        answer: "Clean the crack, fill it with a flexible patch or sealant made for stucco, and blend the texture. Wider or recurring cracks need a professional.",
+      },
+      {
+        question: "Do sprinklers damage stucco?",
+        answer: "They can. Sprinklers that spray the wall keep it wet, cause staining and can lead to water damage. Adjust them so they never hit the stucco.",
+      },
+      {
+        question: "How do you restore faded stucco color?",
+        answer: "A fog coat or new color coat refreshes faded traditional stucco. A professional can match the original color and texture.",
+      },
+      {
+        question: "How long does stucco last with good maintenance?",
+        answer: "Well-installed and well-maintained stucco can last 50 years or more.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "To maintain stucco, inspect the walls at least once a year, clean them gently with low-pressure water and a soft brush, seal small cracks before water gets in, keep sprinklers and soil away from the walls, check sealant around windows and doors, and refresh faded color when needed. Paying special attention to parapets and roof-to-wall transitions prevents most serious stucco damage.",
+      },
+      {
+        type: "paragraph",
+        text: "Stucco is one of the most durable exterior finishes you can have, and it suits the desert well. With good care, it can last 50 years or more. But \"low maintenance\" isn't the same as \"no maintenance.\" Small cracks, failed sealant and sprinklers hitting the wall can let water in, and water behind stucco is what causes expensive damage.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide explains how to maintain stucco in the Las Cruces climate: why stucco needs care here, how to clean it safely, how to spot and seal cracks, sealant checks, sprinklers and landscaping, refreshing color, parapets and roof transitions, a yearly checklist, and when maintenance turns into repair.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: How to Maintain Stucco",
+      },
+      {
+        type: "list",
+        items: [
+          "**Inspect:** at least once a year, and after major storms.",
+          "**Clean:** low-pressure water, mild detergent and a soft brush.",
+          "**Avoid:** high-pressure washing close to the wall.",
+          "**Seal cracks:** early, with materials made for stucco.",
+          "**Check sealant:** around windows, doors, vents and fixtures.",
+          "**Keep water away:** adjust sprinklers and keep soil below the weep screed.",
+          "**Refresh color:** with a fog coat or color coat when faded.",
+          "**Check parapets:** yearly, since many stucco problems start at the top of the wall.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Does Stucco Need Maintenance in the Desert?",
+      },
+      {
+        type: "paragraph",
+        text: "Las Cruces is dry, but its climate is still tough on stucco:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Intense sun** fades color and dries out sealants",
+          "**Daily temperature swings** of 30 to 40 degrees cause expansion and contraction",
+          "**Monsoon storms** bring short, heavy rain and wind-driven water",
+          "**Freeze-thaw cycles** on January nights widen cracks that hold water",
+          "**Dust and wind** wear and stain the surface",
+          "**Clay soils** in parts of the valley can shift and cause cracking",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Regular maintenance catches the small problems these conditions create. See [how long stucco lasts](/blog/how-long-does-stucco-last).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Clean Stucco Without Damaging It?",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "**Wet the wall first** with a garden hose, working from the bottom up to avoid streaking.",
+          "**Use a mild detergent** mixed with water. For mildew or stubborn stains, use a cleaner made for stucco or masonry.",
+          "**Scrub gently** with a soft-bristle brush.",
+          "**Rinse from the top down** with low-pressure water.",
+          "**Let it dry fully.**",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "**Avoid:**",
+      },
+      {
+        type: "list",
+        items: [
+          "High-pressure washing up close, which can erode the finish, force water behind the stucco and damage textures",
+          "Harsh chemicals that can discolor integral color",
+          "Wire brushes",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Textured finishes trap more dust, so they may need cleaning more often. See [different types of stucco finishes](/blog/different-types-of-stucco-finishes).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Spot and Seal Stucco Cracks?",
+      },
+      {
+        type: "paragraph",
+        text: "Walk around the house and look for:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Hairline cracks:** thin, often cosmetic, but they can let water in over time",
+          "**Wider cracks:** larger than a credit card's thickness",
+          "**Stair-step or diagonal cracks** at window and door corners",
+          "**Cracks that keep coming back**",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "**Sealing small cracks:**",
+      },
+      {
+        type: "list",
+        items: [
+          "Clean out dust and loose material",
+          "Fill with a flexible, paintable sealant or patch made for stucco",
+          "Blend the texture to match the wall",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Wider cracks, cracks that reopen, and cracks with staining or soft stucco around them need a professional, because they may signal movement or water behind the wall. See [what causes stucco cracks](/blog/what-causes-stucco-cracks).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Check Sealant Around Windows, Doors and Penetrations?",
+      },
+      {
+        type: "paragraph",
+        text: "Water often gets behind stucco at openings, not through the wall itself. Once a year, check:",
+      },
+      {
+        type: "list",
+        items: [
+          "Window and door perimeters",
+          "Light fixtures, outlets and hose bibs",
+          "Dryer vents and pipe penetrations",
+          "Joints where stucco meets wood trim, stone or other materials",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Replace cracked, shrunken or missing sealant with a quality exterior sealant compatible with stucco.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do Sprinklers, Landscaping and Soil Affect Stucco?",
+      },
+      {
+        type: "paragraph",
+        text: "Water at the base of the wall is one of the most common causes of stucco damage.",
+      },
+      {
+        type: "list",
+        items: [
+          "**Sprinklers:** adjust heads so they never spray the wall. Constant wetting stains stucco and can lead to damage.",
+          "**Soil and mulch:** keep grade several inches below the bottom edge of the stucco, where the weep screed lets moisture drain out. Covering it traps water.",
+          "**Plants:** keep shrubs and vines trimmed back so air can circulate and the wall can dry.",
+          "**Drainage:** make sure downspouts, canales and splash blocks send water away from walls.",
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/how-to-maintain-stucco/plants-near-stucco-wall.webp",
+        alt: "Shrubs and small trees growing close to smooth cream stucco walls beside a paved drive",
+        caption: "Planting this close needs regular trimming so air can reach the wall and it can dry.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Refresh Faded Stucco Color?",
+      },
+      {
+        type: "paragraph",
+        text: "The desert sun fades stucco, especially on south- and west-facing walls. Options include:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Fog coat:** a thin, colored cement wash that evens out and refreshes traditional stucco color",
+          "**Color coat:** a new finish coat in the original or a new color",
+          "**Integral color touch-ups:** for small repaired areas, matched to the surrounding wall",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A professional can match the existing color and texture so the refresh looks even.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why Do Parapets and Roof-to-Wall Transitions Need Yearly Checks?",
+      },
+      {
+        type: "paragraph",
+        text: "Many of the worst stucco problems in Las Cruces start at the top of the wall. On flat-roofed Pueblo and Territorial homes, the parapet cap, counterflashing and canales take the most weather. When they crack or fail, water runs down inside the wall and shows up as staining, bubbling or soft stucco below.",
+      },
+      {
+        type: "paragraph",
+        text: "Each year, check:",
+      },
+      {
+        type: "list",
+        items: [
+          "Parapet caps for cracks",
+          "Stucco just below the roofline for staining or efflorescence (white mineral streaks)",
+          "Around canales and scuppers",
+          "Roof-to-wall flashing on pitched roofs",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "See [what parapet repair is](/blog/what-is-parapet-repair).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Yearly Stucco Maintenance Checklist",
+      },
+      {
+        type: "list",
+        items: [
+          "Walk the entire house and photograph all walls",
+          "Look for new or growing cracks",
+          "Seal small cracks",
+          "Check sealant around windows, doors and penetrations",
+          "Clean dirty or stained areas gently",
+          "Adjust sprinklers away from walls",
+          "Keep soil and mulch below the weep screed",
+          "Trim plants away from walls",
+          "Check parapets, canales and the roofline",
+          "Look for staining, bubbling or soft spots",
+          "Note any fading to plan a color refresh",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Doing this before monsoon season is ideal, with a quick check again in fall.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "When Does Stucco Maintenance Become Repair?",
+      },
+      {
+        type: "paragraph",
+        text: "Call a professional when you see:",
+      },
+      {
+        type: "list",
+        items: [
+          "Cracks wider than hairline, or cracks that keep returning",
+          "Bulging, bubbling or soft stucco",
+          "Dark staining or efflorescence below the roofline or windows",
+          "Stucco that sounds hollow when tapped",
+          "Water stains inside on exterior walls",
+          "Damage around parapets or canales",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "These often mean water is behind the stucco, and a professional [stucco repair](/stucco) inspection can find the source. Early repair costs far less than waiting. See [how much stucco repair costs](/blog/how-much-does-stucco-repair-cost), and for widespread hidden damage, [what stucco remediation is](/blog/what-is-stucco-remediation).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How often should stucco be maintained?",
+      },
+      {
+        type: "paragraph",
+        text: "Inspect stucco at least once a year, ideally before monsoon season, and after major storms. Clean, seal cracks and check sealant as needed.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can you pressure wash stucco?",
+      },
+      {
+        type: "paragraph",
+        text: "Only on a low setting from a safe distance. High pressure up close can erode the finish and force water behind the stucco, so gentle washing with a soft brush is safer.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How do you fix small cracks in stucco?",
+      },
+      {
+        type: "paragraph",
+        text: "Clean the crack, fill it with a flexible patch or sealant made for stucco, and blend the texture. Wider or recurring cracks need a professional.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Do sprinklers damage stucco?",
+      },
+      {
+        type: "paragraph",
+        text: "They can. Sprinklers that spray the wall keep it wet, cause staining and can lead to water damage. Adjust them so they never hit the stucco.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How do you restore faded stucco color?",
+      },
+      {
+        type: "paragraph",
+        text: "A fog coat or new color coat refreshes faded traditional stucco. A professional can match the original color and texture.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How long does stucco last with good maintenance?",
+      },
+      {
+        type: "paragraph",
+        text: "Well-installed and well-maintained stucco can last 50 years or more.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on How to Maintain Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Knowing how to maintain stucco comes down to keeping water out and catching small problems early. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Inspect yearly, clean gently and seal small cracks before water gets in.",
+          "Keep sprinklers, soil and plants away from the walls, and check sealant at every opening.",
+          "Watch parapets and the roofline closely, since many stucco problems start there.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. Our [residential stucco services](/stucco) include crack repair, color refreshes, texture matching and parapet repair, and because we also handle roofing, we fix the roof transitions where many stucco problems begin. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact) for [stucco maintenance and repair](/stucco) in Las Cruces.",
+      },
+    ],
+  },
 ];
