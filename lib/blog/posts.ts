@@ -17484,4 +17484,1417 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "what-is-built-up-roofing",
+    title: "What Is Built-Up Roofing? A Guide to Tar and Gravel Roofs",
+    excerpt: "Layers of felt and hot asphalt under a bed of gravel. How tar and gravel roofs are built, how long they last here, and when to repair, coat or replace one.",
+    metaTitle: "What Is Built-Up Roofing? Tar and Gravel Guide",
+    metaDescription: "What is built-up roofing? Learn how tar and gravel roofs are layered, how long they last, common problems and repair or replacement.",
+    category: "Roofing Materials",
+    tags: [
+      "built-up roofing",
+      "tar and gravel",
+      "flat roof",
+      "commercial roofing",
+      "roof coating",
+      "blistering",
+    ],
+    publishedAt: "2026-12-24",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/what-is-built-up-roofing/flat-roofs-parapets-neighborhood.webp",
+    featuredImageAlt: "Flat roofs and stucco parapet walls stretching across a Las Cruces neighborhood, with rooftop units and a clay tile section in front",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/specialty-roofing",
+      "/roofing/roof-repairs",
+      "/roofing/silicone-roof-restoration",
+    ],
+    keywords: [
+      "what is built-up roofing",
+      "tar and gravel roof",
+      "built-up roof las cruces",
+      "built-up roof repair",
+      "how long does a built-up roof last",
+    ],
+    faqs: [
+      {
+        question: "What is a tar and gravel roof?",
+        answer: "A tar and gravel roof is another name for built-up roofing: layers of felt and hot asphalt topped with gravel embedded in a final asphalt coat.",
+      },
+      {
+        question: "How long does a built-up roof last?",
+        answer: "Typically about 15 to 30 years, depending on the number of plies, the surfacing, drainage and how well it's maintained.",
+      },
+      {
+        question: "Can a built-up roof be repaired?",
+        answer: "Yes. Blisters, cracks, splits, bare spots and flashing failures can usually be repaired if the rest of the roof is sound.",
+      },
+      {
+        question: "Can you coat a built-up roof?",
+        answer: "Often yes. A sound built-up roof can be prepared and coated to restore UV protection and extend its life.",
+      },
+      {
+        question: "Is built-up roofing better than modified bitumen?",
+        answer: "Not necessarily. Built-up roofs have more layers, but modified bitumen is lighter, faster to install and more flexible. The best choice depends on the building.",
+      },
+      {
+        question: "Why is my built-up roof blistering?",
+        answer: "Blisters usually form when moisture or air trapped between the plies expands in the heat. Small blisters can be repaired, but widespread blistering may signal wet insulation.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Built-up roofing (BUR) is a flat roof system made of several alternating layers, or plies, of roofing felt and hot asphalt, topped with gravel, a mineral cap sheet or a coating. It's often called a \"tar and gravel\" roof. Built-up roofs commonly last about 15 to 30 years depending on the number of plies, the surfacing, drainage and maintenance.",
+      },
+      {
+        type: "paragraph",
+        text: "If you own an older commercial building or a flat-roofed home in Las Cruces, there's a good chance it has, or once had, a built-up roof. It was the standard flat roof in the U.S. for most of the 20th century, and many are still in service. Built-up roofs are tough and redundant, but they're also heavy, hard to inspect under gravel, and prone to blistering as they age.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide answers \"what is built-up roofing?\" and then explains how it's made, how long it lasts in southern New Mexico, its pros and cons, common problems, repair and restoration options, and how it compares with modified bitumen, TPO and silicone coatings.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Built-Up Roofing",
+      },
+      {
+        type: "list",
+        items: [
+          "**Also called:** BUR, tar and gravel, hot-mopped roof.",
+          "**Construction:** multiple plies of felt or fabric alternating with hot asphalt (or coal tar on some older roofs).",
+          "**Typical plies:** three to five.",
+          "**Surface:** gravel embedded in asphalt, a mineral cap sheet, or a reflective coating.",
+          "**Typical lifespan:** about 15 to 30 years.",
+          "**Strengths:** multiple layers of protection, puncture resistance, proven track record.",
+          "**Weaknesses:** heavy, slow to install, fumes during installation, leaks can be hard to find under gravel.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Is a Built-Up Roof Made?",
+      },
+      {
+        type: "paragraph",
+        text: "A built-up roof is assembled on site, layer by layer:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "**Base sheet or insulation** is attached to the roof deck.",
+          "**Hot asphalt** is mopped onto the surface.",
+          "**A ply of roofing felt** (fiberglass or organic) is rolled into the hot asphalt.",
+          "Steps 2 and 3 repeat until the roof has three, four or five plies.",
+          "**A final flood coat** of asphalt is applied.",
+          "**Surfacing** goes on top: gravel embedded in the flood coat, a mineral-surfaced cap sheet, or a coating.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Each ply adds another waterproof layer, which is why built-up roofs are known for redundancy. If water gets through one layer, others are underneath.",
+      },
+      {
+        type: "paragraph",
+        text: "At parapets, the plies are carried up the wall as base flashing and covered with counterflashing. Scuppers, canales and drains are flashed into the plies. See [what canales on a roof are](/blog/what-are-canales-on-a-roof).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Long Does a Built-Up Roof Last in Las Cruces?",
+      },
+      {
+        type: "paragraph",
+        text: "So, what is built-up roofing's lifespan here? Often about 15 to 30 years. Factors that affect it:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Number of plies:** more plies generally last longer.",
+          "**Surfacing:** gravel protects the asphalt from UV. Bare or worn spots age quickly in the Las Cruces sun.",
+          "**Drainage:** ponding water speeds up wear and blistering. See [what ponding water on a flat roof is](/blog/what-is-ponding-water-on-a-flat-roof).",
+          "**Heat cycling:** daily swings of 30 to 40 degrees stress the asphalt and flashing.",
+          "**Maintenance:** regular inspections and timely repairs extend life significantly.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For how built-up roofs compare with other flat roofs on lifespan, see [how long a flat roof lasts](/blog/how-long-does-a-flat-roof-last).",
+      },
+      {
+        type: "image",
+        src: "/images/blog/what-is-built-up-roofing/flat-roof-parapet-home-aerial.webp",
+        alt: "Aerial view of a two-story home with a flat roof surrounded by parapet walls",
+        caption: "Older flat roofs like this were often built-up systems. Under gravel or coating, you can't see the plies from above, so inspections focus on blisters, edges and flashing.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are the Pros and Cons of Built-Up Roofing?",
+      },
+      {
+        type: "paragraph",
+        text: "**Pros:**",
+      },
+      {
+        type: "list",
+        items: [
+          "Multiple plies provide redundant waterproofing",
+          "Gravel surfacing protects against UV and foot traffic",
+          "Good puncture resistance",
+          "Long, proven track record on commercial buildings",
+          "Can often be coated to extend its life",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "**Cons:**",
+      },
+      {
+        type: "list",
+        items: [
+          "Very heavy, especially with gravel",
+          "Installation uses hot asphalt, with fumes and fire safety concerns",
+          "Slower to install than single-ply membranes",
+          "Leaks can be hard to find under gravel",
+          "Gravel can clog scuppers and drains",
+          "Prone to blistering and cracking as it ages",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are Common Built-Up Roof Problems?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Blistering:** trapped moisture or air between plies expands in the heat, forming bubbles that can crack open.",
+          "**Cracking and alligatoring:** the asphalt surface dries out and cracks, especially where gravel has worn away.",
+          "**Gravel loss:** wind, water and foot traffic move gravel, leaving bare asphalt exposed to the sun.",
+          "**Ponding:** low spots hold water and accelerate wear.",
+          "**Splits:** building movement or thermal stress can split the plies.",
+          "**Flashing failures:** base flashing at parapets, curbs and drains often fails before the field of the roof.",
+          "**Clogged drains:** loose gravel and debris block scuppers and canales.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Is a Built-Up Roof Repaired, Coated or Replaced?",
+      },
+      {
+        type: "paragraph",
+        text: "**Repair:**",
+      },
+      {
+        type: "list",
+        items: [
+          "Blisters are cut, dried and patched with new plies",
+          "Cracks and splits are cleaned and repaired with compatible materials",
+          "Gravel is redistributed or replaced over bare spots",
+          "Flashing at parapets, curbs and drains is replaced",
+          "Drains and scuppers are cleared",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "**Coating or restoration:**",
+      },
+      {
+        type: "list",
+        items: [
+          "A sound built-up roof can often be coated to restore UV protection and add reflectivity. Loose gravel is usually removed first, or the roof is prepared according to the coating manufacturer's requirements. See [silicone vs acrylic roof coating](/blog/silicone-vs-acrylic-roof-coating).",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "**Replacement:**",
+      },
+      {
+        type: "list",
+        items: [
+          "When the plies are saturated, widely blistered or split, or the insulation underneath is wet, replacement is usually the better choice. Many built-up roofs are replaced with modified bitumen, TPO or a coated system.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "To weigh the options, see [roof repair vs replacement](/blog/roof-repair-vs-replacement).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Does Built-Up Roofing Compare With Other Flat Roofs?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Built-up vs modified bitumen:** modified bitumen is a newer, polymer-modified version of asphalt roofing that uses fewer layers, is lighter, and is faster to install. See [what modified bitumen roofing is](/blog/what-is-modified-bitumen-roofing).",
+          "**Built-up vs TPO:** TPO is a lightweight, reflective single-ply membrane with heat-welded seams. Built-up roofs offer more layers and puncture resistance but are heavier and less reflective unless coated.",
+          "**Built-up vs silicone coating:** a silicone coating isn't a replacement roof, but it can extend the life of a sound built-up roof without tear-off.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Is Built-Up Roofing Still Used Today?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes, though less often than in the past. It's still chosen for some commercial buildings where durability and puncture resistance matter, and it remains part of many [specialty roofing](/roofing/specialty-roofing) projects on older flat roofs. Many existing built-up roofs in Las Cruces are maintained, coated or eventually replaced with modified bitumen, TPO or coating systems.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Maintain a Built-Up Roof?",
+      },
+      {
+        type: "list",
+        items: [
+          "Inspect at least twice a year, before and after monsoon season",
+          "Keep scuppers, canales and drains clear of gravel and debris",
+          "Redistribute gravel over bare spots",
+          "Repair blisters and cracks early",
+          "Check base flashing at parapets and curbs",
+          "Limit foot traffic, or add walk pads to equipment",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For a full checklist, see [flat roof maintenance](/blog/flat-roof-maintenance).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What is a tar and gravel roof?",
+      },
+      {
+        type: "paragraph",
+        text: "A tar and gravel roof is another name for built-up roofing: layers of felt and hot asphalt topped with gravel embedded in a final asphalt coat.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How long does a built-up roof last?",
+      },
+      {
+        type: "paragraph",
+        text: "Typically about 15 to 30 years, depending on the number of plies, the surfacing, drainage and how well it's maintained.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can a built-up roof be repaired?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. Blisters, cracks, splits, bare spots and flashing failures can usually be repaired if the rest of the roof is sound.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can you coat a built-up roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Often yes. A sound built-up roof can be prepared and coated to restore UV protection and extend its life.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is built-up roofing better than modified bitumen?",
+      },
+      {
+        type: "paragraph",
+        text: "Not necessarily. Built-up roofs have more layers, but modified bitumen is lighter, faster to install and more flexible. The best choice depends on the building.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Why is my built-up roof blistering?",
+      },
+      {
+        type: "paragraph",
+        text: "Blisters usually form when moisture or air trapped between the plies expands in the heat. Small blisters can be repaired, but widespread blistering may signal wet insulation.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Built-Up Roofing",
+      },
+      {
+        type: "paragraph",
+        text: "So, what is built-up roofing? It's a multi-ply tar and gravel flat roof that's tough and redundant but heavy and harder to inspect. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Built-up roofs use several layers of felt and asphalt, usually topped with gravel, and often last 15 to 30 years.",
+          "Blistering, cracking, gravel loss, ponding and flashing failures are the most common problems.",
+          "Sound built-up roofs can be repaired or coated, while saturated or widely failing ones are usually replaced.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. Our [specialty roofing](/roofing/specialty-roofing) team inspects, repairs, coats and replaces built-up roofs on homes and commercial buildings, including parapet flashing and drainage. For [built-up roof repair](/roofing/roof-repairs) or a replacement estimate, call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact).",
+      },
+    ],
+  },
+  {
+    slug: "what-is-drip-edge",
+    title: "What Is Drip Edge? Why This Small Metal Strip Protects Your Roof",
+    excerpt: "A small metal strip along the roof edge that keeps water off your fascia and decking. What it does, the main types, and why the install order matters.",
+    metaTitle: "What Is Drip Edge? Why Every Roof Needs It",
+    metaDescription: "What is drip edge? Learn how this metal roof edge protects fascia and decking, the main types, code requirements and signs it needs repair.",
+    category: "Roofing",
+    tags: [
+      "drip edge",
+      "roof edge",
+      "fascia",
+      "underlayment",
+      "roof installation",
+      "wind",
+    ],
+    publishedAt: "2026-12-24",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/what-is-drip-edge/shingle-roof-eaves-rakes-aerial.webp",
+    featuredImageAlt: "Aerial view of a gray shingle roof showing its eaves and rake edges, with a street and trees beyond",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/roof-installations",
+      "/roofing/roof-replacements",
+      "/roofing/roof-repairs",
+    ],
+    keywords: [
+      "what is drip edge",
+      "drip edge roof",
+      "drip edge over or under underlayment",
+      "is drip edge required",
+      "drip edge las cruces",
+    ],
+    faqs: [
+      {
+        question: "What is the purpose of drip edge on a roof?",
+        answer: "Drip edge directs water away from the fascia and protects the edge of the roof decking from water damage. It also stiffens the roof edge against wind and keeps pests out.",
+      },
+      {
+        question: "Is drip edge required?",
+        answer: "Current residential building codes require drip edge at the eaves and rakes of asphalt shingle roofs, and many shingle manufacturers call for it in their installation instructions.",
+      },
+      {
+        question: "Does drip edge go over or under the underlayment?",
+        answer: "At the eaves, drip edge goes under the underlayment. At the rakes, it goes over the underlayment.",
+      },
+      {
+        question: "Can drip edge be installed on an existing roof?",
+        answer: "Sometimes, by lifting the edge shingles at the eaves. It's easiest and most effective during a roof replacement.",
+      },
+      {
+        question: "What happens if a roof has no drip edge?",
+        answer: "Water can wrap around the roof edge and rot the decking, fascia and soffit over time. Wind can also get under the edge shingles more easily.",
+      },
+      {
+        question: "Is drip edge expensive?",
+        answer: "Drip edge is a small part of a roof's total cost, and it's usually included in a full roof replacement estimate.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Drip edge is a strip of bent metal installed along the edges of a roof, at the eaves and rakes, that directs water away from the fascia and into the gutter or off the roof. It protects the roof decking, fascia and soffit from water damage, helps keep wind from getting under the roofing, and is required by current residential building codes on asphalt shingle roofs.",
+      },
+      {
+        type: "paragraph",
+        text: "Drip edge is one of the smallest parts of a roof and one of the easiest to overlook. From the ground it's barely visible. But without it, water can wrap around the roof edge, soak into the decking and fascia, and rot them over time. Many older Las Cruces homes were roofed without drip edge, and the damage often shows up years later.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide answers \"what is drip edge?\" and then explains what it does, the main types, code requirements, how it's installed with the underlayment, how it helps in wind and monsoon rain, signs of missing or damaged drip edge, and whether it can be added without a new roof.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Drip Edge",
+      },
+      {
+        type: "list",
+        items: [
+          "**What it is:** a bent metal strip along the roof's eaves and rakes.",
+          "**Main job:** direct water away from the fascia and decking.",
+          "**Common materials:** aluminum, galvanized steel, sometimes copper.",
+          "**Main profiles:** Type C (L-shaped), Type D (T-shaped), and gutter apron.",
+          "**Flat roofs:** use a similar edge metal called gravel stop or edge metal.",
+          "**Code:** current residential codes require drip edge at eaves and rakes on asphalt shingle roofs.",
+          "**Best time to install:** during a roof installation or replacement.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Does Drip Edge Do?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Directs water away from the fascia.** Water running off the roof drips clear of the fascia board instead of wicking back onto it.",
+          "**Protects the decking edge.** It covers the edge of the roof deck so water can't soak in and cause rot. See [what roof decking is](/blog/what-is-roof-decking).",
+          "**Supports the shingle edge.** It gives the first course of shingles a straight, solid edge.",
+          "**Helps resist wind.** It seals the roof edge, making it harder for wind to get under the roofing.",
+          "**Keeps out pests.** It closes the gap between the decking and fascia where insects and small animals can get in.",
+          "**Finishes the roof edge** with a clean look.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are the Main Types of Drip Edge?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Type C (L-style):** a simple L-shaped profile. Common and affordable.",
+          "**Type D (T-style):** has an extended lower flange that kicks water farther from the fascia. Often preferred for better water control.",
+          "**Gutter apron (F-style):** has a longer flange that extends into the gutter, useful when gutters are present or when replacing drip edge on an existing roof.",
+          "**Gravel stop and edge metal:** used on flat and built-up roofs, with a raised lip that keeps gravel and water from washing off the edge. See [what built-up roofing is](/blog/what-is-built-up-roofing).",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Material and color can usually be matched to fascia and trim.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Is Drip Edge Required by Code?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes, on most new shingle roofs. Current residential building codes require drip edge along the eaves and rake edges of asphalt shingle roofs, overlapped at joints and fastened to the decking. Many shingle manufacturers also call for it in their installation instructions, and leaving it out can affect warranty coverage. See [what a roof warranty is](/blog/what-is-a-roof-warranty).",
+      },
+      {
+        type: "paragraph",
+        text: "Older homes may have been roofed before these requirements, so many still don't have it.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Is Drip Edge Installed With the Underlayment?",
+      },
+      {
+        type: "paragraph",
+        text: "So, what is drip edge's correct installation order? It's different at the eaves and the rakes:",
+      },
+      {
+        type: "list",
+        items: [
+          "**At the eaves (bottom edges):** drip edge goes on first, directly on the decking, and the underlayment goes over it. That way, water running down the underlayment flows onto the drip edge and off the roof.",
+          "**At the rakes (sloped side edges):** the underlayment goes on first, and the drip edge goes over it. That keeps wind-driven rain from getting under the underlayment at the sides.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Other installation details:",
+      },
+      {
+        type: "list",
+        items: [
+          "Pieces overlap at joints",
+          "Corners are cut and folded so water can't get behind them",
+          "Fasteners are spaced to hold the metal firmly against the deck",
+          "Shingles extend slightly past the drip edge so water clears it",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "See [what roof underlayment is](/blog/what-is-roof-underlayment) and [what roof flashing is](/blog/what-is-roof-flashing).",
+      },
+      {
+        type: "image",
+        src: "/images/blog/what-is-drip-edge/underlayment-over-roof-decking-aerial.webp",
+        alt: "Overhead view of a roof partly covered in synthetic underlayment, with bare wood decking still showing along the edges",
+        caption: "The order around the edges is set at this stage: drip edge under the underlayment at the eaves, over it at the rakes.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Does Drip Edge Help in Wind and Monsoon Rain?",
+      },
+      {
+        type: "paragraph",
+        text: "Las Cruces sees strong spring winds and monsoon downbursts of 50 to 70 mph. The roof edge is where wind attacks first. Drip edge helps by:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Stiffening the edge** so wind can't easily lift the first course of shingles",
+          "**Blocking wind-driven rain** from being pushed under the roofing at the rakes",
+          "**Directing heavy rain** off the roof quickly during short, intense storms",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "See [how much wind a roof can withstand](/blog/how-much-wind-can-a-roof-withstand).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Are the Signs of Missing or Damaged Drip Edge?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Rotted or stained fascia boards**",
+          "**Peeling paint** on fascia and soffit",
+          "**Water stains** on the soffit or exterior walls just below the roofline",
+          "**Soft or crumbling decking edges**, visible from the attic or during repairs",
+          "**Shingles sagging or curling** at the edge",
+          "**Gaps** between the roof edge and the fascia",
+          "**Bent, loose or rusted metal** at the roof edge after windstorms",
+          "**Pests getting into the attic** at the eaves",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Can Drip Edge Be Added Without a New Roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Sometimes. On shingle roofs, a roofer can carefully lift the first course of shingles at the eaves and slide in a drip edge or gutter apron. At the rakes, it's more difficult, because the underlayment should go under the drip edge.",
+      },
+      {
+        type: "paragraph",
+        text: "Retrofitting is usually a partial fix. The best time to add drip edge is during a [roof installation](/roofing/roof-installations) or replacement, when it can be installed in the correct order with new underlayment. See [how roof replacement works](/blog/how-does-roof-replacement-work).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Do Tile and Metal Roofs Use Drip Edge?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Tile roofs:** use edge metal and eave closures, often with a drip edge or similar metal at the eaves, installed with the underlayment.",
+          "**Metal roofs:** use their own eave trim and rake trim, which serve the same purpose as drip edge.",
+          "**Flat roofs:** use gravel stop or edge metal fastened through the membrane and flashed in.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What is the purpose of drip edge on a roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Drip edge directs water away from the fascia and protects the edge of the roof decking from water damage. It also stiffens the roof edge against wind and keeps pests out.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is drip edge required?",
+      },
+      {
+        type: "paragraph",
+        text: "Current residential building codes require drip edge at the eaves and rakes of asphalt shingle roofs, and many shingle manufacturers call for it in their installation instructions.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Does drip edge go over or under the underlayment?",
+      },
+      {
+        type: "paragraph",
+        text: "At the eaves, drip edge goes under the underlayment. At the rakes, it goes over the underlayment.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can drip edge be installed on an existing roof?",
+      },
+      {
+        type: "paragraph",
+        text: "Sometimes, by lifting the edge shingles at the eaves. It's easiest and most effective during a roof replacement.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What happens if a roof has no drip edge?",
+      },
+      {
+        type: "paragraph",
+        text: "Water can wrap around the roof edge and rot the decking, fascia and soffit over time. Wind can also get under the edge shingles more easily.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is drip edge expensive?",
+      },
+      {
+        type: "paragraph",
+        text: "Drip edge is a small part of a roof's total cost, and it's usually included in a full roof replacement estimate.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Drip Edge",
+      },
+      {
+        type: "paragraph",
+        text: "So, what is drip edge? It's the metal strip along your roof's edges that keeps water away from the fascia and decking. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Drip edge protects the roof edge from water, wind and pests, and is required on new shingle roofs.",
+          "It goes under the underlayment at the eaves and over it at the rakes.",
+          "Rotted fascia and stained soffits often point to missing drip edge, and a re-roof is the best time to add it.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For what goes into a full roof estimate, see [how much a new roof costs](/blog/how-much-does-a-new-roof-cost).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. Every [roof installation](/roofing/roof-installations) and [roof replacement](/roofing/roof-replacements) we do includes properly installed drip edge and edge metal. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact).",
+      },
+    ],
+  },
+  {
+    slug: "what-is-efflorescence-on-stucco",
+    title: "What Is Efflorescence on Stucco? Causes, Cleaning and Prevention",
+    excerpt: "Those white streaks wipe off, but they tend to come back. What efflorescence is, what it tells you about water in the wall, and how to stop it for good.",
+    metaTitle: "What Is Efflorescence on Stucco? Causes & Fixes",
+    metaDescription: "What is efflorescence on stucco? Learn why white streaks form, what they say about moisture in the wall, and how to clean and stop them.",
+    category: "Stucco",
+    tags: [
+      "stucco",
+      "efflorescence",
+      "moisture",
+      "parapet",
+      "canales",
+      "stucco repair",
+    ],
+    publishedAt: "2026-12-24",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/what-is-efflorescence-on-stucco/stucco-parapet-staining-below-cap.webp",
+    featuredImageAlt: "Weathered tan stucco parapet walls with pale streaking and patches below the top of the wall, above a clay tile entry roof",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: ["/stucco", "/roofing/roof-repairs", "/roofing/roof-inspections"],
+    keywords: [
+      "what is efflorescence on stucco",
+      "white streaks on stucco",
+      "how to remove efflorescence from stucco",
+      "efflorescence vs mold",
+      "stucco efflorescence las cruces",
+    ],
+    faqs: [
+      {
+        question: "What causes white streaks on stucco?",
+        answer: "White streaks are usually efflorescence, caused by water moving through the stucco, dissolving salts and leaving them on the surface as it evaporates.",
+      },
+      {
+        question: "Is efflorescence on stucco bad?",
+        answer: "The deposit itself is mostly cosmetic, but it shows water is getting into the wall, which can lead to cracks, rusted lath and rot if left unchecked.",
+      },
+      {
+        question: "How do you remove efflorescence from stucco?",
+        answer: "Start by dry brushing. For stubborn deposits, use a masonry efflorescence cleaner after testing a hidden area, then rinse lightly and let the wall dry.",
+      },
+      {
+        question: "Will efflorescence go away on its own?",
+        answer: "On new stucco it often fades as the stucco cures. On older stucco, it usually keeps coming back until the water source is fixed.",
+      },
+      {
+        question: "How do I know if it's efflorescence or mold?",
+        answer: "Efflorescence is white and powdery and crumbles or dissolves with water. Mold is usually dark, fuzzy and may smell musty.",
+      },
+      {
+        question: "Can efflorescence mean my roof is leaking?",
+        answer: "Yes. Efflorescence just below a parapet or roofline often means water is getting into the wall from the roof, flashing or parapet cap.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Efflorescence on stucco is a white, chalky or crystalline deposit that forms when water moves through the stucco, dissolves natural salts in the cement, and leaves them behind on the surface as it evaporates. Efflorescence itself is mostly cosmetic, but it's a sign that water is getting into the wall. Where it appears often points to the source, such as a parapet, window, sprinkler or the base of the wall.",
+      },
+      {
+        type: "paragraph",
+        text: "You've probably seen it on homes around Las Cruces: white streaks running down from under a parapet, a chalky haze below a window, or a white band along the bottom of a wall. It can be brushed off, but it tends to come back. That's because the white stuff isn't the problem. It's the clue.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide answers \"what is efflorescence on stucco?\" and then covers what causes it, whether it's harmful, what it tells you about water in the wall, how it differs from mold, how to clean it safely, how to stop it from coming back, and when it signals damage that needs repair.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Efflorescence on Stucco",
+      },
+      {
+        type: "list",
+        items: [
+          "**What it looks like:** white or grayish powder, streaks or crystals on the stucco surface.",
+          "**What it is:** mineral salts carried to the surface by water.",
+          "**What causes it:** water entering and moving through the stucco.",
+          "**Is it harmful?** Mostly cosmetic, but it signals a moisture problem.",
+          "**Common locations:** under parapets, below windows, near sprinklers, at the base of walls.",
+          "**Cleaning:** dry brushing first; mild cleaning only if needed.",
+          "**Lasting fix:** stop the water source.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Causes Efflorescence on Stucco?",
+      },
+      {
+        type: "paragraph",
+        text: "Stucco is made from cement, sand, lime and water. These materials contain natural, water-soluble salts. Efflorescence forms when three things happen:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "**Water gets into the stucco** from rain, sprinklers, leaks or the ground.",
+          "**The water dissolves salts** as it moves through the wall.",
+          "**The water evaporates at the surface,** leaving the salts behind as a white deposit.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "New stucco often shows some efflorescence as it cures, which usually fades. When efflorescence keeps appearing on older stucco, it means water keeps getting in.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Is Efflorescence on Stucco Harmful?",
+      },
+      {
+        type: "paragraph",
+        text: "The deposit itself is mostly a cosmetic problem. But what it points to can be serious:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Water behind the stucco** can rust the metal lath",
+          "**Wet sheathing and framing** can rot over time",
+          "**Freeze-thaw cycles** on cold January nights can widen cracks where water collects",
+          "**Repeated wetting** can weaken the stucco surface",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Efflorescence is an early warning sign worth paying attention to.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Does Efflorescence Tell You About Water in the Wall?",
+      },
+      {
+        type: "paragraph",
+        text: "So, what is efflorescence on stucco telling you? Where it appears usually points to where the water is coming from:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Under parapets or the roofline:** cracked parapet caps, failed counterflashing, or water from the roof getting into the top of the wall. See [what parapet repair is](/blog/what-is-parapet-repair).",
+          "**Below canales and scuppers:** leaking or short canales sending water down the wall. See [what canales on a roof are](/blog/what-are-canales-on-a-roof).",
+          "**Below windows and doors:** failed sealant or missing flashing at openings.",
+          "**Along the base of the wall:** sprinklers spraying the wall, soil piled against it, or moisture wicking up from the ground.",
+          "**Around cracks:** water entering through the crack. See [what causes stucco cracks](/blog/what-causes-stucco-cracks).",
+          "**Near hose bibs, vents or fixtures:** gaps around penetrations.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "On flat-roofed Pueblo and Territorial homes, efflorescence just below the parapet is one of the most common signs of a roof-to-wall leak.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/what-is-efflorescence-on-stucco/pale-stucco-patches-wall-base.webp",
+        alt: "Pale blotches and uneven patches on a stucco wall below a window, near gravel landscaping and a shrub",
+        caption: "From a distance, efflorescence, old patches and worn finish can look alike. Where the marks sit, and whether they come back after cleaning, tells you more.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Is Efflorescence Different From Mold or Mildew?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Efflorescence:** white, powdery or crystalline, dissolves or softens with water, and crumbles when rubbed. It has no smell.",
+          "**Mold or mildew:** usually green, black or gray, fuzzy or slimy, and may have a musty smell. It grows in damp, shaded areas.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Both can indicate moisture, but they're cleaned differently. In the dry Las Cruces climate, efflorescence is far more common on stucco than mold.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Clean Efflorescence Off Stucco?",
+      },
+      {
+        type: "paragraph",
+        text: "Start with the gentlest method:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "**Dry brush** with a stiff, non-metal brush. Many deposits come off this way.",
+          "**Rinse lightly** with low-pressure water if needed, and let the wall dry completely. Too much water can dissolve more salts and bring them back.",
+          "**For stubborn deposits,** use a cleaner made for masonry efflorescence, following the label. Test a small, hidden area first, since some cleaners can affect stucco color.",
+          "**Rinse and let dry.**",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "**Avoid:**",
+      },
+      {
+        type: "list",
+        items: [
+          "High-pressure washing, which can force water into the wall and damage the finish",
+          "Strong acids without professional guidance",
+          "Wire brushes",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Cleaning removes the deposit but doesn't fix the cause. If water keeps getting in, efflorescence will return. For general care, see [how to maintain stucco](/blog/how-to-maintain-stucco).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Do You Stop Efflorescence From Coming Back?",
+      },
+      {
+        type: "paragraph",
+        text: "The lasting fix is stopping the water:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Repair parapet caps and roof-to-wall flashing**",
+          "**Fix or extend canales and scuppers** so water clears the wall",
+          "**Reseal windows, doors and penetrations**",
+          "**Seal or repair cracks**",
+          "**Adjust sprinklers** so they never hit the wall",
+          "**Keep soil and mulch below the weep screed** at the base of the wall",
+          "**Improve drainage** so water flows away from the house",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Once the source is fixed and the wall dries out, efflorescence typically stops forming.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "When Does Efflorescence Signal Damage That Needs Repair?",
+      },
+      {
+        type: "paragraph",
+        text: "Call a professional when efflorescence comes with:",
+      },
+      {
+        type: "list",
+        items: [
+          "Cracks, bulging or bubbling stucco",
+          "Soft or crumbling stucco",
+          "Dark staining or rust streaks",
+          "Stucco that sounds hollow when tapped",
+          "Water stains or damage inside the house on exterior walls",
+          "Efflorescence that keeps coming back after cleaning",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "These can mean water has damaged the lath, sheathing or framing behind the stucco. A [stucco repair](/stucco) inspection, sometimes with moisture testing, can find the extent of the damage. For costs, see [how much stucco repair costs](/blog/how-much-does-stucco-repair-cost), and for widespread damage, [what stucco remediation is](/blog/what-is-stucco-remediation).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What causes white streaks on stucco?",
+      },
+      {
+        type: "paragraph",
+        text: "White streaks are usually efflorescence, caused by water moving through the stucco, dissolving salts and leaving them on the surface as it evaporates.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is efflorescence on stucco bad?",
+      },
+      {
+        type: "paragraph",
+        text: "The deposit itself is mostly cosmetic, but it shows water is getting into the wall, which can lead to cracks, rusted lath and rot if left unchecked.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How do you remove efflorescence from stucco?",
+      },
+      {
+        type: "paragraph",
+        text: "Start by dry brushing. For stubborn deposits, use a masonry efflorescence cleaner after testing a hidden area, then rinse lightly and let the wall dry.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Will efflorescence go away on its own?",
+      },
+      {
+        type: "paragraph",
+        text: "On new stucco it often fades as the stucco cures. On older stucco, it usually keeps coming back until the water source is fixed.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How do I know if it's efflorescence or mold?",
+      },
+      {
+        type: "paragraph",
+        text: "Efflorescence is white and powdery and crumbles or dissolves with water. Mold is usually dark, fuzzy and may smell musty.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can efflorescence mean my roof is leaking?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. Efflorescence just below a parapet or roofline often means water is getting into the wall from the roof, flashing or parapet cap.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Efflorescence",
+      },
+      {
+        type: "paragraph",
+        text: "So, what is efflorescence on stucco? It's a white salt deposit left behind by water moving through the wall. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Efflorescence is mostly cosmetic, but it's a reliable sign of moisture in the stucco.",
+          "Where it appears points to the source, such as parapets, canales, windows, sprinklers or the ground.",
+          "Clean it gently, then fix the water source, or it will keep coming back.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Deming and El Paso. Our [stucco repair](/stucco) services find and fix the water behind efflorescence, from parapet and canale leaks to failed sealant and cracks, and because we also handle [roof repairs](/roofing/roof-repairs), we fix the roof side too. Call 575-649-2316, email gilbertandsons2010@gmail.com, or [request an estimate through our contact page](/#contact) to have a [stucco contractor](/stucco) look at your walls.",
+      },
+    ],
+  },
+  {
+    slug: "is-a-roof-leak-an-emergency",
+    title: "Is a Roof Leak an Emergency? How to Tell and What to Do",
+    excerpt: "Some leaks need a roofer today, others can wait a few days. How to tell the difference, and what to do to protect your home while you wait.",
+    metaTitle: "Is a Roof Leak an Emergency? When to Call Now",
+    metaDescription: "Is a roof leak an emergency? Learn which leaks need same-day help, which can wait a few days, and what to do while you wait for a roofer.",
+    category: "Storm Damage",
+    tags: [
+      "roof leak",
+      "emergency roofing",
+      "storm damage",
+      "roof tarp",
+      "insurance",
+      "roof repair",
+    ],
+    publishedAt: "2026-12-24",
+    author: { name: "Gilbert & Sons Roofing and Stucco" },
+    featuredImage: "/images/blog/is-a-roof-leak-an-emergency/roofing-crew-trucks-parked.webp",
+    featuredImageAlt: "Gilbert & Sons Roofing and Stucco work trucks parked on a residential street",
+    status: "published",
+    showEstimateCta: false,
+    relatedServices: [
+      "/roofing/emergency-roofing",
+      "/roofing/roof-repairs",
+      "/roofing/roof-inspections",
+    ],
+    keywords: [
+      "is a roof leak an emergency",
+      "emergency roof leak las cruces",
+      "when to call an emergency roofer",
+      "what to do when your roof is leaking",
+      "emergency roof tarp",
+    ],
+    faqs: [
+      {
+        question: "Is a roof leak an emergency?",
+        answer: "It is when water is near electrical, the ceiling is sagging, water is pouring in, storm damage has opened the roof or there are structural signs. A slow drip or small stain usually isn't, but should be fixed soon.",
+      },
+      {
+        question: "Should I call a roofer for a small leak?",
+        answer: "Yes. Small leaks don't usually need emergency service, but they should be repaired within days to prevent damage to decking, insulation and ceilings.",
+      },
+      {
+        question: "What should I do if water is coming through my light fixture?",
+        answer: "Turn off power to that area at the breaker if you can do it safely, keep away from the fixture, contain the water and call for help right away.",
+      },
+      {
+        question: "Can a roof leak wait until after the weekend?",
+        answer: "A slow drip with no electrical risk can often wait a few days. Water near electrical, a sagging ceiling or heavy flow should not wait.",
+      },
+      {
+        question: "Will insurance cover an emergency roof tarp?",
+        answer: "Often, if the damage came from a covered event like wind or hail. Keep receipts and photos, and contact your insurer.",
+      },
+      {
+        question: "How fast can an emergency roofer stop a leak?",
+        answer: "An emergency roofer can usually tarp or temporarily seal a roof as soon as it's safe to work on it, with the permanent repair scheduled afterward.",
+      },
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "A roof leak is an emergency when water is near electrical fixtures, the ceiling is sagging or bulging, water is pouring in steadily, storm damage has opened the roof with more rain coming, or there are signs of structural damage. A slow drip, a small stain or a leak that only appears in heavy rain usually isn't an emergency, but it should still be repaired within days, not months.",
+      },
+      {
+        type: "paragraph",
+        text: "When you find water coming through the ceiling, the first question is how fast you need help. Some leaks put your safety and home at risk right away. Others are a warning that can wait for a scheduled repair. Knowing the difference helps you act quickly when it matters and avoid panic when it doesn't.",
+      },
+      {
+        type: "paragraph",
+        text: "This guide answers \"is a roof leak an emergency?\" by explaining which leaks need same-day help, which can wait a few days, what happens if you wait too long, what to do while you wait, what an emergency roofer does on the first visit, and how insurance usually handles it.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Quick Facts: Roof Leak Emergencies",
+      },
+      {
+        type: "list",
+        items: [
+          "**Emergency:** water near electrical, a sagging ceiling, heavy active flow, open storm damage with more rain coming, structural damage.",
+          "**Not usually an emergency:** a slow drip, a small stain, a leak only in heavy rain.",
+          "**Still urgent:** every leak should be repaired soon, since damage grows over time.",
+          "**First steps:** stay safe, contain the water, protect belongings and document damage.",
+          "**Never:** climb onto a wet roof or work near wet electrical fixtures.",
+          "**Emergency roofers:** tarp or temporarily seal the roof to stop more water.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Which Roof Leaks Are Emergencies?",
+      },
+      {
+        type: "paragraph",
+        text: "Call for emergency help when you see any of these:",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Water Near Electrical",
+      },
+      {
+        type: "paragraph",
+        text: "Water dripping from light fixtures, ceiling fans, outlets or near the electrical panel is dangerous. Turn off power to the area at the breaker if you can do it safely, keep people away and call for help.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "A Sagging or Bulging Ceiling",
+      },
+      {
+        type: "paragraph",
+        text: "A ceiling that sags or bulges is holding water and can collapse. Keep people and pets out from under it.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Heavy, Active Flow",
+      },
+      {
+        type: "paragraph",
+        text: "Water pouring or streaming in, rather than slowly dripping, can soak insulation, drywall and floors quickly.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Storm Damage With More Rain Coming",
+      },
+      {
+        type: "paragraph",
+        text: "If wind, hail or a fallen branch has opened the roof and more rain is forecast, the roof needs to be tarped or temporarily sealed as soon as conditions are safe. See [what to do when your roof leaks during a storm](/blog/what-to-do-when-your-roof-leaks-during-a-storm).",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Structural Signs",
+      },
+      {
+        type: "paragraph",
+        text: "Cracking sounds, a visibly sagging roofline, or large sections of missing roofing need immediate attention.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Leaks Affecting Multiple Rooms",
+      },
+      {
+        type: "paragraph",
+        text: "Water appearing in several places at once often means significant roof damage.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Which Roof Leaks Can Wait a Few Days?",
+      },
+      {
+        type: "paragraph",
+        text: "So, is a roof leak an emergency if it's small? Usually not. These can generally wait for a scheduled repair within a few days:",
+      },
+      {
+        type: "list",
+        items: [
+          "**A slow drip** that a bucket can handle",
+          "**A small, dry ceiling stain** that isn't growing",
+          "**A leak that only shows during heavy rain** and stops after",
+          "**A leak around a skylight or vent** with no electrical nearby. See [why your skylight is leaking](/blog/why-is-my-skylight-leaking).",
+          "**Water from a rooftop swamp cooler** that can be shut off. See [swamp cooler roof leak](/blog/swamp-cooler-roof-leak).",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "\"Can wait a few days\" doesn't mean \"can wait months.\" Schedule a [roof repair](/roofing/roof-repairs) promptly.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Happens If You Wait Too Long?",
+      },
+      {
+        type: "paragraph",
+        text: "Even small leaks get worse:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Wet insulation** loses its value and can grow mold",
+          "**Drywall and ceilings** stain, sag and eventually fail",
+          "**Roof decking rots**, turning a simple repair into a bigger one",
+          "**Framing can be damaged** over time",
+          "**Mold** can develop in hidden areas",
+          "**Electrical hazards** can develop as water spreads",
+          "**Insurance problems** can arise if damage is blamed on neglect",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A leak that would have cost little to fix early can become a major repair after one monsoon season.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Should You Do While You Wait for a Roofer?",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "**Stay safe.** Keep away from wet electrical fixtures and sagging ceilings.",
+          "**Contain the water** with buckets, pots and towels.",
+          "**Move furniture, electronics and valuables** out of the area.",
+          "**Relieve a bulging ceiling** only if it's safe and away from electrical: a small hole at the lowest point lets water drain into a bucket.",
+          "**Document the damage** with photos and video.",
+          "**Check the attic,** if safe, to see where water is coming in. See [how to find a roof leak](/blog/how-to-find-a-roof-leak).",
+          "**Shut off any water source,** such as a swamp cooler.",
+          "**Don't go on the roof,** especially when it's wet or windy.",
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/is-a-roof-leak-an-emergency/exposed-roof-decking-ridge.webp",
+        alt: "Bare wood roof decking at the ridge of a house, with trees and a neighboring home behind",
+        caption: "Decking with nothing over it has no protection from rain. That's why an emergency visit starts with a tarp and the permanent repair comes later.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What Does an Emergency Roofer Do on the First Visit?",
+      },
+      {
+        type: "paragraph",
+        text: "An [emergency roofer](/roofing/emergency-roofing) focuses on stopping more water from getting in:",
+      },
+      {
+        type: "list",
+        items: [
+          "**Assesses the damage** from inside and, when safe, on the roof",
+          "**Tarps the roof** or applies temporary patches or sealants",
+          "**Secures loose materials** that could blow off",
+          "**Documents the damage** with photos for insurance",
+          "**Recommends the permanent repair** once conditions allow",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The permanent repair usually comes later, after the weather clears and materials are ready. See [what emergency roof repair is](/blog/what-is-emergency-roof-repair).",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Does Insurance Cover Emergency Roof Repair?",
+      },
+      {
+        type: "paragraph",
+        text: "Homeowners insurance often covers sudden damage from wind, hail, falling trees or other covered events, subject to your deductible and policy. Most policies also expect you to take reasonable steps to prevent further damage, such as tarping. Leaks from age, wear or lack of maintenance usually aren't covered.",
+      },
+      {
+        type: "paragraph",
+        text: "Keep receipts for emergency repairs, take photos before and after, and contact your insurer promptly.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How Can You Prevent Roof Leak Emergencies?",
+      },
+      {
+        type: "list",
+        items: [
+          "**Inspect the roof** at least once a year and after major storms",
+          "**Clear scuppers, canales and gutters** before monsoon season",
+          "**Repair small leaks quickly**",
+          "**Check flashing, parapets and penetrations**",
+          "**Replace aging roofs** before they fail. See [roof repair vs replacement](/blog/roof-repair-vs-replacement).",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently Asked Questions",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Is a roof leak an emergency?",
+      },
+      {
+        type: "paragraph",
+        text: "It is when water is near electrical, the ceiling is sagging, water is pouring in, storm damage has opened the roof or there are structural signs. A slow drip or small stain usually isn't, but should be fixed soon.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Should I call a roofer for a small leak?",
+      },
+      {
+        type: "paragraph",
+        text: "Yes. Small leaks don't usually need emergency service, but they should be repaired within days to prevent damage to decking, insulation and ceilings.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "What should I do if water is coming through my light fixture?",
+      },
+      {
+        type: "paragraph",
+        text: "Turn off power to that area at the breaker if you can do it safely, keep away from the fixture, contain the water and call for help right away.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Can a roof leak wait until after the weekend?",
+      },
+      {
+        type: "paragraph",
+        text: "A slow drip with no electrical risk can often wait a few days. Water near electrical, a sagging ceiling or heavy flow should not wait.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Will insurance cover an emergency roof tarp?",
+      },
+      {
+        type: "paragraph",
+        text: "Often, if the damage came from a covered event like wind or hail. Keep receipts and photos, and contact your insurer.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "How fast can an emergency roofer stop a leak?",
+      },
+      {
+        type: "paragraph",
+        text: "An emergency roofer can usually tarp or temporarily seal a roof as soon as it's safe to work on it, with the permanent repair scheduled afterward.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The Bottom Line on Roof Leak Emergencies",
+      },
+      {
+        type: "paragraph",
+        text: "So, is a roof leak an emergency? It depends on the risk. Three takeaways:",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Water near electrical, a sagging ceiling, heavy flow, open storm damage or structural signs need help right away.",
+          "Slow drips and small stains can usually wait a few days, but not months.",
+          "While you wait, stay safe, contain the water, protect your belongings and document everything.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Contact Gilbert & Sons Roofing and Stucco",
+      },
+      {
+        type: "paragraph",
+        text: "Gilbert & Sons Roofing and Stucco is a licensed (NM License #377887), insured and bonded contractor based in Las Cruces and serving southern New Mexico since 2010, including Mesilla, University Park, Hatch, Anthony, Chaparral, Deming and El Paso. Our [emergency roofing](/roofing/emergency-roofing) team tarps and temporarily seals leaking roofs, and our [roof repair](/roofing/roof-repairs) crews handle the permanent fix. If your roof is leaking, call 575-649-2316, email gilbertandsons2010@gmail.com, or [request help through our contact page](/#contact).",
+      },
+    ],
+  },
 ];
